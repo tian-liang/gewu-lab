@@ -131,7 +131,7 @@ for (const q of questions) {
     /答案(?:是|为|选)\s*([A-D])/,
     /选\s*([A-D])\s*(?:项|是正确|正确|$)/,
     /正确答案(?:是|为)\s*([A-D])/,
-    /^\s*([A-D])\s*[.。、]/,
+    /^\s*([A-D])\s*[.。]/,
   ]
   for (const re of patterns) {
     const m = exp.match(re)
