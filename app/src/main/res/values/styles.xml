@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="window_background">#F7F5F2</color>
+    <color name="status_bar">#F7F5F2</color>
+    <color name="nav_bar">#F7F5F2</color>
+
+    <!-- WebView 回退页专用：不透明窗体 + 系统栏与页面背景同色，内容不被状态栏遮挡 -->
+    <style name="Theme.GewuLab" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:statusBarColor">@color/status_bar</item>
+        <item name="android:navigationBarColor">@color/nav_bar</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <!-- Android 15 (targetSdk 35+) 默认强制 edge-to-edge 导致内容被状态栏遮挡，
+             此开关退出强制沉浸式，恢复内容排在系统栏下方的经典布局 -->
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>

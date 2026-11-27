@@ -1,0 +1,22 @@
+#!/usr/bin/expect -f
+set timeout 2400
+cd /Users/mi/mi/gewu-lab
+set env(JAVA_HOME) [lindex [glob -nocomplain /Users/mi/mi/gewu-lab/.tools/jdk-17*] 0]
+set env(PATH) "$env(JAVA_HOME)/Contents/Home/bin:$env(PATH)"
+spawn npx bubblewrap build
+expect {
+    -re "install the Android SDK" { send "y\r"; exp_continue }
+    -re "terms and conditions" { send "y\r"; exp_continue }
+    -re "install the JDK" { send "n\r"; exp_continue }
+    -re "Password for the Key Store" { send "android\r"; exp_continue }
+    -re "Password for the Key" { send "android\r"; exp_continue }
+    -re "would you like to regenerate" { send "y\r"; exp_continue }
+    -re "Would you like to apply them" { send "y\r"; exp_continue }
+    -re "Accept" { send "y\r"; exp_continue }
+    -re "Do you want" { send "y\r"; exp_continue }
+    -re {Y/n\)} { send "y\r"; exp_continue }
+    -re {y/N\)} { send "y\r"; exp_continue }
+    eof
+}
+catch wait result
+exit [lindex $result 3]

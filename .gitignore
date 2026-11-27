@@ -2,3 +2,16 @@ node_modules/
 dist/
 .DS_Store
 *.tsbuildinfo
+
+# ── Android / TWA 打包（本地工具链与构建产物）──
+.tools/
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+*.idsig
+# 签名私钥：绝不入库（公钥指纹见 README）
+android.keystore
+# Bubblewrap 生成的图标素材副本，可由 scripts/generate-icons.py 重新生成
+store_icon.png
