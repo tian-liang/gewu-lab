@@ -21,16 +21,36 @@ interface GewuDB extends DBSchema {
 
 let dbPromise: Promise<IDBPDatabase<GewuDB>> | null = null
 
+/**
+ * 数据库版本与迁移记录
+ * v1: 初始 schema（practice_records / mistake_book / mastery / sessions）
+ * v2: 移除 sessions 表（学习时长统计功能已下线）；老库升级时清理遗留 store
+ *
+ * 变更 schema 时：版本号 +1，在 upgrade 的 switch 里补一段
+ * `case <旧版本号>:` 迁移逻辑（勿改已发布 case 的行为）。
+ */
+export const DB_VERSION = 2
+
 function getDB() {
   if (!dbPromise) {
-    dbPromise = openDB<GewuDB>('gewu_lab', 1, {
-      upgrade(db) {
-        const p = db.createObjectStore('practice_records', { keyPath: 'id' })
-        p.createIndex('by-ts', 'ts')
-        const m = db.createObjectStore('mistake_book', { keyPath: 'id' })
-        m.createIndex('by-review', 'reviewAt')
-        m.createIndex('by-question', 'questionId')
-        db.createObjectStore('mastery', { keyPath: 'knowledgePointId' })
+    dbPromise = openDB<GewuDB>('gewu_lab', DB_VERSION, {
+      upgrade(db, oldVersion) {
+        // 迁移风格：每个版本一段，按需累加执行（勿改已发布版本的逻辑）
+        if (oldVersion < 1) {
+          const p = db.createObjectStore('practice_records', { keyPath: 'id' })
+          p.createIndex('by-ts', 'ts')
+          const m = db.createObjectStore('mistake_book', { keyPath: 'id' })
+          m.createIndex('by-review', 'reviewAt')
+          m.createIndex('by-question', 'questionId')
+          db.createObjectStore('mastery', { keyPath: 'knowledgePointId' })
+        }
+        if (oldVersion < 2) {
+          // v2：清理已下线的 sessions 表（类型上已从 schema 移除，这里做遗留库清理）
+          const legacyStores = db.objectStoreNames as unknown as DOMStringList
+          if (legacyStores.contains('sessions')) {
+            db.deleteObjectStore('sessions' as 'mastery')
+          }
+        }
       },
     })
   }

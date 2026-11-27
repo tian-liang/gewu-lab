@@ -18,15 +18,14 @@ export default function ProbabilityDemo() {
   // 初始绘制 + 数据变化时重绘
   useEffect(() => {
     drawChart(trials, heads)
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [trials, heads])
 
-  const drawChart = (n: number, h: number) => {
+  function drawChart(n: number, h: number) {
     const canvas = canvasRef.current
     if (!canvas) return
     const env = setupCanvas(canvas, (w) => (w < 560 ? 320 : 300))
     if (!env) return
-    const { ctx, W, H, compact } = env
+    const { ctx, W, H } = env
 
     ctx.fillStyle = '#ffffff'
     ctx.fillRect(0, 0, W, H)

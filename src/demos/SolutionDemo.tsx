@@ -6,7 +6,6 @@ export default function SolutionDemo() {
   const canvasRef = useRef<HTMLCanvasElement>(null)
   const [solute, setSolute] = useState(10) // 溶质质量 g
   const [solvent, setSolvent] = useState(90) // 溶剂质量 g
-  const [mode, setMode] = useState<'mix' | 'dilute'>('mix')
 
   const total = solute + solvent
   const percent = total > 0 ? (solute / total) * 100 : 0

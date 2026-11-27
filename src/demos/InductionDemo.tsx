@@ -66,7 +66,6 @@ export default function InductionDemo() {
 
       // 感应电流判断：磁铁相对线圈的位置变化
       const dist = mx - coilX
-      const relSpeed = modeRef.current === 'auto' ? speedRef.current * magnetRef.current.dir : 0
       // 简化：按位置和运动方向给电流方向
       let currentDir = 0
       if (modeRef.current === 'auto') {
@@ -142,7 +141,7 @@ export default function InductionDemo() {
     }
 
     return startLoop(canvas, draw)
-  }, [magnetX])
+  }, [magnetX, mode])
 
   return (
     <div>

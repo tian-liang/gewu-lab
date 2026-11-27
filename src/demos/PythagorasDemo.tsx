@@ -16,7 +16,7 @@ export default function PythagorasDemo() {
     if (!canvas) return
     const env = setupCanvas(canvas, (w) => (w < 560 ? 460 : 420))
     if (!env) return
-    const { ctx, W, H, compact } = env
+    const { ctx, W, H } = env
 
     ctx.fillStyle = '#ffffff'
     ctx.fillRect(0, 0, W, H)
@@ -62,10 +62,10 @@ export default function PythagorasDemo() {
     // ── 包围盒（含边长标注的余量）
     const marginUnits = 0.8
     const allPts = [A, B, C, ...sqA, ...sqB, ...sqC]
-    let minX = Math.min(...allPts.map((p) => p[0])) - marginUnits
-    let maxX = Math.max(...allPts.map((p) => p[0])) + marginUnits
-    let minY = Math.min(...allPts.map((p) => p[1])) - marginUnits
-    let maxY = Math.max(...allPts.map((p) => p[1])) + marginUnits
+    const minX = Math.min(...allPts.map((p) => p[0])) - marginUnits
+    const maxX = Math.max(...allPts.map((p) => p[0])) + marginUnits
+    const minY = Math.min(...allPts.map((p) => p[1])) - marginUnits
+    const maxY = Math.max(...allPts.map((p) => p[1])) + marginUnits
     // 上方留出等式空间
     const topPad = 56
     const botPad = 16

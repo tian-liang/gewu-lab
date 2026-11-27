@@ -53,20 +53,12 @@ export default function HeatEngineDemo() {
       ctx.fill()
       ctx.stroke()
 
-      // 活塞位置（0=上止点，1=下止点）
-      let pistonPos = 0
-      if (s === 0) pistonPos = 1 - local        // 吸气：上→下
-      else if (s === 1) pistonPos = local        // 压缩：下→上? 实际压缩是下→上
-      else if (s === 2) pistonPos = 1 - local    // 做功：上→下（膨胀）
-      else pistonPos = local                     // 排气：下→上
-      // 修正：压缩应是下→上
-      if (s === 1) pistonPos = 1 - (1 - local) * 1 // 下→上
-      if (s === 1) pistonPos = 1 - local * 0 + local // 简化重写
-      // 重新定义：pistonPos 0=顶，1=底
-      if (s === 0) pistonPos = local             // 吸气：顶→底
-      else if (s === 1) pistonPos = 1 - local    // 压缩：底→顶
-      else if (s === 2) pistonPos = local        // 做功：顶→底
-      else pistonPos = 1 - local                 // 排气：底→顶
+      // 活塞位置（0=顶/上止点，1=底/下止点）
+      let pistonPos: number
+      if (s === 0) pistonPos = local          // 吸气：顶→底
+      else if (s === 1) pistonPos = 1 - local // 压缩：底→顶
+      else if (s === 2) pistonPos = local     // 做功：顶→底
+      else pistonPos = 1 - local              // 排气：底→顶
 
       const pistonY = cylTop + 30 + pistonPos * (cylBot - cylTop - 120)
       const pistonH = 36

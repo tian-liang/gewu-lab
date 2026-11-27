@@ -7,7 +7,7 @@ interface Props {
 }
 
 export function Formula({ tex, block = true }: Props) {
-  let html = ''
+  let html: string
   try {
     html = katex.renderToString(tex, {
       throwOnError: false,

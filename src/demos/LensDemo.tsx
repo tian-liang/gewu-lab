@@ -104,7 +104,6 @@ export default function LensDemo() {
         ctx.strokeStyle = isReal ? '#dc2626' : '#7c3aed'
         ctx.lineWidth = 2.5
         ctx.setLineDash(isReal ? [] : [5, 3])
-        const dir = magnification < 0 ? -1 : 1 // 实像倒立
         const topY = isReal ? axisY + imgH * (magnification < 0 ? 1 : -1) : axisY - imgH
         ctx.beginPath()
         ctx.moveTo(imgX, axisY)

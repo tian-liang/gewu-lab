@@ -53,6 +53,25 @@ git push
 
 构建产物全相对路径，可部署到任意子路径或用户页根域名。
 
+## Android APK（TWA）
+
+网站已打包为 Android 安装包（Trusted Web Activity + WebView 回退），产物 `app-release-signed.apk` 约 1.1MB，安装后打开即全屏应用形态。
+
+```bash
+./scripts/build-apk.sh     # 一键打包（自动应答 Bubblewrap 交互问询）
+adb install app-release-signed.apk
+```
+
+前置条件（首次）：
+- `.tools/jdk-17*`：Adoptium Temurin JDK 17（免安装 tarball 解压即可）
+- `~/.bubblewrap`：Android SDK，构建脚本首次运行时自动下载
+- `android.keystore`：签名密钥（口令 `android`），**本地保留且勿入库**——丢失后无法对已安装用户做覆盖升级，建议自行备份
+
+注意：
+- APK 是轻壳，内容从线上站点加载（配合 Service Worker 之后可离线），站点更新后 App 内自动生效
+- `app/src/main/java/.../Application.java` 含系统栏适配补丁（insets 让位 + 栏色对齐），重新生成工程后需保留
+- 去掉 TWA 地址栏降级（获得 Chrome 内核全屏）需在域名根目录配置 `assetlinks.json`（签名指纹：`50:09:C1:A1:F2:A2:17:AD:63:EB:FC:CE:5C:C5:64:1E:1F:EA:C3:A8:6F:38:52:C4:9E:7E:67:C3:45:E4:75:EE`）；项目页子路径部署放不了根目录，需用户页仓库或自定义域名
+
 ## 项目结构
 
 ```
