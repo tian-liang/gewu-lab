@@ -355,7 +355,8 @@ export const knowledgePoints: KnowledgePoint[] = [
       "混淆凸透镜与凹透镜对光的作用：凸透镜会聚、凹透镜发散"
     ],
     prerequisites: [],
-    nexts: []
+    nexts: [],
+    figure: "<line x1='30' y1='110' x2='300' y2='110' stroke='#1A2332' stroke-width='1' stroke-dasharray='6 4'/>\n<line x1='170' y1='62' x2='170' y2='158' stroke='#1A2332' stroke-width='1.5'/>\n<path d='M166,68 L170,60 L174,68' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M166,152 L170,160 L174,152' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='120' y1='104' x2='120' y2='116' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='220' y1='104' x2='220' y2='116' stroke='#1A2332' stroke-width='1.5'/>\n<text x='120' y='132' font-size='12' fill='#1A2332' text-anchor='middle'>F</text>\n<text x='220' y='132' font-size='12' fill='#1A2332' text-anchor='middle'>F</text>\n<text x='170' y='132' font-size='12' fill='#1A2332' text-anchor='middle'>O</text>\n<line x1='70' y1='110' x2='70' y2='75' stroke='#1A2332' stroke-width='1.5'/>\n<path d='M66,81 L70,74 L74,81' fill='#1A2332'/>\n<line x1='70' y1='75' x2='170' y2='75' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='170' y1='75' x2='285' y2='157' stroke='#1A2332' stroke-width='1.5'/>\n<path d='M278,152 L286,158 L277,161' fill='#1A2332'/>\n<line x1='70' y1='75' x2='170' y2='145' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='170' y1='145' x2='285' y2='145' stroke='#1A2332' stroke-width='1.5'/>\n<path d='M278,141 L286,145 L278,149' fill='#1A2332'/>\n<line x1='70' y1='75' x2='285' y2='153' stroke='#1A2332' stroke-width='1.5'/>\n<path d='M277,146 L286,154 L276,156' fill='#1A2332'/>\n<text x='145' y='66' font-size='11' fill='#0F766E' text-anchor='middle'>1</text>\n<text x='102' y='92' font-size='11' fill='#0F766E' text-anchor='middle'>2</text>\n<text x='96' y='72' font-size='11' fill='#0F766E' text-anchor='middle'>3</text>\n<text x='150' y='192' font-size='10' fill='#0F766E' text-anchor='middle'>1 平行主轴则过焦点  2 过焦点则平行主轴</text>\n<text x='150' y='204' font-size='10' fill='#0F766E' text-anchor='middle'>3 过光心 O 方向不变</text>"
   },
   {
     id: "kp-ps-13",
@@ -1972,7 +1973,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "凸透镜三条特殊光线之一：平行于主光轴的入射光线折射后过焦点。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='30.0' y1='110.0' x2='300.0' y2='110.0' stroke='#1A2332' stroke-width='1.2' stroke-dasharray='6 4'/><line x1='150.0' y1='58.0' x2='150.0' y2='162.0' stroke='#1A2332' stroke-width='2.0'/><path d='M150.0,58.0 L147.1,65.0 L152.9,65.0 Z' fill='#1A2332'/><path d='M150.0,162.0 L152.9,155.0 L147.1,155.0 Z' fill='#1A2332'/><line x1='105.0' y1='105.0' x2='105.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='105.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>F</text><line x1='195.0' y1='105.0' x2='195.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='195.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>F</text><line x1='60.0' y1='105.0' x2='60.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='60.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>2F</text><line x1='240.0' y1='105.0' x2='240.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='240.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>2F</text><text x='150.0' y='48.0' font-size='12' fill='#1A2332' text-anchor='middle'>凸透镜</text><line x1='38.0' y1='68.0' x2='150.0' y2='68.0' stroke='#1A2332' stroke-width='1.5'/><path d='M150.0,68.0 L142.0,64.6 L142.0,71.4 Z' fill='#1A2332'/><line x1='150.0' y1='68.0' x2='235.0' y2='105.3' stroke='#1A2332' stroke-width='1.5'/><path d='M235.0,105.3 L229.0,99.0 L226.3,105.2 Z' fill='#1A2332'/><text x='60.0' y='58.0' font-size='12' fill='#1A2332' text-anchor='start'>入射光线</text>"
   },
   {
     id: "q-ps-59",
@@ -1988,7 +1990,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "过光心的光线传播方向不变，这是三条特殊光线中最简单的一条（凸透镜、凹透镜都适用）。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='30.0' y1='110.0' x2='300.0' y2='110.0' stroke='#1A2332' stroke-width='1.2' stroke-dasharray='6 4'/><line x1='150.0' y1='58.0' x2='150.0' y2='162.0' stroke='#1A2332' stroke-width='2.0'/><path d='M150.0,58.0 L147.1,65.0 L152.9,65.0 Z' fill='#1A2332'/><path d='M150.0,162.0 L152.9,155.0 L147.1,155.0 Z' fill='#1A2332'/><line x1='105.0' y1='105.0' x2='105.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='105.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>F</text><line x1='195.0' y1='105.0' x2='195.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='195.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>F</text><line x1='60.0' y1='105.0' x2='60.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='60.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>2F</text><line x1='240.0' y1='105.0' x2='240.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='240.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>2F</text><text x='150.0' y='48.0' font-size='12' fill='#1A2332' text-anchor='middle'>凸透镜</text><line x1='40.0' y1='40.0' x2='150.0' y2='110.0' stroke='#1A2332' stroke-width='1.5'/><path d='M150.0,110.0 L145.1,102.9 L141.4,108.5 Z' fill='#1A2332'/><line x1='150.0' y1='110.0' x2='280.0' y2='192.7' stroke='#1A2332' stroke-width='1.5'/><path d='M280.0,192.7 L275.1,185.6 L271.4,191.3 Z' fill='#1A2332'/><text x='58.0' y='32.0' font-size='12' fill='#1A2332' text-anchor='start'>入射光线</text>"
   },
   {
     id: "q-ps-60",
@@ -2020,7 +2023,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "照相机利用 u > 2f 时成倒立、缩小实像的原理，像距满足 f < v < 2f。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='30.0' y1='110.0' x2='300.0' y2='110.0' stroke='#1A2332' stroke-width='1.2' stroke-dasharray='6 4'/><line x1='150.0' y1='58.0' x2='150.0' y2='162.0' stroke='#1A2332' stroke-width='2.0'/><path d='M150.0,58.0 L147.1,65.0 L152.9,65.0 Z' fill='#1A2332'/><path d='M150.0,162.0 L152.9,155.0 L147.1,155.0 Z' fill='#1A2332'/><line x1='105.0' y1='105.0' x2='105.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='105.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>F</text><line x1='195.0' y1='105.0' x2='195.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='195.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>F</text><line x1='60.0' y1='105.0' x2='60.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='60.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>2F</text><line x1='240.0' y1='105.0' x2='240.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='240.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>2F</text><text x='150.0' y='48.0' font-size='12' fill='#1A2332' text-anchor='middle'>凸透镜</text><line x1='35.0' y1='110.0' x2='35.0' y2='74.0' stroke='#1A2332' stroke-width='2.0'/><path d='M35.0,74.0 L31.6,82.0 L38.4,82.0 Z' fill='#1A2332'/><text x='21.0' y='88.0' font-size='12' fill='#1A2332' text-anchor='middle'>物</text><line x1='223.9' y1='110.0' x2='223.9' y2='133.1' stroke='#1A2332' stroke-width='2.0'/><path d='M223.9,133.1 L227.3,125.1 L220.6,125.1 Z' fill='#1A2332'/><text x='237.9' y='145.1' font-size='12' fill='#1A2332' text-anchor='middle'>像</text><line x1='35.0' y1='74.0' x2='150.0' y2='74.0' stroke='#1A2332' stroke-width='1.5'/><path d='M150.0,74.0 L143.0,71.1 L143.0,76.9 Z' fill='#1A2332'/><line x1='150.0' y1='74.0' x2='241.9' y2='147.5' stroke='#1A2332' stroke-width='1.5'/><path d='M241.9,147.5 L238.3,140.9 L234.6,145.5 Z' fill='#1A2332'/><line x1='35.0' y1='74.0' x2='150.0' y2='110.0' stroke='#1A2332' stroke-width='1.5'/><path d='M150.0,110.0 L144.2,105.1 L142.4,110.7 Z' fill='#1A2332'/><line x1='150.0' y1='110.0' x2='239.9' y2='138.2' stroke='#1A2332' stroke-width='1.5'/><path d='M239.9,138.2 L234.1,133.3 L232.4,138.9 Z' fill='#1A2332'/><line x1='35.0' y1='74.0' x2='150.0' y2='133.1' stroke='#1A2332' stroke-width='1.5'/><path d='M150.0,133.1 L145.1,127.3 L142.4,132.6 Z' fill='#1A2332'/><line x1='150.0' y1='133.1' x2='239.9' y2='133.1' stroke='#1A2332' stroke-width='1.5'/><path d='M239.9,133.1 L232.9,130.2 L232.9,136.1 Z' fill='#1A2332'/>"
   },
   {
     id: "q-ps-62",
@@ -2036,7 +2040,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "投影仪利用 f < u < 2f 时成倒立、放大实像的原理，所以幻片应放在一倍焦距和二倍焦距之间。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='30.0' y1='110.0' x2='300.0' y2='110.0' stroke='#1A2332' stroke-width='1.2' stroke-dasharray='6 4'/><line x1='150.0' y1='58.0' x2='150.0' y2='162.0' stroke='#1A2332' stroke-width='2.0'/><path d='M150.0,58.0 L147.1,65.0 L152.9,65.0 Z' fill='#1A2332'/><path d='M150.0,162.0 L152.9,155.0 L147.1,155.0 Z' fill='#1A2332'/><line x1='105.0' y1='105.0' x2='105.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='105.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>F</text><line x1='195.0' y1='105.0' x2='195.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='195.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>F</text><line x1='60.0' y1='105.0' x2='60.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='60.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>2F</text><line x1='240.0' y1='105.0' x2='240.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='240.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>2F</text><text x='150.0' y='48.0' font-size='12' fill='#1A2332' text-anchor='middle'>凸透镜</text><line x1='80.0' y1='110.0' x2='80.0' y2='80.0' stroke='#1A2332' stroke-width='2.0'/><path d='M80.0,80.0 L76.6,88.0 L83.4,88.0 Z' fill='#1A2332'/><text x='66.0' y='94.0' font-size='12' fill='#1A2332' text-anchor='middle'>物</text><line x1='276.0' y1='110.0' x2='276.0' y2='164.0' stroke='#1A2332' stroke-width='2.0'/><path d='M276.0,164.0 L279.4,156.0 L272.6,156.0 Z' fill='#1A2332'/><text x='290.0' y='176.0' font-size='12' fill='#1A2332' text-anchor='middle'>像</text><line x1='80.0' y1='80.0' x2='150.0' y2='80.0' stroke='#1A2332' stroke-width='1.5'/><path d='M150.0,80.0 L143.0,77.1 L143.0,82.9 Z' fill='#1A2332'/><line x1='150.0' y1='80.0' x2='290.0' y2='173.3' stroke='#1A2332' stroke-width='1.5'/><path d='M290.0,173.3 L285.8,167.0 L282.5,171.9 Z' fill='#1A2332'/><line x1='80.0' y1='80.0' x2='150.0' y2='110.0' stroke='#1A2332' stroke-width='1.5'/><path d='M150.0,110.0 L144.7,104.5 L142.4,109.9 Z' fill='#1A2332'/><line x1='150.0' y1='110.0' x2='290.0' y2='170.0' stroke='#1A2332' stroke-width='1.5'/><path d='M290.0,170.0 L284.7,164.5 L282.4,169.9 Z' fill='#1A2332'/><line x1='80.0' y1='80.0' x2='150.0' y2='164.0' stroke='#1A2332' stroke-width='1.5'/><path d='M150.0,164.0 L147.8,156.7 L143.3,160.5 Z' fill='#1A2332'/><line x1='150.0' y1='164.0' x2='290.0' y2='164.0' stroke='#1A2332' stroke-width='1.5'/><path d='M290.0,164.0 L283.0,161.1 L283.0,166.9 Z' fill='#1A2332'/>"
   },
   {
     id: "q-ps-63",
@@ -2052,7 +2057,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "放大镜利用 u < f 时成正立、放大虚像的原理。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='30.0' y1='110.0' x2='300.0' y2='110.0' stroke='#1A2332' stroke-width='1.2' stroke-dasharray='6 4'/><line x1='150.0' y1='58.0' x2='150.0' y2='162.0' stroke='#1A2332' stroke-width='2.0'/><path d='M150.0,58.0 L147.1,65.0 L152.9,65.0 Z' fill='#1A2332'/><path d='M150.0,162.0 L152.9,155.0 L147.1,155.0 Z' fill='#1A2332'/><line x1='105.0' y1='105.0' x2='105.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='105.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>F</text><line x1='195.0' y1='105.0' x2='195.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='195.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>F</text><line x1='60.0' y1='105.0' x2='60.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='60.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>2F</text><line x1='240.0' y1='105.0' x2='240.0' y2='115.0' stroke='#1A2332' stroke-width='1.5'/><text x='240.0' y='132.0' font-size='12' fill='#1A2332' text-anchor='middle'>2F</text><text x='150.0' y='48.0' font-size='12' fill='#1A2332' text-anchor='middle'>凸透镜</text><line x1='125.0' y1='110.0' x2='125.0' y2='84.0' stroke='#1A2332' stroke-width='2.0'/><path d='M125.0,84.0 L121.6,92.0 L128.4,92.0 Z' fill='#1A2332'/><text x='139.0' y='100.0' font-size='12' fill='#1A2332' text-anchor='middle'>物</text><line x1='93.8' y1='110.0' x2='93.8' y2='51.5' stroke='#1A2332' stroke-width='2.0' stroke-dasharray='4 3'/><path d='M93.8,51.5 L88.8,61.5 L98.8,61.5' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/><text x='77.8' y='63.5' font-size='12' fill='#1A2332' text-anchor='middle'>像</text><line x1='125.0' y1='84.0' x2='150.0' y2='84.0' stroke='#1A2332' stroke-width='1.5'/><path d='M150.0,84.0 L143.0,81.1 L143.0,86.9 Z' fill='#1A2332'/><line x1='150.0' y1='84.0' x2='245.0' y2='138.9' stroke='#1A2332' stroke-width='1.5'/><path d='M245.0,138.9 L240.4,132.8 L237.5,137.9 Z' fill='#1A2332'/><line x1='150.0' y1='84.0' x2='93.8' y2='51.5' stroke='#1A2332' stroke-width='1.2' stroke-dasharray='4 3'/><line x1='125.0' y1='84.0' x2='150.0' y2='110.0' stroke='#1A2332' stroke-width='1.5'/><path d='M150.0,110.0 L147.3,102.9 L143.0,107.0 Z' fill='#1A2332'/><line x1='150.0' y1='110.0' x2='245.0' y2='208.8' stroke='#1A2332' stroke-width='1.5'/><path d='M245.0,208.8 L242.3,201.7 L238.0,205.8 Z' fill='#1A2332'/><line x1='150.0' y1='110.0' x2='93.8' y2='51.5' stroke='#1A2332' stroke-width='1.2' stroke-dasharray='4 3'/>"
   },
   {
     id: "q-ps-64",
@@ -2100,7 +2106,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "近视眼折光能力太强或眼球前后径过长，远处物体的像成在视网膜前方。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<circle cx='208' cy='110' r='48' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M230.5,152.4 A48,48 0 0 0 230.5,67.6' stroke='#1A2332' stroke-width='2.4' fill='none'/><text x='258.0' y='86.0' font-size='11' fill='#1A2332' text-anchor='start'>视网膜</text><line x1='162.0' y1='86.0' x2='162.0' y2='134.0' stroke='#1A2332' stroke-width='2.0'/><path d='M162.0,86.0 L159.5,92.0 L164.5,92.0 Z' fill='#1A2332'/><path d='M162.0,134.0 L164.5,128.0 L159.5,128.0 Z' fill='#1A2332'/><text x='150.0' y='78.0' font-size='11' fill='#1A2332' text-anchor='start'>晶状体</text><line x1='28.0' y1='88.0' x2='162.0' y2='88.0' stroke='#1A2332' stroke-width='1.5'/><path d='M162.0,88.0 L155.0,85.1 L155.0,90.9 Z' fill='#1A2332'/><line x1='162.0' y1='88.0' x2='194.0' y2='110.0' stroke='#1A2332' stroke-width='1.5'/><path d='M194.0,110.0 L189.9,103.6 L186.6,108.5 Z' fill='#1A2332'/><line x1='194.0' y1='110.0' x2='252.0' y2='91.3' stroke='#1A2332' stroke-width='1.2' stroke-dasharray='4 3'/><line x1='28.0' y1='110.0' x2='162.0' y2='110.0' stroke='#1A2332' stroke-width='1.5'/><path d='M162.0,110.0 L155.0,107.1 L155.0,112.9 Z' fill='#1A2332'/><line x1='162.0' y1='110.0' x2='194.0' y2='110.0' stroke='#1A2332' stroke-width='1.5'/><path d='M194.0,110.0 L187.0,107.1 L187.0,112.9 Z' fill='#1A2332'/><line x1='28.0' y1='132.0' x2='162.0' y2='132.0' stroke='#1A2332' stroke-width='1.5'/><path d='M162.0,132.0 L155.0,129.1 L155.0,134.9 Z' fill='#1A2332'/><line x1='162.0' y1='132.0' x2='194.0' y2='110.0' stroke='#1A2332' stroke-width='1.5'/><path d='M194.0,110.0 L186.6,111.5 L189.9,116.4 Z' fill='#1A2332'/><line x1='194.0' y1='110.0' x2='252.0' y2='128.7' stroke='#1A2332' stroke-width='1.2' stroke-dasharray='4 3'/><text x='194.0' y='96.0' font-size='12' fill='#1A2332' text-anchor='middle'>像</text><text x='36.0' y='56.0' font-size='11' fill='#1A2332' text-anchor='start'>平行光</text>"
   },
   {
     id: "q-ps-67",
@@ -2116,7 +2123,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "近视眼用凹透镜矫正，利用发散作用使像后移到视网膜上；远视眼才戴凸透镜。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<circle cx='208' cy='110' r='48' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M230.5,152.4 A48,48 0 0 0 230.5,67.6' stroke='#1A2332' stroke-width='2.4' fill='none'/><text x='258.0' y='86.0' font-size='11' fill='#1A2332' text-anchor='start'>视网膜</text><line x1='162.0' y1='86.0' x2='162.0' y2='134.0' stroke='#1A2332' stroke-width='2.0'/><path d='M162.0,86.0 L159.5,92.0 L164.5,92.0 Z' fill='#1A2332'/><path d='M162.0,134.0 L164.5,128.0 L159.5,128.0 Z' fill='#1A2332'/><text x='150.0' y='78.0' font-size='11' fill='#1A2332' text-anchor='start'>晶状体</text><line x1='28.0' y1='88.0' x2='162.0' y2='88.0' stroke='#1A2332' stroke-width='1.5'/><path d='M162.0,88.0 L155.0,85.1 L155.0,90.9 Z' fill='#1A2332'/><line x1='162.0' y1='88.0' x2='194.0' y2='110.0' stroke='#1A2332' stroke-width='1.5'/><path d='M194.0,110.0 L189.9,103.6 L186.6,108.5 Z' fill='#1A2332'/><line x1='194.0' y1='110.0' x2='252.0' y2='91.3' stroke='#1A2332' stroke-width='1.2' stroke-dasharray='4 3'/><line x1='28.0' y1='110.0' x2='162.0' y2='110.0' stroke='#1A2332' stroke-width='1.5'/><path d='M162.0,110.0 L155.0,107.1 L155.0,112.9 Z' fill='#1A2332'/><line x1='162.0' y1='110.0' x2='194.0' y2='110.0' stroke='#1A2332' stroke-width='1.5'/><path d='M194.0,110.0 L187.0,107.1 L187.0,112.9 Z' fill='#1A2332'/><line x1='28.0' y1='132.0' x2='162.0' y2='132.0' stroke='#1A2332' stroke-width='1.5'/><path d='M162.0,132.0 L155.0,129.1 L155.0,134.9 Z' fill='#1A2332'/><line x1='162.0' y1='132.0' x2='194.0' y2='110.0' stroke='#1A2332' stroke-width='1.5'/><path d='M194.0,110.0 L186.6,111.5 L189.9,116.4 Z' fill='#1A2332'/><line x1='194.0' y1='110.0' x2='252.0' y2='128.7' stroke='#1A2332' stroke-width='1.2' stroke-dasharray='4 3'/><text x='194.0' y='96.0' font-size='12' fill='#1A2332' text-anchor='middle'>像</text><text x='36.0' y='56.0' font-size='11' fill='#1A2332' text-anchor='start'>平行光</text>"
   },
   {
     id: "q-ps-68",
@@ -2132,7 +2140,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "远视眼晶状体折光能力太弱，像成在视网膜后方，需戴凸透镜（会聚）矫正。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<circle cx='208' cy='110' r='48' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M230.5,152.4 A48,48 0 0 0 230.5,67.6' stroke='#1A2332' stroke-width='2.4' fill='none'/><text x='258.0' y='86.0' font-size='11' fill='#1A2332' text-anchor='start'>视网膜</text><line x1='162.0' y1='86.0' x2='162.0' y2='134.0' stroke='#1A2332' stroke-width='2.0'/><path d='M162.0,86.0 L159.5,92.0 L164.5,92.0 Z' fill='#1A2332'/><path d='M162.0,134.0 L164.5,128.0 L159.5,128.0 Z' fill='#1A2332'/><text x='150.0' y='78.0' font-size='11' fill='#1A2332' text-anchor='start'>晶状体</text><line x1='28.0' y1='88.0' x2='162.0' y2='88.0' stroke='#1A2332' stroke-width='1.5'/><path d='M162.0,88.0 L155.0,85.1 L155.0,90.9 Z' fill='#1A2332'/><line x1='162.0' y1='88.0' x2='252.0' y2='104.2' stroke='#1A2332' stroke-width='1.5'/><path d='M252.0,104.2 L245.6,100.1 L244.6,105.9 Z' fill='#1A2332'/><line x1='252.0' y1='104.2' x2='284.0' y2='110.0' stroke='#1A2332' stroke-width='1.2' stroke-dasharray='4 3'/><line x1='28.0' y1='110.0' x2='162.0' y2='110.0' stroke='#1A2332' stroke-width='1.5'/><path d='M162.0,110.0 L155.0,107.1 L155.0,112.9 Z' fill='#1A2332'/><line x1='162.0' y1='110.0' x2='252.0' y2='110.0' stroke='#1A2332' stroke-width='1.5'/><path d='M252.0,110.0 L245.0,107.1 L245.0,112.9 Z' fill='#1A2332'/><line x1='252.0' y1='110.0' x2='284.0' y2='110.0' stroke='#1A2332' stroke-width='1.2' stroke-dasharray='4 3'/><line x1='28.0' y1='132.0' x2='162.0' y2='132.0' stroke='#1A2332' stroke-width='1.5'/><path d='M162.0,132.0 L155.0,129.1 L155.0,134.9 Z' fill='#1A2332'/><line x1='162.0' y1='132.0' x2='252.0' y2='115.8' stroke='#1A2332' stroke-width='1.5'/><path d='M252.0,115.8 L244.6,114.1 L245.6,119.9 Z' fill='#1A2332'/><line x1='252.0' y1='115.8' x2='284.0' y2='110.0' stroke='#1A2332' stroke-width='1.2' stroke-dasharray='4 3'/><text x='288.0' y='100.0' font-size='12' fill='#1A2332' text-anchor='start'>像</text><text x='36.0' y='56.0' font-size='11' fill='#1A2332' text-anchor='start'>平行光</text>"
   },
   {
     id: "q-ps-69",
@@ -2676,7 +2685,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "漂浮时浮力等于船重不变；海水密度大，由 V排 = F浮/(ρ液 g) 知排开体积变小，船身上浮一些。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='40' y1='112' x2='280' y2='112' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M110,95 L230,95 L215,150 L125,150 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='170' y1='125' x2='170' y2='80' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M174,88 L170,80 L166,88' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='170' y1='125' x2='170' y2='170' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M166,162 L170,170 L174,162' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='200' y='98' font-size='12' fill='#1A2332' text-anchor='start'>F浮</text>\n<text x='156' y='162' font-size='12' fill='#1A2332' text-anchor='end'>G</text>\n<text x='55' y='105' font-size='12' fill='#0F766E' text-anchor='middle'>水</text>"
   },
   {
     id: "q-ps-103",
@@ -2788,7 +2798,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "不计摩擦时 Fs = Gh，F = Gh/s = 500 N × 1 m / 5 m = 100 N。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<path d='M55,180 L251,140 L251,180 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M70,180 L63,191 M100,180 L93,191 M130,180 L123,191 M160,180 L153,191 M190,180 L183,191 M220,180 L213,191' stroke='#1A2332' stroke-width='1' fill='none'/>\n<path d='M115,167 L159,159 L153,128 L109,136 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M85,180 A30,30 0 0,0 84.4,174' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='94' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>θ</text>\n<line x1='134' y1='147' x2='134' y2='192' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M130,184 L134,192 L138,184' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='134' y1='147' x2='183' y2='137' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M176,142.5 L183,137 L174.4,134.7' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='134' y1='147' x2='125.6' y2='106' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M131.1,113 L125.6,106 L123.3,114.6' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='134' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>G=500N</text>\n<text x='190' y='124' font-size='12' fill='#1A2332' text-anchor='start'>F</text>\n<text x='112' y='112' font-size='12' fill='#1A2332' text-anchor='end'>N</text>\n<text x='215' y='160' font-size='12' fill='#0F766E' text-anchor='middle'>5m</text>\n<line x1='266' y1='140' x2='266' y2='180' stroke='#1A2332' stroke-width='1' fill='none'/>\n<path d='M262,140 L270,140 M262,180 L270,180' stroke='#1A2332' stroke-width='1' fill='none'/>\n<text x='282' y='163' font-size='12' fill='#0F766E' text-anchor='middle'>1m</text>"
   },
   {
     id: "q-ps-110",
@@ -3172,7 +3183,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "串联分压 U₁/U₂ = R₁/R₂ = 5/10 = 1/2。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='45' y1='60' x2='64' y2='60'/><line x1='64' y1='48' x2='64' y2='72'/><line x1='78' y1='54' x2='78' y2='66'/><line x1='78' y1='60' x2='275' y2='60'/><line x1='275' y1='60' x2='275' y2='170'/><line x1='275' y1='170' x2='236' y2='170'/><rect x='200' y='163' width='36' height='14'/><text x='218' y='158' font-size='12' fill='#0F766E' text-anchor='middle'>R₂=10Ω</text><line x1='200' y1='170' x2='156' y2='170'/><rect x='120' y='163' width='36' height='14'/><text x='138' y='158' font-size='12' fill='#0F766E' text-anchor='middle'>R₁=5Ω</text><line x1='120' y1='170' x2='45' y2='170'/><line x1='45' y1='170' x2='45' y2='60'/></g>"
   },
   {
     id: "q-ps-134",
@@ -3188,7 +3200,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "并联分流 I₁/I₂ = R₂/R₁ = 10/5 = 2/1，电阻小的支路电流大。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='105' y1='55' x2='125' y2='55'/><line x1='125' y1='43' x2='125' y2='67'/><line x1='139' y1='49' x2='139' y2='61'/><line x1='139' y1='55' x2='215' y2='55'/><line x1='105' y1='55' x2='105' y2='165'/><line x1='215' y1='55' x2='215' y2='165'/><line x1='105' y1='95' x2='122' y2='95'/><rect x='122' y='88' width='36' height='14'/><text x='140' y='83' font-size='12' fill='#0F766E' text-anchor='middle'>R₁=5Ω</text><line x1='158' y1='95' x2='215' y2='95'/><line x1='105' y1='140' x2='122' y2='140'/><rect x='122' y='133' width='36' height='14'/><text x='140' y='128' font-size='12' fill='#0F766E' text-anchor='middle'>R₂=10Ω</text><line x1='158' y1='140' x2='215' y2='140'/></g>"
   },
   {
     id: "q-ps-135",

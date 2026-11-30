@@ -192,7 +192,8 @@ export const knowledgePoints: KnowledgePoint[] = [
     prerequisites: [
       "kp-c9-5"
     ],
-    nexts: []
+    nexts: [],
+    figure: "<text x='165' y='26' font-size='11' fill='#0F766E' text-anchor='middle'>加热固体制 O₂ · 排水法收集</text>\n<rect x='25' y='194' width='42' height='9' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='46' y1='194' x2='46' y2='60' stroke='#1A2332' stroke-width='1.5'/>\n<rect x='42' y='90' width='12' height='10' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M62,70 L162,90 L162,112 L62,92 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='62' y1='70' x2='62' y2='92' stroke='#1A2332' stroke-width='1.5'/>\n<circle cx='80' cy='84' r='3' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<circle cx='89' cy='86' r='3' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<circle cx='84' cy='92' r='3' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='100' y1='82' x2='100' y2='106' stroke='#1A2332' stroke-width='1' stroke-dasharray='3 2'/>\n<line x1='162' y1='101' x2='188' y2='101' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='188' y1='101' x2='188' y2='168' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='188' y1='168' x2='262' y2='168' stroke='#1A2332' stroke-width='1.5'/>\n<path d='M82,152 L118,152 L115,182 L85,182 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='100' y1='152' x2='100' y2='144' stroke='#1A2332' stroke-width='1.5'/>\n<path d='M93,142 Q100,118 107,142 Q100,134 93,142' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M95,140 Q100,126 105,140' stroke='#1A2332' stroke-width='1' fill='none'/>\n<path d='M212,158 L212,198 L300,198 L300,158' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='212' y1='172' x2='300' y2='172' stroke='#1A2332' stroke-width='1.2'/>\n<rect x='242' y='88' width='44' height='82' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='242' y1='128' x2='286' y2='128' stroke='#1A2332' stroke-width='1.2'/>\n<circle cx='252' cy='160' r='2.5' stroke='#1A2332' stroke-width='1' fill='none'/>\n<circle cx='258' cy='148' r='2.5' stroke='#1A2332' stroke-width='1' fill='none'/>\n<circle cx='254' cy='138' r='2.5' stroke='#1A2332' stroke-width='1' fill='none'/>\n<text x='86' y='118' font-size='11' fill='#0F766E' text-anchor='middle'>KMnO₄</text>\n<text x='100' y='196' font-size='11' fill='#1A2332' text-anchor='middle'>酒精灯</text>\n<text x='122' y='72' font-size='11' fill='#1A2332' text-anchor='middle'>试管口略向下</text>\n<text x='264' y='80' font-size='12' fill='#1A2332' text-anchor='middle'>集气瓶</text>\n<text x='264' y='112' font-size='12' fill='#0F766E' text-anchor='middle'>O₂</text>"
   },
   {
     id: "kp-c9-7",
@@ -257,7 +258,8 @@ export const knowledgePoints: KnowledgePoint[] = [
     ],
     nexts: [
       "kp-c9-9"
-    ]
+    ],
+    figure: "<text x='160' y='24' font-size='11' fill='#0F766E' text-anchor='middle'>相对原子质量 ≈ 质子数 + 中子数</text>\n<circle cx='150' cy='110' r='15' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<circle cx='144' cy='105' r='3' stroke='#1A2332' stroke-width='1' fill='none'/>\n<circle cx='156' cy='105' r='3' stroke='#1A2332' stroke-width='1' fill='none'/>\n<circle cx='150' cy='116' r='3' stroke='#1A2332' stroke-width='1' fill='none'/>\n<text x='144' y='108' font-size='8' fill='#1A2332' text-anchor='middle'>+</text>\n<text x='156' y='108' font-size='8' fill='#1A2332' text-anchor='middle'>+</text>\n<circle cx='150' cy='110' r='40' stroke='#1A2332' stroke-width='1' fill='none'/>\n<circle cx='150' cy='110' r='64' stroke='#1A2332' stroke-width='1' fill='none'/>\n<circle cx='150' cy='70' r='2.5' fill='#1A2332'/>\n<text x='150' y='62' font-size='8' fill='#1A2332' text-anchor='middle'>−</text>\n<circle cx='150' cy='150' r='2.5' fill='#1A2332'/>\n<text x='150' y='164' font-size='8' fill='#1A2332' text-anchor='middle'>−</text>\n<circle cx='199' cy='83' r='2.5' fill='#1A2332'/>\n<text x='207' y='78' font-size='8' fill='#1A2332' text-anchor='middle'>−</text>\n<circle cx='209' cy='122' r='2.5' fill='#1A2332'/>\n<text x='218' y='122' font-size='8' fill='#1A2332' text-anchor='middle'>−</text>\n<circle cx='178' cy='163' r='2.5' fill='#1A2332'/>\n<text x='184' y='174' font-size='8' fill='#1A2332' text-anchor='middle'>−</text>\n<circle cx='116' cy='157' r='2.5' fill='#1A2332'/>\n<text x='106' y='168' font-size='8' fill='#1A2332' text-anchor='middle'>−</text>\n<circle cx='94' cy='104' r='2.5' fill='#1A2332'/>\n<text x='84' y='102' font-size='8' fill='#1A2332' text-anchor='middle'>−</text>\n<line x1='78' y1='60' x2='138' y2='98' stroke='#1A2332' stroke-width='1'/>\n<text x='62' y='54' font-size='12' fill='#1A2332' text-anchor='middle'>原子核</text>\n<line x1='252' y1='62' x2='202' y2='80' stroke='#1A2332' stroke-width='1'/>\n<text x='272' y='56' font-size='12' fill='#1A2332' text-anchor='middle'>核外电子</text>\n<text x='160' y='202' font-size='11' fill='#0F766E' text-anchor='middle'>核电荷数 = 质子数 = 核外电子数</text>"
   },
   {
     id: "kp-c9-9",
@@ -1332,7 +1334,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "干冷烧杯内壁出现水雾，说明蜡烛燃烧有水生成。\"生成水\"是依据现象得出的结论；B 需用澄清石灰水检验；C 不是该现象说明的问题；D 说法错误。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<path d='M148,175 L148,132 L172,132 L172,175 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='160' y1='132' x2='160' y2='120' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M160,96 Q150,112 153,122 L167,122 Q170,112 160,96' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M160,106 Q155,114 156,120 L164,120 Q165,114 160,106' stroke='#1A2332' stroke-width='1' fill='none'/><path d='M118,42 L118,88 L202,88 L202,42' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='114' y1='42' x2='206' y2='42' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='132' cy='78' r='2' stroke='#1A2332' stroke-width='1' fill='none'/><circle cx='150' cy='72' r='2' stroke='#1A2332' stroke-width='1' fill='none'/><circle cx='170' cy='76' r='2' stroke='#1A2332' stroke-width='1' fill='none'/><circle cx='186' cy='70' r='2' stroke='#1A2332' stroke-width='1' fill='none'/><text x='110' y='62' font-size='12' fill='#0F766E' text-anchor='middle'>烧杯</text>"
   },
   {
     id: "q-c9-7",
@@ -1428,7 +1431,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "俯视读数时视线从高处斜向下，读数偏大。读到 10 mL 时实际液面还没到 10 mL 刻度，所以实际体积小于 10 mL（记\"俯大仰小\"：俯视读数偏大）。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<path d='M128,48 L128,178 Q128,194 152,194 Q176,194 176,178 L176,48' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='124' y1='48' x2='180' y2='48' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='128' y1='112' x2='176' y2='112' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='176' y1='112' x2='186' y2='112' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='176' y1='132' x2='186' y2='132' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='176' y1='152' x2='186' y2='152' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='176' y1='92' x2='183' y2='92' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='208' y='116' font-size='12' fill='#0F766E' text-anchor='middle'>10 mL</text><circle cx='238' cy='52' r='9' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='238' cy='52' r='3' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='230' y1='60' x2='176' y2='108' stroke='#1A2332' stroke-width='1.2' fill='none' stroke-dasharray='4 3'/><text x='248' y='44' font-size='12' fill='#0F766E' text-anchor='middle'>视线</text>"
   },
   {
     id: "q-c9-13",
@@ -1508,7 +1512,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "不能用木炭代替红磷——木炭燃烧生成 CO₂ 气体，瓶内压强几乎不变，水不会倒吸。装置气密性好、红磷足量、冷却后开夹都是实验成功的关键。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<path d='M133,62 L133,74 Q133,82 108.0,84 L108.0,144 Q108.0,154 118.0,154 L162.0,154 Q172.0,154 172.0,144 L172.0,84 Q172.0,82 147,74 L147,62' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='130' y1='62' x2='150' y2='62' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M122,62 L122,52 L158,52 L158,62' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='140' y1='52' x2='140' y2='132' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M132,132 L132,142 Q132,148 140,148 Q148,148 148,142 L148,132 Z' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M134,132 Q140,124 146,132' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='88' y='128' font-size='12' fill='#0F766E' text-anchor='middle'>红磷</text><line x1='110' y1='148' x2='170' y2='148' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M158,57 L232,57 L232,120' stroke='#1A2332' stroke-width='1.5' fill='none'/><rect x='204' y='51' width='14' height='12' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='211' y='44' font-size='12' fill='#0F766E' text-anchor='middle'>止水夹</text><path d='M208.0,128 L208.0,178 Q208.0,190 220.0,190 L260.0,190 Q272.0,190 272.0,178 L272.0,128' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='205.0' y1='128' x2='275.0' y2='128' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='210' y1='150' x2='270' y2='150' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='284' y='162' font-size='12' fill='#0F766E' text-anchor='middle'>水</text>"
   },
   {
     id: "q-c9-18",
@@ -1524,7 +1529,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "红磷不足则氧气未被完全消耗，进入的水偏少，结果偏小。止水夹未夹紧会使气体受热逸出、结果偏大；伸入过慢同样导致气体逸出、结果偏大；冷却是正确操作。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<path d='M133,62 L133,74 Q133,82 108.0,84 L108.0,144 Q108.0,154 118.0,154 L162.0,154 Q172.0,154 172.0,144 L172.0,84 Q172.0,82 147,74 L147,62' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='130' y1='62' x2='150' y2='62' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M122,62 L122,52 L158,52 L158,62' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='140' y1='52' x2='140' y2='132' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M132,132 L132,142 Q132,148 140,148 Q148,148 148,142 L148,132 Z' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M134,132 Q140,124 146,132' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='88' y='128' font-size='12' fill='#0F766E' text-anchor='middle'>红磷</text><line x1='110' y1='148' x2='170' y2='148' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M158,57 L232,57 L232,120' stroke='#1A2332' stroke-width='1.5' fill='none'/><rect x='204' y='51' width='14' height='12' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='211' y='44' font-size='12' fill='#0F766E' text-anchor='middle'>止水夹</text><path d='M208.0,128 L208.0,178 Q208.0,190 220.0,190 L260.0,190 Q272.0,190 272.0,178 L272.0,128' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='205.0' y1='128' x2='275.0' y2='128' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='210' y1='150' x2='270' y2='150' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='284' y='162' font-size='12' fill='#0F766E' text-anchor='middle'>水</text>"
   },
   {
     id: "q-c9-19",
@@ -1604,7 +1610,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "铁丝燃烧放出大量热，生成的高温熔融物（Fe₃O₄）溅落会使瓶底炸裂，放水或细沙可起隔热保护作用。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<path d='M153,52 L153,64 Q153,72 124.0,74 L124.0,160 Q124.0,170 134.0,170 L186.0,170 Q196.0,170 196.0,160 L196.0,74 Q196.0,72 167,64 L167,52' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='150' y1='52' x2='170' y2='52' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='160' y1='48' x2='160' y2='96' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M150,96 Q160,88 170,96 Q160,104 150,112 Q160,120 170,112' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='196' y='100' font-size='12' fill='#0F766E' text-anchor='middle'>铁丝</text><line x1='126' y1='158' x2='194' y2='158' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='216' y='164' font-size='12' fill='#0F766E' text-anchor='middle'>水</text><text x='216' y='70' font-size='12' fill='#0F766E' text-anchor='middle'>O₂</text>"
   },
   {
     id: "q-c9-24",
@@ -1652,7 +1659,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "二氧化锰在过氧化氢分解中作催化剂，加快反应速率，本身的质量和化学性质在反应前后都不改变。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<path d='M112,88 L84,168 Q82,178 96,178 L148,178 Q162,178 160,168 L132,88' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='108' y1='88' x2='136' y2='88' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M116,88 L116,78 L128,78 L128,88' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M112,78 L112,70 L132,70 L132,78' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='122' y1='70' x2='122' y2='40' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M112,40 L122,28 L132,40 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='112' y1='40' x2='132' y2='40' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='115' y1='36' x2='129' y2='36' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='158' y='34' font-size='12' fill='#0F766E' text-anchor='middle'>H₂O₂</text><path d='M100,172 Q122,164 144,172' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='70' y='176' font-size='12' fill='#0F766E' text-anchor='middle'>MnO₂</text><path d='M132,74 L216,74 L216,110' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M209,110 L209,122 Q209,130 190.0,132 L190.0,180 Q190.0,190 200.0,190 L232.0,190 Q242.0,190 242.0,180 L242.0,132 Q242.0,130 223,122 L223,110' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='206' y1='110' x2='226' y2='110' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='186.0' y1='108' x2='246.0' y2='108' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='216' cy='138' r='2.5' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='216' cy='128' r='2.5' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='262' y='148' font-size='12' fill='#0F766E' text-anchor='middle'>O₂</text>"
   },
   {
     id: "q-c9-27",
@@ -1684,7 +1692,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "刚开始排出的气泡是装置内的空气，应等气泡连续均匀放出时再收集，否则氧气不纯。收集满后应正放在桌面（氧气密度比空气大）；导管口应伸入集气瓶底部附近。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<path d='M70,120 L70,188 Q70,198 84,198 L236,198 Q250,198 250,188 L250,120' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='66' y1='120' x2='254' y2='120' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='70' y1='138' x2='250' y2='138' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='268' y='152' font-size='12' fill='#0F766E' text-anchor='middle'>水</text><path d='M128,52 L128,70 Q128,78 118,80 L118,168 Q118,180 132,180 L168,180 Q182,180 182,168 L182,80 Q172,78 172,70 L172,52' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='124' y1='52' x2='176' y2='52' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M150,188 L150,96' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='144' y1='188' x2='156' y2='188' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='150' cy='170' r='2.5' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='150' cy='158' r='2.5' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='150' cy='146' r='2.5' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='150' cy='134' r='2.5' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='210' y='92' font-size='12' fill='#0F766E' text-anchor='middle'>O₂</text><text x='210' y='172' font-size='11' fill='#0F766E' text-anchor='middle'>导管口有气泡连续均匀放出时收集</text>"
   },
   {
     id: "q-c9-29",
@@ -1780,7 +1789,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "水通电分解时水分子分成氢原子和氧原子，再重新组合成氢分子和氧分子，证明在化学变化中分子可以再分。其余都是物理变化，分子本身没有改变。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<rect x='20' y='56' width='116' height='116' stroke='#1A2332' stroke-width='1.2' fill='none'/><rect x='188' y='56' width='112' height='116' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='78' y='46' font-size='12' fill='#1A2332' text-anchor='middle'>反应前</text><text x='244' y='46' font-size='12' fill='#1A2332' text-anchor='middle'>反应后</text><circle cx='56' cy='138' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='45' cy='131' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='67' cy='131' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='108' cy='138' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='97' cy='131' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='119' cy='131' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><text x='56' y='82' font-size='12' fill='#0F766E' text-anchor='middle'>H₂O</text><text x='108' y='82' font-size='12' fill='#0F766E' text-anchor='middle'>H₂O</text><line x1='142' y1='112' x2='178' y2='112' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M184,112 L176,108 L176,116 Z' stroke='#1A2332' stroke-width='1.2' fill='#1A2332'/><text x='163.0' y='102' font-size='12' fill='#0F766E' text-anchor='middle'>通电</text><circle cx='211' cy='108' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='221' cy='108' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='215.999' y1='108' x2='216.001' y2='108' stroke='#1A2332' stroke-width='1.2'/><circle cx='211' cy='148' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='221' cy='148' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='215.999' y1='148' x2='216.001' y2='148' stroke='#1A2332' stroke-width='1.2'/><circle cx='260' cy='128' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='276' cy='128' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><text x='216' y='88' font-size='12' fill='#0F766E' text-anchor='middle'>H₂</text><text x='268' y='100' font-size='12' fill='#0F766E' text-anchor='middle'>O₂</text>"
   },
   {
     id: "q-c9-35",
@@ -2516,7 +2526,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "滤纸紧贴漏斗内壁是正确操作，不会导致滤液浑浊。滤纸破损、液面高于滤纸边缘、仪器不干净都会使固体颗粒进入滤液。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='18' y1='192' x2='86' y2='192' stroke='#1A2332' stroke-width='2.5' fill='none'/><line x1='52' y1='192' x2='52' y2='42' stroke='#1A2332' stroke-width='2' fill='none'/><line x1='52' y1='74' x2='108' y2='74' stroke='#1A2332' stroke-width='2' fill='none'/><path d='M102.0,56 L119,92 L129,92 L146.0,56 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='119' y1='92' x2='119' y2='144' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='129' y1='92' x2='129' y2='144' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M110,58 L124,88 L138,58' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M100.0,152 L100.0,184 Q100.0,196 112.0,196 L144.0,196 Q156.0,196 156.0,184 L156.0,152' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='97.0' y1='152' x2='159.0' y2='152' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='124' y1='152' x2='206' y2='152' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M194.0,44 L194.0,66 Q194.0,78 206.0,78 L226.0,78 Q238.0,78 238.0,66 L238.0,44' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='191.0' y1='44' x2='241.0' y2='44' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M204,78 L204,84' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='206' y1='68' x2='148' y2='68' stroke='#1A2332' stroke-width='2' fill='none'/><text x='186' y='28' font-size='12' fill='#0F766E' text-anchor='middle'>玻璃棒</text><text x='124' y='208' font-size='12' fill='#0F766E' text-anchor='middle'>滤液</text><text x='70' y='208' font-size='12' fill='#0F766E' text-anchor='middle'>铁架台</text>"
   },
   {
     id: "q-c9-81",
@@ -2532,7 +2543,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "电解水\"正氧负氢\"：正极产生氧气（能使带火星木条复燃），负极产生氢气（能燃烧）。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<path d='M96,108 L96,182 Q96,192 110,192 L210,192 Q224,192 224,182 L224,108' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='92' y1='108' x2='228' y2='108' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='96' y1='122' x2='224' y2='122' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='248' y='148' font-size='12' fill='#0F766E' text-anchor='middle'>水</text><path d='M119,96 L119,172 Q119,184 132,184 Q145,184 145,172 L145,96' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='115' y1='96' x2='149' y2='96' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='119' y1='138' x2='145' y2='138' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='132' y1='180' x2='132' y2='104' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='132' y1='96' x2='132' y2='74' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M175,96 L175,172 Q175,184 188,184 Q201,184 201,172 L201,96' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='171' y1='96' x2='205' y2='96' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='175' y1='132' x2='201' y2='132' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='188' y1='180' x2='188' y2='104' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='188' y1='96' x2='188' y2='74' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='120' y1='74' x2='200' y2='74' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='152' y1='62' x2='152' y2='86' stroke='#1A2332' stroke-width='2' fill='none'/><line x1='160' y1='68' x2='160' y2='80' stroke='#1A2332' stroke-width='2' fill='none'/><text x='146' y='58' font-size='12' fill='#0F766E' text-anchor='middle'>+</text><text x='168' y='58' font-size='12' fill='#0F766E' text-anchor='middle'>−</text><circle cx='132' cy='160' r='2' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='188' cy='158' r='2' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='132' cy='148' r='2' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='188' cy='146' r='2' stroke='#1A2332' stroke-width='1.2' fill='none'/>"
   },
   {
     id: "q-c9-82",
@@ -2548,7 +2560,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "\"氢二氧一\"：负极产生的氢气体积约为正极产生的氧气体积的 2 倍，即 V(H₂):V(O₂) = 2:1。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<path d='M96,108 L96,182 Q96,192 110,192 L210,192 Q224,192 224,182 L224,108' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='92' y1='108' x2='228' y2='108' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='96' y1='122' x2='224' y2='122' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='248' y='148' font-size='12' fill='#0F766E' text-anchor='middle'>水</text><path d='M119,96 L119,172 Q119,184 132,184 Q145,184 145,172 L145,96' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='115' y1='96' x2='149' y2='96' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='119' y1='138' x2='145' y2='138' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='132' y1='180' x2='132' y2='104' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='132' y1='96' x2='132' y2='74' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M175,96 L175,172 Q175,184 188,184 Q201,184 201,172 L201,96' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='171' y1='96' x2='205' y2='96' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='175' y1='132' x2='201' y2='132' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='188' y1='180' x2='188' y2='104' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='188' y1='96' x2='188' y2='74' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='120' y1='74' x2='200' y2='74' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='152' y1='62' x2='152' y2='86' stroke='#1A2332' stroke-width='2' fill='none'/><line x1='160' y1='68' x2='160' y2='80' stroke='#1A2332' stroke-width='2' fill='none'/><text x='146' y='58' font-size='12' fill='#0F766E' text-anchor='middle'>+</text><text x='168' y='58' font-size='12' fill='#0F766E' text-anchor='middle'>−</text><circle cx='132' cy='160' r='2' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='188' cy='158' r='2' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='132' cy='148' r='2' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='188' cy='146' r='2' stroke='#1A2332' stroke-width='1.2' fill='none'/>"
   },
   {
     id: "q-c9-83",
@@ -2596,7 +2609,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "一个水分子（H₂O）由 2 个氢原子和 1 个氧原子构成。水由水分子构成（不是直接由原子构成）；元素不能论个数；水是纯净物不是混合物。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<circle cx='80' cy='110' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='69' cy='103' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='91' cy='103' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='160' cy='110' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='149' cy='103' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='171' cy='103' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='240' cy='110' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='229' cy='103' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='251' cy='103' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><text x='80' y='172' font-size='12' fill='#0F766E' text-anchor='middle'>H₂O</text><text x='160' y='172' font-size='12' fill='#0F766E' text-anchor='middle'>H₂O</text><text x='240' y='172' font-size='12' fill='#0F766E' text-anchor='middle'>H₂O</text><circle cx='120' cy='52' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><text x='140' y='56' font-size='12' fill='#0F766E' text-anchor='middle'>O</text><circle cx='180' cy='52' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><text x='198' y='56' font-size='12' fill='#0F766E' text-anchor='middle'>H</text>"
   },
   {
     id: "q-c9-86",
@@ -2628,7 +2642,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "化学反应前后原子种类、数目、质量都不变，元素种类不变，物质总质量不变。分子种类一定改变（否则不是化学反应）。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<rect x='24' y='52' width='112' height='116' stroke='#1A2332' stroke-width='1.2' fill='none'/><rect x='184' y='52' width='112' height='116' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='80' y='44' font-size='12' fill='#1A2332' text-anchor='middle'>反应前</text><text x='240' y='44' font-size='12' fill='#1A2332' text-anchor='middle'>反应后</text><circle cx='55' cy='100' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='65' cy='100' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='59.999' y1='100' x2='60.001' y2='100' stroke='#1A2332' stroke-width='1.2'/><circle cx='55' cy='140' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='65' cy='140' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='59.999' y1='140' x2='60.001' y2='140' stroke='#1A2332' stroke-width='1.2'/><circle cx='105' cy='120' r='7' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='119' cy='120' r='7' stroke='#1A2332' stroke-width='1.5' fill='none'/><text x='60' y='82' font-size='12' fill='#0F766E' text-anchor='middle'>H₂</text><text x='112' y='100' font-size='12' fill='#0F766E' text-anchor='middle'>O₂</text><line x1='142' y1='110' x2='174' y2='110' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M180,110 L172,106 L172,114 Z' stroke='#1A2332' stroke-width='1.2' fill='#1A2332'/><text x='161.0' y='100' font-size='12' fill='#0F766E' text-anchor='middle'>点燃</text><circle cx='212' cy='130' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='201' cy='123' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='223' cy='123' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='262' cy='130' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='251' cy='123' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='273' cy='123' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><text x='212' y='82' font-size='12' fill='#0F766E' text-anchor='middle'>H₂O</text><text x='262' y='82' font-size='12' fill='#0F766E' text-anchor='middle'>H₂O</text>"
   },
   {
     id: "q-c9-88",
@@ -2676,7 +2691,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "白磷燃烧放热会使气体膨胀逸出，若不密闭则反应后称量质量偏小，无法验证质量守恒。密闭是为了保证称量的是全部反应物和生成物。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<path d='M118,96 L92,172 Q90,182 104,182 L156,182 Q170,182 168,172 L142,96' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='114' y1='96' x2='146' y2='96' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M122,96 L122,86 L138,86 L138,96' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M118,86 L118,76 L142,76 L142,86' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='130' y1='76' x2='130' y2='52' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='130' cy='40' r='16' stroke='#1A2332' stroke-width='1.5' fill='none'/><text x='178' y='36' font-size='12' fill='#0F766E' text-anchor='middle'>气球</text><path d='M112,176 Q130,168 148,176' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='84' y='180' font-size='12' fill='#0F766E' text-anchor='middle'>白磷</text><text x='130' y='208' font-size='12' fill='#0F766E' text-anchor='middle'>密闭容器</text>"
   },
   {
     id: "q-c9-91",
@@ -2740,7 +2756,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "化学方程式表示反应条件（点燃）和质量关系，氢气和氧气常温混合不反应，必须点燃。A、B、C 都是方程式能表示的意义。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<rect x='20' y='56' width='124' height='112' stroke='#1A2332' stroke-width='1.2' fill='none'/><rect x='188' y='56' width='112' height='112' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='51' cy='96' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='61' cy='96' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='55.999' y1='96' x2='56.001' y2='96' stroke='#1A2332' stroke-width='1.2'/><circle cx='51' cy='136' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='61' cy='136' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='55.999' y1='136' x2='56.001' y2='136' stroke='#1A2332' stroke-width='1.2'/><circle cx='104' cy='116' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='120' cy='116' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><text x='56' y='78' font-size='12' fill='#0F766E' text-anchor='middle'>H₂</text><text x='112' y='92' font-size='12' fill='#0F766E' text-anchor='middle'>O₂</text><line x1='150' y1='112' x2='178' y2='112' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M184,112 L176,108 L176,116 Z' stroke='#1A2332' stroke-width='1.2' fill='#1A2332'/><text x='167.0' y='102' font-size='12' fill='#0F766E' text-anchor='middle'>点燃</text><circle cx='216' cy='132' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='205' cy='125' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='227' cy='125' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='268' cy='132' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='257' cy='125' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='279' cy='125' r='5' stroke='#1A2332' stroke-width='1.5' fill='none'/><text x='216' y='80' font-size='12' fill='#0F766E' text-anchor='middle'>H₂O</text><text x='268' y='80' font-size='12' fill='#0F766E' text-anchor='middle'>H₂O</text>"
   },
   {
     id: "q-c9-95",
@@ -2836,7 +2853,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "化学方程式中的\"+\"读\"和/与\"，\"=\"读\"生成/反应生成\"，不能读作\"加\"\"等于\"。B、C、D 都是正确的读法。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<rect x='28' y='60' width='108' height='104' stroke='#1A2332' stroke-width='1.2' fill='none'/><rect x='192' y='60' width='100' height='104' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='60' cy='112' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='102' cy='112' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='118' cy='112' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><text x='60' y='88' font-size='12' fill='#0F766E' text-anchor='middle'>C</text><text x='110' y='88' font-size='12' fill='#0F766E' text-anchor='middle'>O₂</text><line x1='142' y1='112' x2='182' y2='112' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M188,112 L180,108 L180,116 Z' stroke='#1A2332' stroke-width='1.2' fill='#1A2332'/><text x='165.0' y='102' font-size='12' fill='#0F766E' text-anchor='middle'>点燃</text><circle cx='242' cy='118' r='7' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='228' cy='118' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='256' cy='118' r='8' stroke='#1A2332' stroke-width='1.5' fill='none'/><text x='242' y='88' font-size='12' fill='#0F766E' text-anchor='middle'>CO₂</text>"
   },
   {
     id: "q-c9-101",
@@ -3044,7 +3062,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "木炭还原氧化铜需要高温，酒精灯加网罩可以集中火焰、提高温度，满足反应条件。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<g transform='rotate(-18,150,110)'><path d='M96,96 L96,152 Q96,164 112,164 Q128,164 128,152 L128,96' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='92' y1='96' x2='132' y2='96' stroke='#1A2332' stroke-width='1.5' fill='none'/></g><path d='M104,146 Q118,138 132,146' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='60' y='128' font-size='12' fill='#0F766E' text-anchor='middle'>木炭+CuO</text><path d='M132,100 L228,100 L228,132' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M219,128 L219,182 Q219,194 228,194 Q237,194 237,182 L237,128' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='215.0' y1='128' x2='241.0' y2='128' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='219' y1='160' x2='237' y2='160' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='272' y='168' font-size='12' fill='#0F766E' text-anchor='middle'>澄清石灰水</text><path d='M92.0,196 L92.0,176 Q92.0,170 100.0,170 L124.0,170 Q132.0,170 132.0,176 L132.0,196 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M105,170 L105,162 L119,162 L119,170' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='112' y1='162' x2='112' y2='156' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M112,130 Q103,146 106,156 L118,156 Q121,146 112,130' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M112,140 Q107,148 109,154 L115,154 Q117,148 112,140' stroke='#1A2332' stroke-width='1' fill='none'/><rect x='88' y='148' width='48' height='8' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='96' y1='148' x2='96' y2='156' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='104' y1='148' x2='104' y2='156' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='112' y1='148' x2='112' y2='156' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='120' y1='148' x2='120' y2='156' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='128' y1='148' x2='128' y2='156' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='60' y='168' font-size='12' fill='#0F766E' text-anchor='middle'>网罩</text>"
   },
   {
     id: "q-c9-114",
@@ -3076,7 +3095,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "用大理石（石灰石）和稀盐酸：CaCO₃ + 2HCl = CaCl₂ + H₂O + CO₂↑。稀硫酸会生成微溶 CaSO₄ 覆盖固体阻止反应；碳酸钠与酸反应太快不易收集；木炭燃烧法不便于收集验满。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<path d='M112,88 L84,168 Q82,178 96,178 L148,178 Q162,178 160,168 L132,88' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='108' y1='88' x2='136' y2='88' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M116,88 L116,78 L128,78 L128,88' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M112,78 L112,70 L132,70 L132,78' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='122' y1='70' x2='122' y2='38' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M112,38 L122,26 L132,38 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='112' y1='38' x2='132' y2='38' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M104,170 Q112,162 120,170' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M124,172 Q132,164 140,172' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M132,74 L216,74 L216,112' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M209,112 L209,124 Q209,132 190.0,134 L190.0,182 Q190.0,192 200.0,192 L232.0,192 Q242.0,192 242.0,182 L242.0,134 Q242.0,132 223,124 L223,112' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='206' y1='112' x2='226' y2='112' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='186.0' y1='110' x2='246.0' y2='110' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='216' cy='140' r='2.5' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='216' cy='130' r='2.5' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='264' y='150' font-size='12' fill='#0F766E' text-anchor='middle'>CO₂</text>"
   },
   {
     id: "q-c9-116",
@@ -3636,7 +3656,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "Fe + CuSO₄ = FeSO₄ + Cu：铁置换出铜（红色），溶液由蓝色（Cu²⁺）变为浅绿色（Fe²⁺）。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<path d='M116.0,72 L116.0,170 Q116.0,182 128.0,182 L192.0,182 Q204.0,182 204.0,170 L204.0,72' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='113.0' y1='72' x2='207.0' y2='72' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='116' y1='118' x2='204' y2='118' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='244' y='140' font-size='12' fill='#0F766E' text-anchor='middle'>CuSO₄溶液</text><rect x='154' y='48' width='12' height='92' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M154,140 L160,152 L166,140' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='120' y='44' font-size='12' fill='#0F766E' text-anchor='middle'>铁钉</text>"
   },
   {
     id: "q-c9-151",
@@ -3684,7 +3705,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "Zn 排在 H 前，与稀盐酸反应生成 H₂（有气泡）；Cu 排在 H 后，不与稀盐酸反应（无气泡）。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<path d='M99,56 L99,154 Q99,166 110,166 Q121,166 121,154 L121,56' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='95.0' y1='56' x2='125.0' y2='56' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M205,56 L205,154 Q205,166 216,166 Q227,166 227,154 L227,56' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='201.0' y1='56' x2='231.0' y2='56' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='99' y1='110' x2='121' y2='110' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='205' y1='110' x2='227' y2='110' stroke='#1A2332' stroke-width='1.2' fill='none'/><rect x='105' y='78' width='10' height='58' stroke='#1A2332' stroke-width='1.2' fill='none'/><rect x='211' y='78' width='10' height='58' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='110' y='48' font-size='12' fill='#0F766E' text-anchor='middle'>Zn</text><text x='216' y='48' font-size='12' fill='#0F766E' text-anchor='middle'>Cu</text><text x='110' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>稀盐酸</text><text x='216' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>稀盐酸</text>"
   },
   {
     id: "q-c9-154",
@@ -4260,7 +4282,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "恰好褪色说明 NaOH 与 HCl 恰好完全反应：NaOH + HCl = NaCl + H₂O，溶质只有 NaCl。若盐酸过量才会含 HCl。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<path d='M120.0,96 L120.0,168 Q120.0,180 132.0,180 L188.0,180 Q200.0,180 200.0,168 L200.0,96' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='117.0' y1='96' x2='203.0' y2='96' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='120' y1='130' x2='200' y2='130' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='160' y='206' font-size='12' fill='#0F766E' text-anchor='middle'>NaOH溶液（滴有酚酞）</text><path d='M154,34 L154,18 L166,18 L166,34 L160,42 Z' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='154' y1='34' x2='166' y2='34' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='160' y1='42' x2='160' y2='58' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='160' cy='66' r='3' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='220' y='40' font-size='12' fill='#0F766E' text-anchor='middle'>稀盐酸</text><line x1='196' y1='78' x2='176' y2='150' stroke='#1A2332' stroke-width='2' fill='none'/>"
   },
   {
     id: "q-c9-190",

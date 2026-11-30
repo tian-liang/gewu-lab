@@ -29,7 +29,8 @@ export const knowledgePoints: KnowledgePoint[] = [
     prerequisites: [],
     nexts: [
       "kp-p9-2"
-    ]
+    ],
+    figure: "<text x='170' y='36' font-size='12' fill='#0F766E' text-anchor='middle'>分子在永不停息地做无规则运动</text>\n<rect x='45' y='60' width='110' height='105' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<rect x='195' y='60' width='110' height='105' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<circle cx='70' cy='85' r='3' fill='#1A2332'/>\n<circle cx='105' cy='80' r='3' fill='#1A2332'/>\n<circle cx='135' cy='95' r='3' fill='#1A2332'/>\n<circle cx='75' cy='125' r='3' fill='#1A2332'/>\n<circle cx='110' cy='120' r='3' fill='#1A2332'/>\n<circle cx='138' cy='140' r='3' fill='#1A2332'/>\n<path d='M73,85 L92,80' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M86,78 L93,80 L87,84' fill='#1A2332'/>\n<path d='M108,80 L126,90' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M120,86 L127,91 L120,93' fill='#1A2332'/>\n<path d='M138,95 L150,84' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M145,83 L151,83 L148,89' fill='#1A2332'/>\n<path d='M78,125 L94,132' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M88,128 L95,133 L88,135' fill='#1A2332'/>\n<path d='M113,120 L130,114' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M124,112 L131,114 L125,118' fill='#1A2332'/>\n<path d='M141,140 L152,152' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M146,147 L153,153 L146,155' fill='#1A2332'/>\n<circle cx='218' cy='85' r='3' fill='#1A2332'/>\n<circle cx='250' cy='82' r='3' fill='#1A2332'/>\n<circle cx='282' cy='92' r='3' fill='#1A2332'/>\n<circle cx='222' cy='125' r='3' fill='#1A2332'/>\n<circle cx='255' cy='120' r='3' fill='#1A2332'/>\n<circle cx='285' cy='142' r='3' fill='#1A2332'/>\n<path d='M221,85 L230,84' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M226,81 L231,84 L226,88' fill='#1A2332'/>\n<path d='M253,82 L261,85' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M257,81 L262,85 L256,87' fill='#1A2332'/>\n<path d='M285,92 L292,89' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M288,87 L293,89 L288,93' fill='#1A2332'/>\n<path d='M225,125 L233,128' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M229,124 L234,128 L228,130' fill='#1A2332'/>\n<path d='M258,120 L266,123' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M262,119 L267,123 L261,125' fill='#1A2332'/>\n<path d='M288,142 L295,150' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M291,146 L296,151 L289,152' fill='#1A2332'/>\n<text x='100' y='185' font-size='12' fill='#1A2332' text-anchor='middle'>热水</text>\n<text x='250' y='185' font-size='12' fill='#1A2332' text-anchor='middle'>冷水</text>\n<text x='170' y='204' font-size='11' fill='#0F766E' text-anchor='middle'>温度越高，分子运动越剧烈（扩散越快）</text>"
   },
   {
     id: "kp-p9-2",
@@ -275,7 +276,8 @@ export const knowledgePoints: KnowledgePoint[] = [
     ],
     nexts: [
       "kp-p9-9"
-    ]
+    ],
+    figure: "<text x='85' y='28' font-size='12' fill='#1A2332' text-anchor='middle'>串联</text>\n<line x1='45' y1='55' x2='140' y2='55' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='45' y1='55' x2='45' y2='145' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='45' y1='145' x2='80' y2='145' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='90' y1='145' x2='140' y2='145' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='140' y1='55' x2='140' y2='145' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='80' y1='137' x2='80' y2='153' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='90' y1='141' x2='90' y2='149' stroke='#1A2332' stroke-width='1.5'/>\n<circle cx='92' cy='55' r='9' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M86,49 L98,61 M86,61 L98,49' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='92' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>L₁</text>\n<circle cx='140' cy='100' r='9' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M134,94 L146,106 M134,106 L146,94' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='158' y='104' font-size='12' fill='#1A2332' text-anchor='middle'>L₂</text>\n<text x='85' y='178' font-size='12' fill='#0F766E' text-anchor='middle'>I = I₁ = I₂</text>\n<text x='240' y='28' font-size='12' fill='#1A2332' text-anchor='middle'>并联</text>\n<line x1='190' y1='55' x2='300' y2='55' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='190' y1='55' x2='190' y2='145' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='190' y1='145' x2='235' y2='145' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='245' y1='145' x2='300' y2='145' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='300' y1='55' x2='300' y2='145' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='235' y1='137' x2='235' y2='153' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='245' y1='141' x2='245' y2='149' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='225' y1='55' x2='225' y2='145' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='270' y1='55' x2='270' y2='145' stroke='#1A2332' stroke-width='1.5'/>\n<circle cx='225' cy='100' r='9' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M219,94 L231,106 M219,106 L231,94' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<circle cx='270' cy='100' r='9' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M264,94 L276,106 M264,106 L276,94' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<circle cx='225' cy='55' r='2.5' fill='#1A2332'/>\n<circle cx='270' cy='55' r='2.5' fill='#1A2332'/>\n<circle cx='225' cy='145' r='2.5' fill='#1A2332'/>\n<circle cx='270' cy='145' r='2.5' fill='#1A2332'/>\n<text x='210' y='88' font-size='12' fill='#1A2332' text-anchor='middle'>L₁</text>\n<text x='288' y='88' font-size='12' fill='#1A2332' text-anchor='middle'>L₂</text>\n<text x='240' y='178' font-size='12' fill='#0F766E' text-anchor='middle'>I = I₁ + I₂</text>"
   },
   {
     id: "kp-p9-9",
@@ -380,7 +382,8 @@ export const knowledgePoints: KnowledgePoint[] = [
     ],
     nexts: [
       "kp-p9-12"
-    ]
+    ],
+    figure: "<text x='160' y='30' font-size='12' fill='#1A2332' text-anchor='middle'>滑动变阻器</text>\n<line x1='55' y1='70' x2='195' y2='70' stroke='#1A2332' stroke-width='2.5'/>\n<rect x='60' y='95' width='130' height='20' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M72,95 L72,115 M84,95 L84,115 M96,95 L96,115 M108,95 L108,115 M120,95 L120,115 M132,95 L132,115 M144,95 L144,115 M156,95 L156,115 M168,95 L168,115 M180,95 L180,115' stroke='#1A2332' stroke-width='1' fill='none'/>\n<rect x='115' y='62' width='22' height='33' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M118,70 L134,70' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<circle cx='55' cy='70' r='3.5' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<circle cx='195' cy='70' r='3.5' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<circle cx='60' cy='115' r='3.5' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<circle cx='190' cy='115' r='3.5' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='55' y='56' font-size='11' fill='#1A2332' text-anchor='middle'>接线柱</text>\n<text x='195' y='56' font-size='11' fill='#1A2332' text-anchor='middle'>接线柱</text>\n<text x='126' y='52' font-size='11' fill='#1A2332' text-anchor='middle'>滑片</text>\n<text x='125' y='132' font-size='11' fill='#1A2332' text-anchor='middle'>电阻丝（接入长度 L）</text>\n<text x='160' y='158' font-size='11' fill='#0F766E' text-anchor='middle'>原理：接入电阻线越长，电阻越大</text>\n<text x='160' y='176' font-size='11' fill='#0F766E' text-anchor='middle'>接法：一上一下，与被控元件串联</text>\n<text x='160' y='194' font-size='11' fill='#0F766E' text-anchor='middle'>R接入 ∝ L，改变 L 从而改变电流</text>"
   },
   {
     id: "kp-p9-12",
@@ -416,7 +419,8 @@ export const knowledgePoints: KnowledgePoint[] = [
     ],
     nexts: [
       "kp-p9-13"
-    ]
+    ],
+    figure: "<line x1='50' y1='60' x2='125' y2='60' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='161' y1='60' x2='250' y2='60' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='50' y1='60' x2='50' y2='100' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='50' y1='110' x2='50' y2='150' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='42' y1='100' x2='58' y2='100' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='46' y1='110' x2='54' y2='110' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='50' y1='150' x2='250' y2='150' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='250' y1='60' x2='250' y2='93' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='250' y1='117' x2='250' y2='150' stroke='#1A2332' stroke-width='1.5'/>\n<rect x='125' y='53' width='36' height='14' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='143' y='44' font-size='12' fill='#1A2332' text-anchor='middle'>R</text>\n<circle cx='250' cy='105' r='12' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='250' y='110' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<circle cx='143' cy='115' r='12' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='143' y='120' font-size='12' fill='#1A2332' text-anchor='middle'>V</text>\n<line x1='125' y1='60' x2='125' y2='115' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='131' y1='115' x2='131' y2='115' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='155' y1='115' x2='161' y2='115' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='161' y1='60' x2='161' y2='115' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='125' y1='115' x2='131' y2='115' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='155' y1='115' x2='155' y2='115' stroke='#1A2332' stroke-width='1.5'/>\n<text x='100' y='192' font-size='13' fill='#0F766E' text-anchor='middle'>U = IR</text>\n<text x='210' y='192' font-size='13' fill='#0F766E' text-anchor='middle'>I = U/R</text>\n<text x='155' y='192' font-size='12' fill='#0F766E' text-anchor='middle'>R = U/I</text>"
   },
   {
     id: "kp-p9-13",
@@ -489,7 +493,8 @@ export const knowledgePoints: KnowledgePoint[] = [
     ],
     nexts: [
       "kp-p9-15"
-    ]
+    ],
+    figure: "<text x='90' y='30' font-size='12' fill='#1A2332' text-anchor='middle'>串联</text>\n<line x1='40' y1='55' x2='55' y2='55' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='85' y1='55' x2='95' y2='55' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='125' y1='55' x2='140' y2='55' stroke='#1A2332' stroke-width='1.5'/>\n<rect x='55' y='48' width='30' height='14' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<rect x='95' y='48' width='30' height='14' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='70' y='40' font-size='11' fill='#1A2332' text-anchor='middle'>R₁</text>\n<text x='110' y='40' font-size='11' fill='#1A2332' text-anchor='middle'>R₂</text>\n<line x1='40' y1='55' x2='40' y2='125' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='140' y1='55' x2='140' y2='125' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='40' y1='125' x2='80' y2='125' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='90' y1='125' x2='140' y2='125' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='80' y1='118' x2='80' y2='132' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='90' y1='121' x2='90' y2='129' stroke='#1A2332' stroke-width='1.5'/>\n<text x='90' y='150' font-size='12' fill='#0F766E' text-anchor='middle'>R串 = R₁ + R₂</text>\n<text x='240' y='30' font-size='12' fill='#1A2332' text-anchor='middle'>并联</text>\n<line x1='185' y1='55' x2='295' y2='55' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='185' y1='55' x2='185' y2='125' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='295' y1='55' x2='295' y2='125' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='185' y1='125' x2='235' y2='125' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='245' y1='125' x2='295' y2='125' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='235' y1='118' x2='235' y2='132' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='245' y1='121' x2='245' y2='129' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='215' y1='55' x2='215' y2='125' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='270' y1='55' x2='270' y2='125' stroke='#1A2332' stroke-width='1.5'/>\n<rect x='208' y='78' width='14' height='28' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<rect x='263' y='78' width='14' height='28' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='198' y='96' font-size='11' fill='#1A2332' text-anchor='middle'>R₁</text>\n<text x='288' y='96' font-size='11' fill='#1A2332' text-anchor='middle'>R₂</text>\n<circle cx='215' cy='55' r='2.5' fill='#1A2332'/>\n<circle cx='270' cy='55' r='2.5' fill='#1A2332'/>\n<circle cx='215' cy='125' r='2.5' fill='#1A2332'/>\n<circle cx='270' cy='125' r='2.5' fill='#1A2332'/>\n<text x='240' y='150' font-size='12' fill='#0F766E' text-anchor='middle'>1/R并 = 1/R₁ + 1/R₂</text>\n<text x='160' y='175' font-size='10' fill='#0F766E' text-anchor='middle'>串联分压 U₁/U₂ = R₁/R₂</text>\n<text x='160' y='192' font-size='10' fill='#0F766E' text-anchor='middle'>并联分流 I₁/I₂ = R₂/R₁</text>"
   },
   {
     id: "kp-p9-15",
@@ -1855,7 +1860,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "串联电路中电流处处相等：I = I₁ = I₂。电流像水流过一条水管，各处流量相同，与用电器规格无关。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='45' y1='60' x2='64' y2='60'/><line x1='64' y1='48' x2='64' y2='72'/><line x1='78' y1='54' x2='78' y2='66'/><line x1='78' y1='60' x2='275' y2='60'/><line x1='275' y1='60' x2='275' y2='170'/><line x1='275' y1='170' x2='234' y2='170'/><circle cx='222' cy='170' r='12'/><line x1='214' y1='162' x2='230' y2='178'/><line x1='230' y1='162' x2='214' y2='178'/><line x1='210' y1='170' x2='146' y2='170'/><circle cx='134' cy='170' r='12'/><line x1='126' y1='162' x2='142' y2='178'/><line x1='142' y1='162' x2='126' y2='178'/><line x1='122' y1='170' x2='45' y2='170'/><line x1='45' y1='170' x2='45' y2='60'/><text x='134' y='145' font-size='12' fill='#0F766E' text-anchor='middle'>0.3 A</text><text x='134' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>L₁</text><text x='222' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>L₂</text></g>"
   },
   {
     id: "q-p9-53",
@@ -1871,7 +1877,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "并联电路干路电流等于各支路电流之和：I = I₁ + I₂，故 I₂ = I − I₁ = 1.2 A − 0.5 A = 0.7 A。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='105' y1='55' x2='125' y2='55'/><line x1='125' y1='43' x2='125' y2='67'/><line x1='139' y1='49' x2='139' y2='61'/><line x1='139' y1='55' x2='215' y2='55'/><line x1='105' y1='55' x2='105' y2='165'/><line x1='215' y1='55' x2='215' y2='165'/><line x1='105' y1='95' x2='137' y2='95'/><rect x='137' y='88' width='36' height='14'/><line x1='173' y1='95' x2='215' y2='95'/><line x1='105' y1='140' x2='137' y2='140'/><rect x='137' y='133' width='36' height='14'/><line x1='173' y1='140' x2='215' y2='140'/><text x='172' y='42' font-size='12' fill='#0F766E' text-anchor='middle'>1.2 A</text><text x='155' y='82' font-size='12' fill='#0F766E' text-anchor='middle'>0.5 A</text></g>"
   },
   {
     id: "q-p9-54",
@@ -1903,7 +1910,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "串联电路电流处处相等，电流同时通过两灯，不可能\"电流太小只够亮一盏\"。若 L₂ 断路则两灯都不亮；L₂ 亮不亮还取决于实际功率。L₂ 被短路时电流绕过 L₂，L₂ 不亮而 L₁ 可能更亮。故最可能的原因是 L₂ 被短路。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='45' y1='55' x2='64' y2='55'/><line x1='64' y1='43' x2='64' y2='67'/><line x1='78' y1='49' x2='78' y2='61'/><line x1='78' y1='55' x2='180' y2='55'/><circle cx='180' cy='55' r='2.5' fill='#1A2332'/><line x1='180' y1='55' x2='202' y2='55'/><line x1='202' y1='55' x2='275' y2='55'/><line x1='275' y1='55' x2='275' y2='170'/><line x1='275' y1='170' x2='234' y2='170'/><circle cx='222' cy='170' r='12'/><line x1='214' y1='162' x2='230' y2='178'/><line x1='230' y1='162' x2='214' y2='178'/><line x1='210' y1='170' x2='146' y2='170'/><circle cx='134' cy='170' r='12'/><line x1='126' y1='162' x2='142' y2='178'/><line x1='142' y1='162' x2='126' y2='178'/><line x1='122' y1='170' x2='45' y2='170'/><line x1='45' y1='170' x2='45' y2='55'/><text x='134' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>L₁</text><text x='222' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>L₂</text></g>"
   },
   {
     id: "q-p9-56",
@@ -2143,7 +2151,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "灯泡变暗说明电流变小、接入电阻变大，即接入电路的电阻线变长。滑片向右移动时接入的电阻线变长，说明滑片在远离所接的下方接线柱，因此应接左下接线柱 A 和任意一个上方接线柱（C 或 D）。同时接 C、D 两个上方接线柱相当于接入一根导线，电阻几乎为零；同时接 A、B 两个下方接线柱等于接入固定的最大电阻，滑片移动都不起作用。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='45' y1='55' x2='64' y2='55'/><line x1='64' y1='43' x2='64' y2='67'/><line x1='78' y1='49' x2='78' y2='61'/><line x1='78' y1='55' x2='275' y2='55'/><line x1='275' y1='55' x2='275' y2='170'/><line x1='275' y1='170' x2='232' y2='170'/><rect x='196' y='163' width='36' height='14'/><line x1='200' y1='150' x2='228' y2='150'/><path d='M214,150 L214,162'/><path d='M210,158 L214,162 L218,158'/><line x1='196' y1='170' x2='152' y2='170'/><circle cx='140' cy='170' r='12'/><line x1='132' y1='162' x2='148' y2='178'/><line x1='148' y1='162' x2='132' y2='178'/><line x1='128' y1='170' x2='45' y2='170'/><line x1='45' y1='170' x2='45' y2='55'/><text x='188' y='146' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='240' y='146' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='190' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='238' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='140' y='145' font-size='12' fill='#1A2332' text-anchor='middle'>L</text><text x='214' y='132' font-size='12' fill='#0F766E' text-anchor='middle'>滑片右移</text></g>"
   },
   {
     id: "q-p9-71",
@@ -2223,7 +2232,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "串联电路中电流处处相等，与各段电阻大小无关，所以电流之比为 1:1。电压之比才等于电阻之比（2:3）。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='45' y1='60' x2='64' y2='60'/><line x1='64' y1='48' x2='64' y2='72'/><line x1='78' y1='54' x2='78' y2='66'/><line x1='78' y1='60' x2='275' y2='60'/><line x1='275' y1='60' x2='275' y2='170'/><line x1='275' y1='170' x2='236' y2='170'/><rect x='200' y='163' width='36' height='14'/><line x1='200' y1='170' x2='156' y2='170'/><rect x='120' y='163' width='36' height='14'/><line x1='120' y1='170' x2='45' y2='170'/><line x1='45' y1='170' x2='45' y2='60'/><text x='138' y='155' font-size='12' fill='#1A2332' text-anchor='middle'>甲</text><text x='218' y='155' font-size='12' fill='#1A2332' text-anchor='middle'>乙</text><text x='160' y='45' font-size='12' fill='#0F766E' text-anchor='middle'>R甲:R乙=2:3</text></g>"
   },
   {
     id: "q-p9-76",
@@ -2255,7 +2265,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "串联总电阻 R = 10 Ω + 20 Ω = 30 Ω，电路电流 I = U/R = 6 V ÷ 30 Ω = 0.2 A。串联电流处处相等，通过 10 Ω 电阻的电流也是 0.2 A。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='45' y1='60' x2='64' y2='60'/><line x1='64' y1='48' x2='64' y2='72'/><line x1='78' y1='54' x2='78' y2='66'/><line x1='78' y1='60' x2='275' y2='60'/><line x1='275' y1='60' x2='275' y2='170'/><line x1='275' y1='170' x2='236' y2='170'/><rect x='200' y='163' width='36' height='14'/><text x='218' y='158' font-size='12' fill='#0F766E' text-anchor='middle'>R₂=20Ω</text><line x1='200' y1='170' x2='156' y2='170'/><rect x='120' y='163' width='36' height='14'/><text x='138' y='158' font-size='12' fill='#0F766E' text-anchor='middle'>R₁=10Ω</text><line x1='120' y1='170' x2='45' y2='170'/><line x1='45' y1='170' x2='45' y2='60'/><text x='71' y='42' font-size='12' fill='#0F766E' text-anchor='middle'>6 V</text></g>"
   },
   {
     id: "q-p9-78",
@@ -2335,7 +2346,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "电流表无示数说明电路断路；电压表有示数且接近电源电压，说明电压表通过其他元件与电源两极连通，测的是电源电压，即与电压表并联的电阻断路了。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='45' y1='48' x2='64' y2='48'/><line x1='64' y1='36' x2='64' y2='60'/><line x1='78' y1='42' x2='78' y2='54'/><line x1='78' y1='48' x2='180' y2='48'/><circle cx='180' cy='48' r='2.5' fill='#1A2332'/><line x1='180' y1='48' x2='202' y2='48'/><line x1='202' y1='48' x2='275' y2='48'/><line x1='275' y1='48' x2='275' y2='93'/><circle cx='275' cy='105' r='12'/><text x='275' y='109' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><line x1='275' y1='117' x2='275' y2='165'/><line x1='275' y1='165' x2='251' y2='165'/><rect x='215' y='158' width='36' height='14'/><line x1='219' y1='145' x2='247' y2='145'/><path d='M233,145 L233,157'/><path d='M229,153 L233,157 L237,153'/><line x1='215' y1='165' x2='176' y2='165'/><rect x='140' y='158' width='36' height='14'/><line x1='140' y1='165' x2='45' y2='165'/><line x1='45' y1='165' x2='45' y2='48'/><line x1='140' y1='165' x2='140' y2='118'/><line x1='140' y1='118' x2='146' y2='118'/><circle cx='158' cy='118' r='12'/><text x='158' y='122' font-size='12' fill='#1A2332' text-anchor='middle'>V</text><line x1='170' y1='118' x2='176' y2='118'/><line x1='176' y1='118' x2='176' y2='165'/><text x='158' y='148' font-size='12' fill='#1A2332' text-anchor='middle'>R</text></g>"
   },
   {
     id: "q-p9-83",
@@ -2367,7 +2379,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "电压表内阻很大，串联在电路中使电流几乎为零，电流表几乎无示数；电压表测的是电源电压。因为电流极小，一般不会烧坏电表，但实验无法进行。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='45' y1='48' x2='64' y2='48'/><line x1='64' y1='36' x2='64' y2='60'/><line x1='78' y1='42' x2='78' y2='54'/><line x1='78' y1='48' x2='180' y2='48'/><circle cx='180' cy='48' r='2.5' fill='#1A2332'/><line x1='180' y1='48' x2='202' y2='48'/><line x1='202' y1='48' x2='275' y2='48'/><line x1='275' y1='48' x2='275' y2='73'/><circle cx='275' cy='85' r='12'/><text x='275' y='89' font-size='12' fill='#1A2332' text-anchor='middle'>V</text><line x1='275' y1='97' x2='275' y2='165'/><line x1='275' y1='165' x2='176' y2='165'/><rect x='140' y='158' width='36' height='14'/><line x1='140' y1='165' x2='45' y2='165'/><line x1='45' y1='165' x2='45' y2='48'/><line x1='140' y1='165' x2='140' y2='118'/><line x1='140' y1='118' x2='146' y2='118'/><circle cx='158' cy='118' r='12'/><text x='158' y='122' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><line x1='170' y1='118' x2='176' y2='118'/><line x1='176' y1='118' x2='176' y2='165'/><text x='158' y='148' font-size='12' fill='#1A2332' text-anchor='middle'>R</text></g>"
   },
   {
     id: "q-p9-85",
@@ -2383,7 +2396,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "量程选小导致指针打满偏，实际电流超过量程上限，而读数只能读到满偏刻度，即读出的电流比真实值偏小。由 R = U/I，分母偏小，算出的电阻值偏大。应换用更大量程重新测量。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='45' y1='48' x2='64' y2='48'/><line x1='64' y1='36' x2='64' y2='60'/><line x1='78' y1='42' x2='78' y2='54'/><line x1='78' y1='48' x2='180' y2='48'/><circle cx='180' cy='48' r='2.5' fill='#1A2332'/><line x1='180' y1='48' x2='202' y2='48'/><line x1='202' y1='48' x2='275' y2='48'/><line x1='275' y1='48' x2='275' y2='93'/><circle cx='275' cy='105' r='12'/><text x='275' y='109' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><line x1='275' y1='117' x2='275' y2='165'/><line x1='275' y1='165' x2='251' y2='165'/><rect x='215' y='158' width='36' height='14'/><line x1='219' y1='145' x2='247' y2='145'/><path d='M233,145 L233,157'/><path d='M229,153 L233,157 L237,153'/><line x1='215' y1='165' x2='176' y2='165'/><rect x='140' y='158' width='36' height='14'/><line x1='140' y1='165' x2='45' y2='165'/><line x1='45' y1='165' x2='45' y2='48'/><line x1='140' y1='165' x2='140' y2='118'/><line x1='140' y1='118' x2='146' y2='118'/><circle cx='158' cy='118' r='12'/><text x='158' y='122' font-size='12' fill='#1A2332' text-anchor='middle'>V</text><line x1='170' y1='118' x2='176' y2='118'/><line x1='176' y1='118' x2='176' y2='165'/><text x='158' y='148' font-size='12' fill='#1A2332' text-anchor='middle'>R</text></g>"
   },
   {
     id: "q-p9-86",
@@ -2399,7 +2413,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "电流表示数偏大（含电压表分流），由 R = U/I，分母偏大导致计算出的电阻偏小。这是由于电压表内阻不是无穷大带来的系统误差。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='45' y1='48' x2='64' y2='48'/><line x1='64' y1='36' x2='64' y2='60'/><line x1='78' y1='42' x2='78' y2='54'/><line x1='78' y1='48' x2='180' y2='48'/><circle cx='180' cy='48' r='2.5' fill='#1A2332'/><line x1='180' y1='48' x2='202' y2='48'/><line x1='202' y1='48' x2='275' y2='48'/><line x1='275' y1='48' x2='275' y2='93'/><circle cx='275' cy='105' r='12'/><text x='275' y='109' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><line x1='275' y1='117' x2='275' y2='165'/><line x1='275' y1='165' x2='251' y2='165'/><rect x='215' y='158' width='36' height='14'/><line x1='219' y1='145' x2='247' y2='145'/><path d='M233,145 L233,157'/><path d='M229,153 L233,157 L237,153'/><line x1='215' y1='165' x2='176' y2='165'/><rect x='140' y='158' width='36' height='14'/><line x1='140' y1='165' x2='45' y2='165'/><line x1='45' y1='165' x2='45' y2='48'/><line x1='140' y1='165' x2='140' y2='118'/><line x1='140' y1='118' x2='146' y2='118'/><circle cx='158' cy='118' r='12'/><text x='158' y='122' font-size='12' fill='#1A2332' text-anchor='middle'>V</text><line x1='170' y1='118' x2='176' y2='118'/><line x1='176' y1='118' x2='176' y2='165'/><text x='158' y='148' font-size='12' fill='#1A2332' text-anchor='middle'>R</text></g>"
   },
   {
     id: "q-p9-87",
@@ -2415,7 +2430,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "串联总电阻 R = R₁ + R₂ = 4 Ω + 6 Ω = 10 Ω。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='45' y1='60' x2='64' y2='60'/><line x1='64' y1='48' x2='64' y2='72'/><line x1='78' y1='54' x2='78' y2='66'/><line x1='78' y1='60' x2='275' y2='60'/><line x1='275' y1='60' x2='275' y2='170'/><line x1='275' y1='170' x2='236' y2='170'/><rect x='200' y='163' width='36' height='14'/><text x='218' y='158' font-size='12' fill='#0F766E' text-anchor='middle'>R₂=6Ω</text><line x1='200' y1='170' x2='156' y2='170'/><rect x='120' y='163' width='36' height='14'/><text x='138' y='158' font-size='12' fill='#0F766E' text-anchor='middle'>R₁=4Ω</text><line x1='120' y1='170' x2='45' y2='170'/><line x1='45' y1='170' x2='45' y2='60'/></g>"
   },
   {
     id: "q-p9-88",
@@ -2447,7 +2463,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "1/R并 = 1/6 + 1/3 = 1/2，故 R并 = 2 Ω。也可用两个电阻的公式：R并 = R₁R₂/(R₁+R₂) = 6×3/(6+3) = 2 Ω。注意并联总电阻比最小的 3 Ω 还小。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='105' y1='55' x2='125' y2='55'/><line x1='125' y1='43' x2='125' y2='67'/><line x1='139' y1='49' x2='139' y2='61'/><line x1='139' y1='55' x2='215' y2='55'/><line x1='105' y1='55' x2='105' y2='165'/><line x1='215' y1='55' x2='215' y2='165'/><line x1='105' y1='95' x2='122' y2='95'/><rect x='122' y='88' width='36' height='14'/><text x='140' y='83' font-size='12' fill='#0F766E' text-anchor='middle'>R₁=6Ω</text><line x1='158' y1='95' x2='215' y2='95'/><line x1='105' y1='140' x2='122' y2='140'/><rect x='122' y='133' width='36' height='14'/><text x='140' y='128' font-size='12' fill='#0F766E' text-anchor='middle'>R₂=3Ω</text><line x1='158' y1='140' x2='215' y2='140'/></g>"
   },
   {
     id: "q-p9-90",
@@ -2463,7 +2480,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "串联电流相等，由 U = IR，电压与电阻成正比：U₁/U₂ = R₁/R₂ = 2/3。这是\"串联分压\"规律。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='45' y1='60' x2='64' y2='60'/><line x1='64' y1='48' x2='64' y2='72'/><line x1='78' y1='54' x2='78' y2='66'/><line x1='78' y1='60' x2='275' y2='60'/><line x1='275' y1='60' x2='275' y2='170'/><line x1='275' y1='170' x2='236' y2='170'/><rect x='200' y='163' width='36' height='14'/><line x1='200' y1='170' x2='156' y2='170'/><rect x='120' y='163' width='36' height='14'/><line x1='120' y1='170' x2='45' y2='170'/><line x1='45' y1='170' x2='45' y2='60'/><text x='138' y='155' font-size='12' fill='#1A2332' text-anchor='middle'>R₁</text><text x='218' y='155' font-size='12' fill='#1A2332' text-anchor='middle'>R₂</text><text x='172' y='45' font-size='12' fill='#0F766E' text-anchor='middle'>R₁:R₂=2:3</text></g>"
   },
   {
     id: "q-p9-91",
@@ -2479,7 +2497,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "并联各支路电压相等，由 I = U/R，电流与电阻成反比：I₁/I₂ = R₂/R₁ = 3/2。这是\"并联分流\"规律。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='105' y1='55' x2='125' y2='55'/><line x1='125' y1='43' x2='125' y2='67'/><line x1='139' y1='49' x2='139' y2='61'/><line x1='139' y1='55' x2='215' y2='55'/><line x1='105' y1='55' x2='105' y2='165'/><line x1='215' y1='55' x2='215' y2='165'/><line x1='105' y1='95' x2='137' y2='95'/><rect x='137' y='88' width='36' height='14'/><line x1='173' y1='95' x2='215' y2='95'/><line x1='105' y1='140' x2='137' y2='140'/><rect x='137' y='133' width='36' height='14'/><line x1='173' y1='140' x2='215' y2='140'/><text x='155' y='82' font-size='12' fill='#1A2332' text-anchor='middle'>R₁</text><text x='155' y='127' font-size='12' fill='#1A2332' text-anchor='middle'>R₂</text><text x='160' y='40' font-size='12' fill='#0F766E' text-anchor='middle'>R₁:R₂=2:3</text></g>"
   },
   {
     id: "q-p9-92",
@@ -2495,7 +2514,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "n 个相同电阻 R 并联，总电阻为 R/n。所以 3 个 6 Ω 并联：6 ÷ 3 = 2 Ω。也可由 1/R并 = 3 × (1/6) = 1/2 得 R并 = 2 Ω。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='105' y1='50' x2='125' y2='50'/><line x1='125' y1='38' x2='125' y2='62'/><line x1='139' y1='44' x2='139' y2='56'/><line x1='139' y1='50' x2='215' y2='50'/><line x1='105' y1='50' x2='105' y2='190'/><line x1='215' y1='50' x2='215' y2='190'/><line x1='105' y1='85' x2='122' y2='85'/><rect x='122' y='78' width='36' height='14'/><text x='140' y='73' font-size='12' fill='#0F766E' text-anchor='middle'>R=6Ω</text><line x1='158' y1='85' x2='215' y2='85'/><line x1='105' y1='130' x2='122' y2='130'/><rect x='122' y='123' width='36' height='14'/><text x='140' y='118' font-size='12' fill='#0F766E' text-anchor='middle'>R=6Ω</text><line x1='158' y1='130' x2='215' y2='130'/><line x1='105' y1='175' x2='122' y2='175'/><rect x='122' y='168' width='36' height='14'/><text x='140' y='163' font-size='12' fill='#0F766E' text-anchor='middle'>R=6Ω</text><line x1='158' y1='175' x2='215' y2='175'/></g>"
   },
   {
     id: "q-p9-93",
@@ -2511,7 +2531,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "串联电路总电压等于各部分电压之和：U = U₁ + U₂，故 U₂ = U − U₁ = 10 V − 4 V = 6 V。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='45' y1='60' x2='64' y2='60'/><line x1='64' y1='48' x2='64' y2='72'/><line x1='78' y1='54' x2='78' y2='66'/><line x1='78' y1='60' x2='275' y2='60'/><line x1='275' y1='60' x2='275' y2='170'/><line x1='275' y1='170' x2='236' y2='170'/><rect x='200' y='163' width='36' height='14'/><line x1='200' y1='170' x2='156' y2='170'/><rect x='120' y='163' width='36' height='14'/><line x1='120' y1='170' x2='45' y2='170'/><line x1='45' y1='170' x2='45' y2='60'/><text x='138' y='155' font-size='12' fill='#1A2332' text-anchor='middle'>R₁</text><text x='218' y='155' font-size='12' fill='#1A2332' text-anchor='middle'>R₂</text><text x='71' y='42' font-size='12' fill='#0F766E' text-anchor='middle'>10 V</text><text x='138' y='197' font-size='12' fill='#0F766E' text-anchor='middle'>4 V</text></g>"
   },
   {
     id: "q-p9-94",
@@ -2783,7 +2804,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "串联电流相等，P = I²R，电阻大的实际功率大。R₁ = U²/P = 36/3 = 12 Ω，R₂ = 36/6 = 6 Ω，R₁ > R₂，故 L₁ 实际功率大、更亮。注意：正常发光时 L₂ 更亮，但串联时反而是 L₁ 亮。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='45' y1='55' x2='64' y2='55'/><line x1='64' y1='43' x2='64' y2='67'/><line x1='78' y1='49' x2='78' y2='61'/><line x1='78' y1='55' x2='275' y2='55'/><line x1='275' y1='55' x2='275' y2='155'/><line x1='275' y1='155' x2='242' y2='155'/><circle cx='230' cy='155' r='12'/><line x1='222' y1='147' x2='238' y2='163'/><line x1='238' y1='147' x2='222' y2='163'/><line x1='218' y1='155' x2='142' y2='155'/><circle cx='130' cy='155' r='12'/><line x1='122' y1='147' x2='138' y2='163'/><line x1='138' y1='147' x2='122' y2='163'/><line x1='118' y1='155' x2='45' y2='155'/><line x1='45' y1='155' x2='45' y2='55'/><text x='71' y='40' font-size='12' fill='#0F766E' text-anchor='middle'>6 V</text><text x='130' y='183' font-size='12' fill='#1A2332' text-anchor='middle'>L₁</text><text x='130' y='199' font-size='12' fill='#0F766E' text-anchor='middle'>6 V 3 W</text><text x='230' y='183' font-size='12' fill='#1A2332' text-anchor='middle'>L₂</text><text x='230' y='199' font-size='12' fill='#0F766E' text-anchor='middle'>6 V 6 W</text></g>"
   },
   {
     id: "q-p9-111",
@@ -2879,7 +2901,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "两表都有示数说明电路是通路；示数较小说明电流小、灯泡实际功率远小于额定功率，不足以发光。应调节滑动变阻器减小接入阻值。灯泡断路时电流表无示数；短路时电压表无示数。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='45' y1='48' x2='64' y2='48'/><line x1='64' y1='36' x2='64' y2='60'/><line x1='78' y1='42' x2='78' y2='54'/><line x1='78' y1='48' x2='180' y2='48'/><circle cx='180' cy='48' r='2.5' fill='#1A2332'/><line x1='180' y1='48' x2='202' y2='48'/><line x1='202' y1='48' x2='275' y2='48'/><line x1='275' y1='48' x2='275' y2='93'/><circle cx='275' cy='105' r='12'/><text x='275' y='109' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><line x1='275' y1='117' x2='275' y2='165'/><line x1='275' y1='165' x2='251' y2='165'/><rect x='215' y='158' width='36' height='14'/><line x1='219' y1='145' x2='247' y2='145'/><path d='M233,145 L233,157'/><path d='M229,153 L233,157 L237,153'/><line x1='215' y1='165' x2='182' y2='165'/><circle cx='170' cy='165' r='12'/><line x1='162' y1='157' x2='178' y2='173'/><line x1='178' y1='157' x2='162' y2='173'/><line x1='158' y1='165' x2='45' y2='165'/><line x1='45' y1='165' x2='45' y2='48'/><line x1='158' y1='165' x2='158' y2='118'/><circle cx='170' cy='118' r='12'/><text x='170' y='122' font-size='12' fill='#1A2332' text-anchor='middle'>V</text><line x1='182' y1='118' x2='182' y2='165'/><text x='170' y='197' font-size='12' fill='#1A2332' text-anchor='middle'>L</text></g>"
   },
   {
     id: "q-p9-117",
@@ -2975,7 +2998,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "串联电流相等，由 Q = I²Rt，Q 与 R 成正比：Q₁/Q₂ = R₁/R₂ = 5/10 = 1/2。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='45' y1='60' x2='64' y2='60'/><line x1='64' y1='48' x2='64' y2='72'/><line x1='78' y1='54' x2='78' y2='66'/><line x1='78' y1='60' x2='275' y2='60'/><line x1='275' y1='60' x2='275' y2='170'/><line x1='275' y1='170' x2='236' y2='170'/><rect x='200' y='163' width='36' height='14'/><text x='218' y='158' font-size='12' fill='#0F766E' text-anchor='middle'>R₂=10Ω</text><line x1='200' y1='170' x2='156' y2='170'/><rect x='120' y='163' width='36' height='14'/><text x='138' y='158' font-size='12' fill='#0F766E' text-anchor='middle'>R₁=5Ω</text><line x1='120' y1='170' x2='45' y2='170'/><line x1='45' y1='170' x2='45' y2='60'/></g>"
   },
   {
     id: "q-p9-123",
@@ -2991,7 +3015,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "并联电压相等、电阻相同，每个电阻产生相同热量 Q。总热量为 2Q，与单个的比为 2:1。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='105' y1='55' x2='125' y2='55'/><line x1='125' y1='43' x2='125' y2='67'/><line x1='139' y1='49' x2='139' y2='61'/><line x1='139' y1='55' x2='215' y2='55'/><line x1='105' y1='55' x2='105' y2='165'/><line x1='215' y1='55' x2='215' y2='165'/><line x1='105' y1='95' x2='122' y2='95'/><rect x='122' y='88' width='36' height='14'/><text x='140' y='83' font-size='12' fill='#0F766E' text-anchor='middle'>R</text><line x1='158' y1='95' x2='215' y2='95'/><line x1='105' y1='140' x2='122' y2='140'/><rect x='122' y='133' width='36' height='14'/><text x='140' y='128' font-size='12' fill='#0F766E' text-anchor='middle'>R</text><line x1='158' y1='140' x2='215' y2='140'/></g>"
   },
   {
     id: "q-p9-124",
@@ -3039,7 +3064,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "串联电路电流处处相等，两电阻通电时间也相同，这样就控制了 I 和 t 不变，只改变 R，从而探究 Q 与 R 的关系（控制变量法）。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='45' y1='60' x2='64' y2='60'/><line x1='64' y1='48' x2='64' y2='72'/><line x1='78' y1='54' x2='78' y2='66'/><line x1='78' y1='60' x2='180' y2='60'/><circle cx='180' cy='60' r='2.5' fill='#1A2332'/><line x1='180' y1='60' x2='202' y2='60'/><line x1='202' y1='60' x2='275' y2='60'/><line x1='275' y1='60' x2='275' y2='170'/><line x1='275' y1='170' x2='236' y2='170'/><rect x='200' y='163' width='36' height='14'/><line x1='200' y1='170' x2='156' y2='170'/><rect x='120' y='163' width='36' height='14'/><line x1='120' y1='170' x2='45' y2='170'/><line x1='45' y1='170' x2='45' y2='60'/><text x='138' y='155' font-size='12' fill='#1A2332' text-anchor='middle'>R₁</text><text x='218' y='155' font-size='12' fill='#1A2332' text-anchor='middle'>R₂</text></g>"
   },
   {
     id: "q-p9-127",
@@ -3183,7 +3209,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "总功率 P = 1000 + 2000 = 3000 W，I = P/U = 3000 ÷ 220 ≈ 13.6 A。总功率越大，干路电流越大，超过限度就可能过载。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<g stroke='#1A2332' stroke-width='1.5' fill='none'><line x1='105' y1='50' x2='125' y2='50'/><line x1='125' y1='38' x2='125' y2='62'/><line x1='139' y1='44' x2='139' y2='56'/><line x1='139' y1='50' x2='215' y2='50'/><line x1='105' y1='50' x2='105' y2='175'/><line x1='215' y1='50' x2='215' y2='175'/><line x1='105' y1='95' x2='137' y2='95'/><rect x='137' y='88' width='36' height='14'/><line x1='173' y1='95' x2='215' y2='95'/><line x1='105' y1='145' x2='137' y2='145'/><rect x='137' y='138' width='36' height='14'/><line x1='173' y1='145' x2='215' y2='145'/><text x='160' y='38' font-size='12' fill='#0F766E' text-anchor='middle'>220 V</text><text x='155' y='80' font-size='12' fill='#1A2332' text-anchor='middle'>电炉</text><text x='155' y='115' font-size='12' fill='#0F766E' text-anchor='middle'>220 V 1000 W</text><text x='155' y='130' font-size='12' fill='#1A2332' text-anchor='middle'>空调</text><text x='155' y='165' font-size='12' fill='#0F766E' text-anchor='middle'>220 V 2000 W</text></g>"
   },
   {
     id: "q-p9-136",
