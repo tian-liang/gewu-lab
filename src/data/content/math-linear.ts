@@ -293,7 +293,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "与 y 轴交点即 x = 0 时的点，代入得 y = −5，所以交点为 (0, −5)。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='30' y1='140' x2='296' y2='140' stroke='#1A2332' stroke-width='1.5'/><path d='M290,136 L296,140 L290,144' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='60' y1='204' x2='60' y2='24' stroke='#1A2332' stroke-width='1.5'/><path d='M56,30 L60,24 L64,30' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='48' y='156' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='294' y='130' font-size='12' fill='#1A2332' text-anchor='middle'>x</text><text x='48' y='32' font-size='12' fill='#1A2332' text-anchor='middle'>y</text><line x1='54' y1='202' x2='141' y2='28' stroke='#1A2332' stroke-width='1.5'/><text x='172' y='52' font-size='12' fill='#1A2332' text-anchor='middle'>y = 2x − 5</text>"
   },
   {
     id: "q-007",
@@ -357,7 +358,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "过 (0, 1) 得 b = 1。代入 (1, 3)：3 = k + 1 → k = 2。故 y = 2x + 1。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='30' y1='140' x2='296' y2='140' stroke='#1A2332' stroke-width='1.5'/><path d='M290,136 L296,140 L290,144' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='60' y1='204' x2='60' y2='24' stroke='#1A2332' stroke-width='1.5'/><path d='M56,30 L60,24 L64,30' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='48' y='156' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='294' y='130' font-size='12' fill='#1A2332' text-anchor='middle'>x</text><text x='48' y='32' font-size='12' fill='#1A2332' text-anchor='middle'>y</text><line x1='24' y1='202' x2='111' y2='28' stroke='#1A2332' stroke-width='1.5'/><circle cx='60' cy='130' r='2.5' fill='#1A2332'/><circle cx='70' cy='110' r='2.5' fill='#1A2332'/><text x='52' y='124' font-size='12' fill='#0F766E' text-anchor='end'>(0, 1)</text><text x='88' y='106' font-size='12' fill='#0F766E' text-anchor='start'>(1, 3)</text>"
   },
   {
     id: "q-011",
@@ -373,7 +375,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "过 (0, −3) 得 b = −3。代入 (2, 0)：0 = 2k − 3 → k = 1.5。故 k = 1.5，b = −3。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='30' y1='140' x2='296' y2='140' stroke='#1A2332' stroke-width='1.5'/><path d='M290,136 L296,140 L290,144' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='60' y1='204' x2='60' y2='24' stroke='#1A2332' stroke-width='1.5'/><path d='M56,30 L60,24 L64,30' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='48' y='156' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='294' y='130' font-size='12' fill='#1A2332' text-anchor='middle'>x</text><text x='48' y='32' font-size='12' fill='#1A2332' text-anchor='middle'>y</text><line x1='39' y1='202' x2='155' y2='28' stroke='#1A2332' stroke-width='1.5'/><circle cx='80' cy='140' r='2.5' fill='#1A2332'/><circle cx='60' cy='170' r='2.5' fill='#1A2332'/><text x='94' y='156' font-size='12' fill='#0F766E' text-anchor='start'>(2, 0)</text><text x='80' y='190' font-size='12' fill='#0F766E' text-anchor='start'>(0, −3)</text>"
   },
   {
     id: "q-012",
@@ -389,7 +392,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "平行则 k 相同，k = 2。代入 (1, 5)：5 = 2 × 1 + b → b = 3。故 y = 2x + 3。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='30' y1='140' x2='296' y2='140' stroke='#1A2332' stroke-width='1.5'/><path d='M290,136 L296,140 L290,144' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='60' y1='204' x2='60' y2='24' stroke='#1A2332' stroke-width='1.5'/><path d='M56,30 L60,24 L64,30' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='48' y='156' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='294' y='130' font-size='12' fill='#1A2332' text-anchor='middle'>x</text><text x='48' y='32' font-size='12' fill='#1A2332' text-anchor='middle'>y</text><line x1='29' y1='202' x2='116' y2='28' stroke='#1A2332' stroke-width='1.5'/><line x1='20' y1='190' x2='101' y2='28' stroke='#1A2332' stroke-width='1.5'/><circle cx='70' cy='90' r='2.5' fill='#1A2332'/><text x='84' y='84' font-size='12' fill='#0F766E' text-anchor='start'>(1, 5)</text><text x='72' y='60' font-size='12' fill='#1A2332' text-anchor='end'>y = 2x</text><line x1='40.5' y1='167.8' x2='49.5' y2='172.2' stroke='#1A2332' stroke-width='1.5'/><line x1='43.2' y1='162.4' x2='52.2' y2='166.8' stroke='#1A2332' stroke-width='1.5'/><line x1='25.5' y1='167.8' x2='34.5' y2='172.2' stroke='#1A2332' stroke-width='1.5'/><line x1='28.2' y1='162.4' x2='37.2' y2='166.8' stroke='#1A2332' stroke-width='1.5'/>"
   },
   {
     id: "q-013",
@@ -405,7 +409,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "与 x 轴交点即 y = 0：3x − 6 = 0 → x = 2。也可令 kx + b = 0 求 x = −b/k = 6/3 = 2。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='30' y1='140' x2='296' y2='140' stroke='#1A2332' stroke-width='1.5'/><path d='M290,136 L296,140 L290,144' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='60' y1='204' x2='60' y2='24' stroke='#1A2332' stroke-width='1.5'/><path d='M56,30 L60,24 L64,30' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='48' y='156' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='294' y='130' font-size='12' fill='#1A2332' text-anchor='middle'>x</text><text x='48' y='32' font-size='12' fill='#1A2332' text-anchor='middle'>y</text><line x1='59' y1='202' x2='117' y2='28' stroke='#1A2332' stroke-width='1.5'/><text x='146' y='52' font-size='12' fill='#1A2332' text-anchor='middle'>y = 3x − 6</text>"
   },
   {
     id: "q-014",
@@ -421,7 +426,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "y = 0 时 x = 3。k = −2 < 0，图像从左上到右下，y < 0 的部分在交点右侧。故 x > 3。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='30' y1='140' x2='296' y2='140' stroke='#1A2332' stroke-width='1.5'/><path d='M290,136 L296,140 L290,144' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='60' y1='204' x2='60' y2='24' stroke='#1A2332' stroke-width='1.5'/><path d='M56,30 L60,24 L64,30' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='48' y='156' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='294' y='130' font-size='12' fill='#1A2332' text-anchor='middle'>x</text><text x='48' y='32' font-size='12' fill='#1A2332' text-anchor='middle'>y</text><line x1='34' y1='28' x2='121' y2='202' stroke='#1A2332' stroke-width='1.5'/><text x='150' y='76' font-size='12' fill='#1A2332' text-anchor='middle'>y = −2x + 6</text>"
   },
   {
     id: "q-015",
@@ -549,6 +555,7 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "平行则 k = 3。代入 (4, 0)：0 = 3 × 4 + b → b = −12。故 y = 3x − 12。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='30' y1='140' x2='296' y2='140' stroke='#1A2332' stroke-width='1.5'/><path d='M290,136 L296,140 L290,144' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='60' y1='204' x2='60' y2='24' stroke='#1A2332' stroke-width='1.5'/><path d='M56,30 L60,24 L64,30' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='48' y='156' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='294' y='130' font-size='12' fill='#1A2332' text-anchor='middle'>x</text><text x='48' y='32' font-size='12' fill='#1A2332' text-anchor='middle'>y</text><line x1='46' y1='202' x2='104' y2='28' stroke='#1A2332' stroke-width='1.5'/><line x1='79' y1='202' x2='137' y2='28' stroke='#1A2332' stroke-width='1.5'/><circle cx='100' cy='140' r='2.5' fill='#1A2332'/><text x='112' y='156' font-size='12' fill='#0F766E' text-anchor='start'>(4, 0)</text><text x='90' y='48' font-size='12' fill='#1A2332' text-anchor='end'>y = 3x − 2</text><line x1='52' y1='168.4' x2='61.4' y2='171.6' stroke='#1A2332' stroke-width='1.5'/><line x1='53.9' y1='162.7' x2='63.3' y2='165.9' stroke='#1A2332' stroke-width='1.5'/><line x1='82' y1='178.4' x2='91.4' y2='181.6' stroke='#1A2332' stroke-width='1.5'/><line x1='83.9' y1='172.7' x2='93.3' y2='175.9' stroke='#1A2332' stroke-width='1.5'/>"
   }
 ]

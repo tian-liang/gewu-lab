@@ -36,6 +36,8 @@ export interface Question {
   answerIndex: number
   explanation: string
   errorTypeHint: ErrorType
+  /** 几何配图：SVG 内层标记（不含 <svg> 根标签），风格规约见 scripts/figure-spec.md */
+  figure?: string
 }
 
 export interface PracticeRecord {

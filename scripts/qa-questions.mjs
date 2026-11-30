@@ -124,6 +124,18 @@ for (const q of questions) {
     if (!String(o).trim()) err(`${tag}: 选项 ${LET[i]} 为空`)
   })
 
+  // 几何配图校验
+  if (q.figure !== undefined) {
+    const fig = q.figure
+    if (typeof fig !== 'string' || !fig.trim()) err(`${tag}: figure 为空`)
+    else {
+      if (fig.includes('<svg')) err(`${tag}: figure 不应含 <svg> 根标签`)
+      if (/<script|xlink:href|url\(/.test(fig)) err(`${tag}: figure 含禁用元素`)
+      if (fig.length > 3000) err(`${tag}: figure 超长 (${fig.length})`)
+      if (!/<(line|path|circle|rect|text|ellipse|polyline|g)\b/.test(fig)) err(`${tag}: figure 无绘图元素`)
+    }
+  }
+
   // 答案字母一致性：解析里"故选X / 答案是X / 选X / 正确答案是X"与 answerIndex 比对
   const exp = q.explanation
   const patterns = [

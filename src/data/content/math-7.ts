@@ -1753,7 +1753,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "数轴上两点之间的距离 = |3 − (−2)| = |3 + 2| = 5。也可以数格子：从 −2 到 3 共 5 个单位。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='40' y1='110' x2='288' y2='110' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M 296,110 L 286,105 L 286,115 Z' fill='#1A2332'/><line x1='104' y1='104' x2='104' y2='116' stroke='#1A2332' stroke-width='1.2'/><text x='104' y='134' font-size='12' fill='#0F766E' text-anchor='middle'>−2</text><circle cx='104' cy='110' r='3.5' fill='#0F766E'/><line x1='160' y1='104' x2='160' y2='116' stroke='#1A2332' stroke-width='1.2'/><text x='160' y='134' font-size='12' fill='#1A2332' text-anchor='middle'>0</text><circle cx='160' cy='110' r='3.5' fill='#1A2332'/><line x1='244' y1='104' x2='244' y2='116' stroke='#1A2332' stroke-width='1.2'/><text x='244' y='134' font-size='12' fill='#0F766E' text-anchor='middle'>3</text><circle cx='244' cy='110' r='3.5' fill='#0F766E'/>"
   },
   {
     id: "q-m7-14",
@@ -1769,7 +1770,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "−1 在 a 的左边，说明 a 在 −1 的右边，所以 a > −1。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='40' y1='110' x2='288' y2='110' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M 296,110 L 286,105 L 286,115 Z' fill='#1A2332'/><line x1='132' y1='104' x2='132' y2='116' stroke='#1A2332' stroke-width='1.2'/><text x='132' y='134' font-size='12' fill='#0F766E' text-anchor='middle'>−1</text><circle cx='132' cy='110' r='3.5' fill='#0F766E'/><text x='244' y='96' font-size='12' fill='#1A2332' text-anchor='middle'>a</text><circle cx='244' cy='110' r='3.5' fill='#1A2332'/>"
   },
   {
     id: "q-m7-15",
@@ -4297,7 +4299,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "正方体的主视图是边长为 3 的正方形，面积 = 3 × 3 = 9。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<path d='M 100,85 L 185,85 L 185,170 L 100,170 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M 100,85 L 132,57 L 217,57 L 185,85 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M 185,85 L 217,57 L 217,142 L 185,170 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='132' y1='57' x2='132' y2='142' stroke='#1A2332' stroke-width='1.2' fill='none' stroke-dasharray='4 3'/><line x1='100' y1='170' x2='132' y2='142' stroke='#1A2332' stroke-width='1.2' fill='none' stroke-dasharray='4 3'/><line x1='100' y1='85' x2='132' y2='57' stroke='#1A2332' stroke-width='1.5' fill='none'/><text x='142.5' y='188' font-size='12' fill='#0F766E' text-anchor='middle'>3</text><text x='84' y='127.5' font-size='12' fill='#0F766E' text-anchor='middle'>3</text>"
   },
   {
     id: "q-m7-173",
@@ -4377,7 +4380,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "BC = AB − AC = 8 − 3 = 5cm。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='60' y1='110' x2='260' y2='110' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='135' cy='110' r='3' fill='#1A2332'/><line x1='60' y1='105' x2='60' y2='115' stroke='#1A2332' stroke-width='1.5'/><line x1='260' y1='105' x2='260' y2='115' stroke='#1A2332' stroke-width='1.5'/><text x='60' y='132' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='260' y='132' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='135' y='98' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='97.5' y='132' font-size='12' fill='#0F766E' text-anchor='middle'>3cm</text><text x='160' y='98' font-size='12' fill='#0F766E' text-anchor='middle'>8cm</text>"
   },
   {
     id: "q-m7-178",
@@ -4697,7 +4701,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "邻补角互补：180° − 65° = 115°。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='51.9' y1='149.3' x2='268.1' y2='70.7' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='85.8' y1='35.8' x2='234.2' y2='184.2' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M 180.7,102.5 A 22,22 0 0 1 175.6,125.6' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='197.1' y='122.2' font-size='12' fill='#0F766E' text-anchor='middle'>65°</text>"
   },
   {
     id: "q-m7-198",
@@ -4713,7 +4718,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "对顶角相等（另一个 70°），邻补角互补（两个 110°）。四个角为 70°、110°、70°、110°。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='51.9' y1='149.3' x2='268.1' y2='70.7' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='95.7' y1='33.4' x2='224.3' y2='186.6' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M 180.7,102.5 A 22,22 0 0 1 174.1,126.9' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='196.7' y='123.8' font-size='12' fill='#0F766E' text-anchor='middle'>70°</text>"
   },
   {
     id: "q-m7-199",
@@ -4777,7 +4783,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "垂线段最短，所以 PB ≥ PA = 3cm。当 B 与 A 重合时取等号。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='40' y1='170' x2='292' y2='170' stroke='#1A2332' stroke-width='1.5' fill='none'/><text x='303' y='174' font-size='12' fill='#1A2332' text-anchor='end'>l</text><line x1='140' y1='60' x2='140' y2='170' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='140' y1='60' x2='250' y2='170' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M 140,160 L 150,160 L 150,170' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='128' y='52' font-size='12' fill='#1A2332' text-anchor='middle'>P</text><text x='128' y='188' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='258' y='188' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='122' y='119' font-size='12' fill='#0F766E' text-anchor='middle'>3cm</text>"
   },
   {
     id: "q-m7-203",
@@ -4825,7 +4832,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "同位角在截线同侧、被截两线同方向。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='35' y1='65' x2='295' y2='55' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='35' y1='155' x2='295' y2='145' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='110' y1='20' x2='185' y2='195' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M 119.2,40.8 A 22,22 0 0 1 150,60.2' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M 156.4,129.7 A 22,22 0 0 1 187,149.2' stroke='#1A2332' stroke-width='1.2' fill='none'/>"
   },
   {
     id: "q-m7-206",
@@ -4841,7 +4849,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "内错角在截线两侧、被截两线之间。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='35' y1='65' x2='295' y2='55' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='35' y1='155' x2='295' y2='145' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='110' y1='20' x2='185' y2='195' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M 150,60.2 A 22,22 0 0 1 136.6,81.2' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M 156.4,129.7 A 22,22 0 0 0 143,150.8' stroke='#1A2332' stroke-width='1.2' fill='none'/>"
   },
   {
     id: "q-m7-207",
@@ -4857,7 +4866,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "同旁内角在截线同侧、被截两线之间。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='35' y1='65' x2='295' y2='55' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='35' y1='155' x2='295' y2='145' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='110' y1='20' x2='185' y2='195' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M 150,60.2 A 22,22 0 0 1 136.6,81.2' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M 156.4,129.7 A 22,22 0 0 1 187,149.2' stroke='#1A2332' stroke-width='1.2' fill='none'/>"
   },
   {
     id: "q-m7-208",
@@ -4873,7 +4883,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "同位角像\"F\"字形，内错角像\"Z\"字形，同旁内角像\"U\"字形。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='105' y1='35' x2='105' y2='195' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='105' y1='55' x2='285' y2='42' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='105' y1='148' x2='255' y2='138' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M 126.9,53.4 A 22,22 0 0 1 105,77' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M 127,146.5 A 22,22 0 0 1 105,170' stroke='#1A2332' stroke-width='1.2' fill='none'/>"
   },
   {
     id: "q-m7-209",
@@ -4889,7 +4900,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "内错角像\"Z\"字形。同位角像\"F\"字形，同旁内角像\"U\"字形。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='55' y1='50' x2='225' y2='50' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='225' y1='50' x2='115' y2='160' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='115' y1='160' x2='285' y2='160' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M 209.4,65.6 A 22,22 0 0 1 203,50' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M 130.6,144.4 A 22,22 0 0 1 137,160' stroke='#1A2332' stroke-width='1.2' fill='none'/>"
   },
   {
     id: "q-m7-210",
@@ -4953,7 +4965,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "内错角相等（∠1 = ∠2），所以 a ∥ b。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='35' y1='65' x2='295' y2='65' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='35' y1='155' x2='295' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='112.5' y1='26' x2='210' y2='195' stroke='#1A2332' stroke-width='1.5' fill='none'/><text x='303' y='62' font-size='12' fill='#1A2332' text-anchor='end'>a</text><text x='303' y='152' font-size='12' fill='#1A2332' text-anchor='end'>b</text><text x='100' y='34' font-size='12' fill='#1A2332' text-anchor='middle'>c</text><path d='M 157,65 A 22,22 0 0 1 146,84.1' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M 165,155 A 22,22 0 0 1 176,135.9' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='171.4' y='90' font-size='12' fill='#0F766E' text-anchor='middle'>∠1 = 60°</text><text x='148.9' y='137' font-size='12' fill='#0F766E' text-anchor='middle'>∠2 = 60°</text>"
   },
   {
     id: "q-m7-214",
@@ -5033,7 +5046,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "a ∥ b，同旁内角互补：∠3 = 180° − 70° = 110°。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='35' y1='65' x2='295' y2='65' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='35' y1='155' x2='295' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='120' y1='23' x2='183' y2='195' stroke='#1A2332' stroke-width='1.5' fill='none'/><text x='303' y='62' font-size='12' fill='#1A2332' text-anchor='end'>a</text><text x='303' y='152' font-size='12' fill='#1A2332' text-anchor='end'>b</text><text x='108' y='34' font-size='12' fill='#1A2332' text-anchor='middle'>c</text><line x1='240' y1='57' x2='240' y2='73' stroke='#1A2332' stroke-width='1.2'/><line x1='246' y1='57' x2='246' y2='73' stroke='#1A2332' stroke-width='1.2'/><line x1='240' y1='147' x2='240' y2='163' stroke='#1A2332' stroke-width='1.2'/><line x1='246' y1='147' x2='246' y2='163' stroke='#1A2332' stroke-width='1.2'/><path d='M 157,65 A 22,22 0 0 1 142.5,85.7' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='169.4' y='93.1' font-size='12' fill='#1A2332' text-anchor='middle'>∠1</text><text x='162.9' y='104.5' font-size='12' fill='#0F766E' text-anchor='middle'>70°</text><path d='M 160.5,134.3 A 22,22 0 0 1 190,155' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='190.9' y='126.2' font-size='12' fill='#1A2332' text-anchor='middle'>∠3</text>"
   },
   {
     id: "q-m7-219",
@@ -5049,7 +5063,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "a ∥ b，内错角相等：∠2 = ∠1 = 50°。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='35' y1='65' x2='295' y2='65' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='35' y1='155' x2='295' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='108' y1='27' x2='249' y2='195' stroke='#1A2332' stroke-width='1.5' fill='none'/><text x='303' y='62' font-size='12' fill='#1A2332' text-anchor='end'>a</text><text x='303' y='152' font-size='12' fill='#1A2332' text-anchor='end'>b</text><text x='94' y='36' font-size='12' fill='#1A2332' text-anchor='middle'>c</text><line x1='250' y1='57' x2='250' y2='73' stroke='#1A2332' stroke-width='1.2'/><line x1='256' y1='57' x2='256' y2='73' stroke='#1A2332' stroke-width='1.2'/><line x1='250' y1='147' x2='250' y2='163' stroke='#1A2332' stroke-width='1.2'/><line x1='256' y1='147' x2='256' y2='163' stroke='#1A2332' stroke-width='1.2'/><path d='M 162,65 A 22,22 0 0 1 154.1,81.9' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='178.1' y='86.7' font-size='12' fill='#1A2332' text-anchor='middle'>∠1</text><text x='172.6' y='102.2' font-size='12' fill='#0F766E' text-anchor='middle'>50°</text><path d='M 193,155 A 22,22 0 0 1 200.9,138.1' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='176.9' y='141.3' font-size='12' fill='#1A2332' text-anchor='middle'>∠2</text>"
   },
   {
     id: "q-m7-220",
@@ -5097,7 +5112,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "平移不改变图形的形状和大小，所以 A′B′ = AB = 3cm。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<path d='M 55,150 L 127,150 L 85,85 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/><path d='M 175,150 L 247,150 L 205,85 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='55' y1='150' x2='175' y2='150' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/><line x1='127' y1='150' x2='247' y2='150' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/><line x1='85' y1='85' x2='205' y2='85' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/><text x='47' y='168' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='135' y='168' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='85' y='75' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='163' y='168' font-size='12' fill='#1A2332' text-anchor='middle'>A′</text><text x='259' y='168' font-size='12' fill='#1A2332' text-anchor='middle'>B′</text><text x='205' y='75' font-size='12' fill='#1A2332' text-anchor='middle'>C′</text><text x='91' y='168' font-size='12' fill='#0F766E' text-anchor='middle'>3cm</text><text x='115' y='140' font-size='12' fill='#0F766E' text-anchor='middle'>5</text>"
   },
   {
     id: "q-m7-223",

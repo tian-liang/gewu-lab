@@ -1485,7 +1485,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "中线连接顶点和对边中点，所以 BD = DC = BC ÷ 2 = 12 ÷ 2 = 6 cm。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='160' y1='50' x2='50' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='270' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='50' y1='180' x2='270' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='160' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='105' y1='174' x2='105' y2='186' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='215' y1='174' x2='215' y2='186' stroke='#1A2332' stroke-width='1.5'/>\n<text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='38' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='282' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='160' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='105' y='168' font-size='12' fill='#0F766E' text-anchor='middle'>12</text>"
   },
   {
     id: "q-m8-11",
@@ -1517,7 +1518,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "角平分线把角分成两个相等的角：∠BAD = ∠BAC ÷ 2 = 80° ÷ 2 = 40°。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='160' y1='50' x2='50' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='270' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='50' y1='180' x2='270' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='160' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M169,60.7 A14,14 0 0,1 151,60.7' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M165.8,56.9 A9,9 0 0,1 160,59' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M160,59 A9,9 0 0,1 154.2,56.9' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='38' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='282' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='160' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='192' y='72' font-size='12' fill='#0F766E' text-anchor='middle'>80°</text>"
   },
   {
     id: "q-m8-13",
@@ -1549,7 +1551,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "AE 垂直于 BC（∠AEB = 90°），所以 AE 是 BC 边上的高。高是从顶点到对边的垂线段。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='160' y1='50' x2='50' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='270' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='50' y1='180' x2='270' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='160' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M148,180 L148,168 L160,168' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='38' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='282' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='160' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>"
   },
   {
     id: "q-m8-15",
@@ -1565,7 +1568,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "中线把三角形分成两个面积相等的小三角形（等底同高：BD = DC，高相同）。所以 △ABC 面积 = 2 × 6 = 12 cm²。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='160' y1='50' x2='50' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='270' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='50' y1='180' x2='270' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='160' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='105' y1='174' x2='105' y2='186' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='215' y1='174' x2='215' y2='186' stroke='#1A2332' stroke-width='1.5'/>\n<text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='38' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='282' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='160' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='118' y='140' font-size='12' fill='#0F766E' text-anchor='middle'>6 cm²</text>"
   },
   {
     id: "q-m8-16",
@@ -1725,7 +1729,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "三角形内角和为 180°：∠C = 180° − 50° − 60° = 70°。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='173.5' y1='52.7' x2='100' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='173.5' y1='52.7' x2='220' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='100' y1='180' x2='220' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M178.3,65.9 A14,14 0 0,1 166.5,64.8' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M114,180 A14,14 0 0,0 107,167.9' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='173' y='42' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='88' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='232' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='172' y='88' font-size='12' fill='#0F766E' text-anchor='middle'>50°</text>\n<text x='122' y='172' font-size='12' fill='#0F766E' text-anchor='middle'>60°</text>"
   },
   {
     id: "q-m8-26",
@@ -1821,7 +1826,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "设 ∠A = x，则 ∠B = ∠C = 2x。内角和：x + 2x + 2x = 180°，5x = 180°，x = 36°。∠B = 2 × 36° = 72°。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='160' y1='36' x2='110' y2='190' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='36' x2='210' y2='190' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='110' y1='190' x2='210' y2='190' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M164.7,49.2 A14,14 0 0,1 155.3,49.2' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M124,185.3 A14,14 0 0,0 121.1,176.3' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M206.9,176.3 A14,14 0 0,0 196,185.3' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='160' y='28' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='98' y='202' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='222' y='202' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='160' y='70' font-size='12' fill='#0F766E' text-anchor='middle'>∠A</text>\n<text x='128' y='168' font-size='12' fill='#0F766E' text-anchor='middle'>2∠A</text>\n<text x='192' y='168' font-size='12' fill='#0F766E' text-anchor='middle'>2∠A</text>"
   },
   {
     id: "q-m8-32",
@@ -1869,7 +1875,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "∠ACB 的外角 = ∠A + ∠B = 50° + 60° = 110°。也可以先求 ∠C = 70°，再用 180° − 70° = 110°。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='173.5' y1='52.7' x2='100' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='173.5' y1='52.7' x2='220' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='100' y1='180' x2='220' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='220' y1='180' x2='300' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/>\n<path d='M178.3,65.9 A14,14 0 0,1 166.5,64.8' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M114,180 A14,14 0 0,0 107,167.9' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M234,180 A14,14 0 0,0 227.4,167.2' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='173' y='42' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='88' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='222' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='304' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='172' y='88' font-size='12' fill='#0F766E' text-anchor='middle'>50°</text>\n<text x='122' y='172' font-size='12' fill='#0F766E' text-anchor='middle'>60°</text>"
   },
   {
     id: "q-m8-35",
@@ -1901,7 +1908,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "∠ACD 是 ∠C 的外角，等于不相邻的 ∠A + ∠B。110° = 45° + ∠B，∠B = 65°。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='156.8' y1='52.5' x2='95' y2='185' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='156.8' y1='52.5' x2='205' y2='185' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='95' y1='185' x2='205' y2='185' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='205' y1='185' x2='265' y2='185' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M219,185 A14,14 0 0,0 200.2,171.8' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M161.6,65.7 A14,14 0 0,1 150.9,65.2' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='155' y='42' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='83' y='199' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='205' y='202' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='272' y='199' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='232' y='168' font-size='12' fill='#0F766E' text-anchor='middle'>110°</text>\n<text x='156' y='86' font-size='12' fill='#0F766E' text-anchor='middle'>45°</text>"
   },
   {
     id: "q-m8-37",
@@ -1917,7 +1925,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "∠A = 180° − 120° = 60°。∠B + ∠C = 180° − 60° = 120°。又 ∠B − ∠C = 20°，两式相加：2∠B = 140°，∠B = 70°。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='136' y1='81' x2='100' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='136' y1='81' x2='220' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='100' y1='180' x2='220' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='136' y1='81' x2='155' y2='29' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/>\n<path d='M140.8,67.8 A14,14 0 0,1 145.1,91.7' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='124' y='74' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='88' y='195' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='232' y='195' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='164' y='24' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='178' y='72' font-size='12' fill='#0F766E' text-anchor='middle'>120°</text>\n<text x='68' y='120' font-size='12' fill='#0F766E' text-anchor='middle'>∠B=∠C+20°</text>"
   },
   {
     id: "q-m8-38",
@@ -1949,7 +1958,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "∠BIC = 180° − (∠IBC + ∠ICB) = 180° − (∠B + ∠C)/2 = 180° − (180° − 50°)/2 = 180° − 65° = 115°。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='160' y1='34.9' x2='90' y2='185' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='34.9' x2='230' y2='185' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='90' y1='185' x2='230' y2='185' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='90' y1='185' x2='160' y2='140.4' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='230' y1='185' x2='160' y2='140.4' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M174,48.1 A14,14 0 0,1 146,48.1' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M103.2,172.7 A11,11 0 0,1 101.6,179.5' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M106.7,175.8 A11,11 0 0,1 110.6,181.2' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M216.8,172.7 A11,11 0 0,0 218.4,179.5' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M213.3,175.8 A11,11 0 0,0 209.4,181.2' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='160' y='26' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='78' y='199' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='242' y='199' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='160' y='134' font-size='12' fill='#1A2332' text-anchor='middle'>I</text>\n<text x='160' y='80' font-size='12' fill='#0F766E' text-anchor='middle'>50°</text>"
   },
   {
     id: "q-m8-40",
@@ -1965,7 +1975,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "∠A = 180° − 45° − 65° = 70°。∠A 的外角 = 180° − 70° = 110°。也可用外角 = 不相邻两内角之和 = ∠B + ∠C = 45° + 65° = 110°。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='186' y1='69' x2='70' y2='185' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='186' y1='69' x2='240' y2='185' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='70' y1='185' x2='240' y2='185' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='186' y1='69' x2='225' y2='30' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/>\n<path d='M84,185 A14,14 0 0,0 79.9,175.1' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M226,185 A14,14 0 0,1 234.1,172.3' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M195.9,59.1 A14,14 0 0,1 191.9,81.7' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='192' y='58' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='58' y='199' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='252' y='199' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='233' y='24' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='97' y='172' font-size='12' fill='#0F766E' text-anchor='middle'>45°</text>\n<text x='216' y='170' font-size='12' fill='#0F766E' text-anchor='middle'>65°</text>"
   },
   {
     id: "q-m8-41",
@@ -2125,7 +2136,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "对应边相等：DE = AB = 5。全等三角形的对应边相等。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='80' y1='55' x2='40.7' y2='163.1' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='55' x2='119.3' y2='163.1' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='40.7' y1='163.1' x2='119.3' y2='163.1' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='230' y1='55' x2='190.7' y2='163.1' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='230' y1='55' x2='269.3' y2='163.1' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='190.7' y1='163.1' x2='269.3' y2='163.1' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M89,68.2 A14,14 0 0,1 71,68.2' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='80' y='44' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='30' y='177' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='130' y='177' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='230' y='44' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='180' y='177' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='280' y='177' font-size='12' fill='#1A2332' text-anchor='middle'>F</text>\n<text x='80' y='92' font-size='12' fill='#0F766E' text-anchor='middle'>40°</text>\n<text x='42' y='105' font-size='12' fill='#0F766E' text-anchor='middle'>5</text>"
   },
   {
     id: "q-m8-51",
@@ -2141,7 +2153,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "对应角相等：∠E = ∠B = 70°。注意对应顶点顺序 A↔D，B↔E，C↔F。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='104.8' y1='79.4' x2='70' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='104.8' y1='79.4' x2='160' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='70' y1='175' x2='160' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='244.8' y1='79.4' x2='210' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='244.8' y1='79.4' x2='300' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='210' y1='175' x2='300' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M84,175 A14,14 0 0,0 78.7,162.9' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M146,175 A14,14 0 0,1 151.8,163.2' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='104' y='68' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='58' y='189' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='172' y='189' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='244' y='68' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='198' y='189' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='312' y='189' font-size='12' fill='#1A2332' text-anchor='middle'>F</text>\n<text x='86' y='158' font-size='12' fill='#0F766E' text-anchor='middle'>70°</text>\n<text x='146' y='158' font-size='12' fill='#0F766E' text-anchor='middle'>60°</text>"
   },
   {
     id: "q-m8-52",
@@ -2173,7 +2186,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "AC = 20 − 6 − 8 = 6。对应边 EF = AC = 6。（注意对应关系：A↔D, B↔E, C↔F，所以 EF 对应 AC。）",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='90' y1='104' x2='25' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='90' y1='104' x2='155' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='25' y1='180' x2='155' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='230' y1='104' x2='165' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='230' y1='104' x2='295' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='165' y1='180' x2='295' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='90' y='94' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='14' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='166' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='230' y='94' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='154' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='306' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>F</text>\n<text x='44' y='138' font-size='12' fill='#0F766E' text-anchor='middle'>6</text>\n<text x='90' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>8</text>\n<text x='90' y='78' font-size='12' fill='#0F766E' text-anchor='middle'>周长 20</text>"
   },
   {
     id: "q-m8-54",
@@ -2301,7 +2315,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "BE = CF 两边同时加 EC 得 BC = EF，这样三边分别相等，由 SSS 判定全等。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='30' y1='180' x2='260' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='60' x2='50' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='60' x2='180' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='140' y1='60' x2='110' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='140' y1='60' x2='240' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='64' y1='120' x2='68' y2='117' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='166' y1='120' x2='170' y2='117' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='108' y1='120' x2='112' y2='117' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='194' y1='120' x2='198' y2='117' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='80' y1='187' x2='80' y2='193' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='210' y1='187' x2='210' y2='193' stroke='#1A2332' stroke-width='1.5'/>\n<text x='80' y='50' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='140' y='50' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='50' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='110' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='180' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='240' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>F</text>"
   },
   {
     id: "q-m8-62",
@@ -2317,7 +2332,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "AB = AD，CB = CD，AC = AC（公共边），由 SSS 得 △ABC ≌ △ADC。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='160' y1='50' x2='70' y2='120' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='250' y2='120' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='180' x2='70' y2='120' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='180' x2='250' y2='120' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='160' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='107' y1='78' x2='110' y2='75' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='213' y1='78' x2='216' y2='75' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='108' y1='157' x2='111' y2='154' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='212' y1='157' x2='215' y2='154' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='108' y1='82' x2='111' y2='79' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='212' y1='82' x2='215' y2='79' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='107' y1='153' x2='110' y2='150' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='213' y1='153' x2='216' y2='150' stroke='#1A2332' stroke-width='1.5'/>\n<text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='160' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='58' y='124' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='262' y='124' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>"
   },
   {
     id: "q-m8-63",
@@ -2349,7 +2365,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "AE = CF，两边同时加 EF 得 AF = CE。这样在 △ABF 和 △CDE 中：AB = CD，BF = DE，AF = CE，由 SSS 全等。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='40' y1='180' x2='220' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='40' y1='180' x2='70' y2='60' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='70' y1='60' x2='160' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='220' y1='180' x2='190' y2='60' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='190' y1='60' x2='100' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='54' y1='120' x2='57' y2='117' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='189' y1='120' x2='192' y2='117' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='70' y1='113' x2='73' y2='116' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='160' y1='113' x2='157' y2='116' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='70' y1='117' x2='73' y2='120' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='160' y1='117' x2='157' y2='120' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='70' y1='187' x2='70' y2='193' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='190' y1='187' x2='190' y2='193' stroke='#1A2332' stroke-width='1.5'/>\n<text x='40' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='100' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='160' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>F</text>\n<text x='220' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='58' y='52' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='202' y='52' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>"
   },
   {
     id: "q-m8-65",
@@ -2413,7 +2430,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "AB = AD，∠BAC = ∠DAC（夹角），AC = AC（公共边），由 SAS 得 △ABC ≌ △ADC。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='160' y1='50' x2='70' y2='120' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='250' y2='120' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='180' x2='70' y2='120' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='180' x2='250' y2='120' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='160' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M147.1,60.7 A14,14 0 0,0 160,64' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M172.9,60.7 A14,14 0 0,1 160,64' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='107' y1='78' x2='110' y2='75' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='213' y1='78' x2='216' y2='75' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='108' y1='82' x2='111' y2='79' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='212' y1='82' x2='215' y2='79' stroke='#1A2332' stroke-width='1.5'/>\n<text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='160' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='58' y='124' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='262' y='124' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>"
   },
   {
     id: "q-m8-69",
@@ -2477,7 +2495,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "∠AOC = ∠AOB + ∠BOC，∠BOD = ∠COD + ∠BOC。因为 ∠AOB = ∠COD，所以 ∠AOC = ∠BOD。然后 OA = OB，OC = OD，∠AOC = ∠BOD，由 SAS 全等。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='60' y1='120' x2='130.7' y2='35.7' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='120' x2='168.3' y2='100.9' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='120' x2='144.6' y2='150.8' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='120' x2='105' y2='197.9' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='130.7' y1='35.7' x2='144.6' y2='150.8' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='168.3' y1='100.9' x2='105' y2='197.9' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M124.6,46.4 A11,11 0 0,1 126.7,57' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M137.1,147 A11,11 0 0,1 127.2,151.7' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='93' y1='80' x2='95' y2='77' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='108' y1='86' x2='110' y2='83' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='99' y1='134' x2='102' y2='135' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='103' y1='148' x2='106' y2='149' stroke='#1A2332' stroke-width='1.5'/>\n<text x='48' y='116' font-size='12' fill='#1A2332' text-anchor='middle'>O</text>\n<text x='132' y='28' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='180' y='98' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='152' y='166' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='105' y='210' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>"
   },
   {
     id: "q-m8-73",
@@ -2573,7 +2592,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "∠1 = ∠2（即 ∠BAD = ∠CAE），AB = AC（夹边），∠3 = ∠4（即 ∠B = ∠C），符合 ASA。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='160' y1='50' x2='70' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='250' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='70' y1='175' x2='250' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='210' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='110' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M133.8,61.1 A14,14 0 0,0 127.7,65.7' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M186.2,61.1 A14,14 0 0,1 192.3,65.7' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M84,175 A14,14 0 0,0 78.6,163.1' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M236,175 A14,14 0 0,1 241.4,163.1' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='113' y1='103' x2='116' y2='106' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='204' y1='103' x2='207' y2='106' stroke='#1A2332' stroke-width='1.5'/>\n<text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='58' y='189' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='262' y='189' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='210' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='110' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='132' y='88' font-size='12' fill='#0F766E' text-anchor='middle'>1</text>\n<text x='188' y='88' font-size='12' fill='#0F766E' text-anchor='middle'>2</text>\n<text x='86' y='158' font-size='12' fill='#0F766E' text-anchor='middle'>3</text>\n<text x='234' y='158' font-size='12' fill='#0F766E' text-anchor='middle'>4</text>"
   },
   {
     id: "q-m8-79",
@@ -2717,7 +2737,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "AD ⊥ BC、BE ⊥ AC，所以 △ABD 和 △BAE 都是直角三角形。斜边 AB = BA（公共边），直角边 AD = BE，由 HL（斜边和一条直角边分别相等）判定 Rt△ABD ≌ Rt△BAE。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='160' y1='50' x2='60' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='260' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='180' x2='260' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='180' x2='185.6' y2='83.3' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='260' y1='180' x2='134.3' y2='83.4' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M177,86 L180,92 L186,89' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M143,87 L139,92 L133,89' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='124' y1='133' x2='127' y2='130' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='197' y1='133' x2='200' y2='130' stroke='#1A2332' stroke-width='1.5'/>\n<text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='48' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='272' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='190' y='76' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='128' y='76' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>"
   },
   {
     id: "q-m8-88",
@@ -2733,7 +2754,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "由勾股定理 AC = √(10² − 6²) = 8。对应关系 A↔D，C↔F，所以 DF = AC = 8。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='60' y1='55' x2='60' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='175' x2='150' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='55' x2='150' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='210' y1='55' x2='210' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='210' y1='175' x2='300' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='210' y1='55' x2='300' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M60,163 L72,163 L72,175' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M210,163 L222,163 L222,175' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='48' y='50' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='48' y='190' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='162' y='190' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='198' y='50' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='198' y='190' font-size='12' fill='#1A2332' text-anchor='middle'>F</text>\n<text x='312' y='190' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='118' y='192' font-size='12' fill='#0F766E' text-anchor='middle'>6</text>\n<text x='88' y='108' font-size='12' fill='#0F766E' text-anchor='middle'>10</text>"
   },
   {
     id: "q-m8-89",
@@ -2781,7 +2803,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "P 在角平分线上，PD ⊥ OA，PE ⊥ OB，由角平分线性质得 PE = PD = 3 cm。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='70' y1='130' x2='270' y2='130' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='70' y1='130' x2='196.8' y2='70.8' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='70' y1='130' x2='196.8' y2='189.2' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='170' y1='130' x2='152.1' y2='91.7' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='170' y1='130' x2='152.1' y2='168.3' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M147,96 L153,92 L157,98' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M147,164 L153,168 L157,162' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='58' y='126' font-size='12' fill='#1A2332' text-anchor='middle'>O</text>\n<text x='204' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='204' y='202' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='274' y='126' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='172' y='122' font-size='12' fill='#1A2332' text-anchor='middle'>P</text>\n<text x='142' y='84' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='142' y='182' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='142' y='108' font-size='12' fill='#0F766E' text-anchor='middle'>3</text>"
   },
   {
     id: "q-m8-92",
@@ -2797,7 +2820,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "AD 是角平分线，DE = DF = 5。面积 = (1/2)AB·DE + (1/2)AC·DF = (1/2)(8 + AC) × 5 = 40。解得 8 + AC = 16，AC = 8。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='160' y1='50' x2='60' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='260' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='180' x2='260' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='160' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='180' x2='97.1' y2='131.8' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='180' x2='222.9' y2='131.8' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M103,136 L98,133 L95,138' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M217,136 L222,133 L225,138' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='48' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='272' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='160' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='88' y='124' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='232' y='124' font-size='12' fill='#1A2332' text-anchor='middle'>F</text>\n<text x='122' y='152' font-size='12' fill='#0F766E' text-anchor='middle'>5</text>\n<text x='96' y='112' font-size='12' fill='#0F766E' text-anchor='middle'>8</text>\n<text x='160' y='140' font-size='12' fill='#0F766E' text-anchor='middle'>40</text>"
   },
   {
     id: "q-m8-93",
@@ -2813,7 +2837,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "D 在角平分线上，DE ⊥ AB，DF ⊥ AC，由角平分线性质 DE = DF，所以 DE : DF = 1 : 1。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='160' y1='50' x2='60' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='260' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='180' x2='260' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='160' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='180' x2='97.1' y2='131.8' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='180' x2='222.9' y2='131.8' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M103,136 L98,133 L95,138' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M217,136 L222,133 L225,138' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='48' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='272' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='160' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='88' y='124' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='232' y='124' font-size='12' fill='#1A2332' text-anchor='middle'>F</text>\n<text x='96' y='112' font-size='12' fill='#0F766E' text-anchor='middle'>10</text>\n<text x='224' y='112' font-size='12' fill='#0F766E' text-anchor='middle'>6</text>"
   },
   {
     id: "q-m8-94",
@@ -2829,7 +2854,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "AD 是角平分线，DE ⊥ AB，DF ⊥ AC，由角平分线性质得 DF = DE = 4。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='160' y1='50' x2='60' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='260' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='180' x2='260' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='160' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='180' x2='97.1' y2='131.8' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='180' x2='222.9' y2='131.8' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M103,136 L98,133 L95,138' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M217,136 L222,133 L225,138' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='48' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='272' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='160' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='88' y='124' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='232' y='124' font-size='12' fill='#1A2332' text-anchor='middle'>F</text>\n<text x='122' y='152' font-size='12' fill='#0F766E' text-anchor='middle'>4</text>"
   },
   {
     id: "q-m8-95",
@@ -2861,7 +2887,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "AD 是角平分线，D 在角平分线上，DC ⊥ AC，DE ⊥ AB。由角平分线性质 DE = DC = 2。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='80' y1='60' x2='80' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='180' x2='214' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='60' x2='214' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='60' x2='133.7' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='133.7' y1='180' x2='169.6' y2='140.1' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M80,168 L92,168 L92,180' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M165,145 L170,141 L174,146' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='68' y='54' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='68' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='226' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='133' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='178' y='136' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='108' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>2</text>\n<text x='176' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>3</text>"
   },
   {
     id: "q-m8-97",
@@ -3037,7 +3064,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "两个底角相等，各 50°。顶角 = 180° − 50° − 50° = 80°。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='160' y1='60' x2='70' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='60' x2='250' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='70' y1='180' x2='250' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M84,180 A14,14 0 0,0 78.7,167.9' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M236,180 A14,14 0 0,1 241.3,167.9' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='160' y='50' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='58' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='262' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='88' y='164' font-size='12' fill='#0F766E' text-anchor='middle'>50°</text>\n<text x='232' y='164' font-size='12' fill='#0F766E' text-anchor='middle'>50°</text>"
   },
   {
     id: "q-m8-108",
@@ -3053,7 +3081,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "底角 = (180° − 40°) ÷ 2 = 70°。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='160' y1='55' x2='112.1' y2='186.6' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='55' x2='207.9' y2='186.6' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='112.1' y1='186.6' x2='207.9' y2='186.6' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M164.7,68.2 A14,14 0 0,1 155.3,68.2' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='160' y='45' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='100' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='220' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='160' y='90' font-size='12' fill='#0F766E' text-anchor='middle'>40°</text>"
   },
   {
     id: "q-m8-109",
@@ -3085,7 +3114,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "等腰三角形 AB = AC，∠B = ∠C。∠B = (180° − 40°) ÷ 2 = 70°。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='160' y1='55' x2='112.1' y2='186.6' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='55' x2='207.9' y2='186.6' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='112.1' y1='186.6' x2='207.9' y2='186.6' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M164.7,68.2 A14,14 0 0,1 155.3,68.2' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='128' y1='120' x2='131' y2='123' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='192' y1='120' x2='189' y2='123' stroke='#1A2332' stroke-width='1.5'/>\n<text x='160' y='45' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='100' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='220' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='160' y='90' font-size='12' fill='#0F766E' text-anchor='middle'>40°</text>"
   },
   {
     id: "q-m8-111",
@@ -3181,7 +3211,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "高 = 边长 × (√3/2) = 6 × (√3/2) = 3√3 cm。也可用勾股定理：高 = √(6² − 3²) = √27 = 3√3。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='160' y1='50' x2='85' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='235' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='85' y1='180' x2='235' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='113' y1='123' x2='116' y2='120' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='207' y1='123' x2='204' y2='120' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='113' y1='120' x2='116' y2='117' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='207' y1='120' x2='204' y2='117' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='113' y1='117' x2='116' y2='114' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='207' y1='117' x2='204' y2='114' stroke='#1A2332' stroke-width='1.5'/>\n<text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='73' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='247' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='160' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>6 cm</text>"
   },
   {
     id: "q-m8-117",
@@ -3245,7 +3276,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "PA + PB 的最小值 = A'B = 10 cm。这是将军饮马问题的直接应用。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='30' y1='155' x2='290' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='90' y1='115' x2='230' y2='115' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/>\n<line x1='90' y1='115' x2='90' y2='195' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/>\n<line x1='90' y1='195' x2='230' y2='115' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/>\n<line x1='90' y1='155' x2='90' y2='148' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='90' y1='155' x2='97' y2='155' stroke='#1A2332' stroke-width='1.5'/>\n<text x='30' y='148' font-size='12' fill='#1A2332' text-anchor='middle'>l</text>\n<text x='78' y='110' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='242' y='110' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='78' y='206' font-size='12' fill='#1A2332' text-anchor='middle'>A′</text>\n<text x='162' y='148' font-size='12' fill='#1A2332' text-anchor='middle'>P</text>"
   },
   {
     id: "q-m8-121",
@@ -4509,7 +4541,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "由勾股定理：c² = 3² + 4² = 9 + 16 = 25，c = 5。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='60' y1='60' x2='60' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='180' x2='220' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='60' x2='220' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M60,168 L72,168 L72,180' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='48' y='54' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='48' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='232' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='42' y='124' font-size='12' fill='#0F766E' text-anchor='middle'>3</text>\n<text x='140' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>4</text>"
   },
   {
     id: "q-m8-200",
@@ -4525,7 +4558,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "b² = 10² − 6² = 100 − 36 = 64，b = 8。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='60' y1='45' x2='60' y2='185' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='185' x2='165' y2='185' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='45' x2='165' y2='185' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M60,173 L72,173 L72,185' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='48' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='48' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='177' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='112' y='200' font-size='12' fill='#0F766E' text-anchor='middle'>6</text>\n<text x='98' y='108' font-size='12' fill='#0F766E' text-anchor='middle'>10</text>"
   },
   {
     id: "q-m8-201",
@@ -4557,7 +4591,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "c² = 5² + 5² = 50，c = √50 = 5√2。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='80' y1='60' x2='80' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='180' x2='200' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='60' x2='200' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M80,168 L92,168 L92,180' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='74' y1='120' x2='86' y2='120' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='140' y1='174' x2='140' y2='186' stroke='#1A2332' stroke-width='1.5'/>\n<text x='68' y='54' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='68' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='212' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='60' y='124' font-size='12' fill='#0F766E' text-anchor='middle'>5</text>"
   },
   {
     id: "q-m8-203",
@@ -4573,7 +4608,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "b² = c² − a² = 289 − 64 = 225，b = 15。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='80' y1='30' x2='80' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='180' x2='160' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='30' x2='160' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M80,168 L92,168 L92,180' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='68' y='26' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='68' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='172' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='120' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>8</text>\n<text x='110' y='102' font-size='12' fill='#0F766E' text-anchor='middle'>17</text>"
   },
   {
     id: "q-m8-204",
@@ -4701,7 +4737,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "平行四边形邻角互补：∠A + ∠B = 180°，∠B = 120°。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='80' y1='70' x2='230' y2='70' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='230' y1='70' x2='280' y2='156.6' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='280' y1='156.6' x2='130' y2='156.6' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='130' y1='156.6' x2='80' y2='70' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M94,70 A14,14 0 0,1 87,82.1' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='68' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='242' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='292' y='162' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='118' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='102' y='92' font-size='12' fill='#0F766E' text-anchor='middle'>60°</text>"
   },
   {
     id: "q-m8-212",
@@ -4717,7 +4754,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "周长 = 2(AB + BC) = 40，AB + BC = 20，BC = 20 − 12 = 8。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='70' y1='70' x2='220' y2='70' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='220' y1='70' x2='280' y2='150' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='280' y1='150' x2='130' y2='150' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='130' y1='150' x2='70' y2='70' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='58' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='232' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='292' y='156' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='118' y='166' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='145' y='58' font-size='12' fill='#0F766E' text-anchor='middle'>12</text>\n<text x='145' y='40' font-size='12' fill='#0F766E' text-anchor='middle'>周长 40</text>"
   },
   {
     id: "q-m8-213",
@@ -4733,7 +4771,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "对角线互相平分：OA = AC ÷ 2 = 5。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='80' y1='70' x2='230' y2='70' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='230' y1='70' x2='260' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='260' y1='155' x2='110' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='110' y1='155' x2='80' y2='70' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='70' x2='260' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='230' y1='70' x2='110' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='68' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='242' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='272' y='162' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='98' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='172' y='104' font-size='12' fill='#1A2332' text-anchor='middle'>O</text>\n<text x='192' y='98' font-size='12' fill='#0F766E' text-anchor='middle'>10</text>\n<text x='148' y='98' font-size='12' fill='#0F766E' text-anchor='middle'>6</text>"
   },
   {
     id: "q-m8-214",
@@ -4781,7 +4820,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "△AOB 周长 = OA + OB + AB，△BOC 周长 = OB + OC + BC。OA = OC，所以差 = AB − BC = 4。又 AB + BC = 12。解得 AB = 8。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='80' y1='70' x2='230' y2='70' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='230' y1='70' x2='260' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='260' y1='155' x2='110' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='110' y1='155' x2='80' y2='70' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='70' x2='260' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='230' y1='70' x2='110' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='68' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='242' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='272' y='162' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='98' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='172' y='104' font-size='12' fill='#1A2332' text-anchor='middle'>O</text>\n<text x='155' y='52' font-size='12' fill='#0F766E' text-anchor='middle'>周长 24</text>"
   },
   {
     id: "q-m8-217",
@@ -4909,7 +4949,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "AD = BC 且 AD ∥ BC，E、F 是中点，所以 DE = BF 且 DE ∥ BF。一组对边平行且相等，是平行四边形。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='80' y1='70' x2='230' y2='70' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='230' y1='70' x2='260' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='260' y1='155' x2='110' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='110' y1='155' x2='80' y2='70' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='230' y1='70' x2='95' y2='112.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='110' y1='155' x2='245' y2='112.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='88' y1='105' x2='91' y2='108' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='242' y1='105' x2='245' y2='108' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='104' y1='128' x2='107' y2='125' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='252' y1='128' x2='255' y2='125' stroke='#1A2332' stroke-width='1.5'/>\n<text x='68' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='242' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='272' y='162' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='98' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='82' y='118' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='258' y='118' font-size='12' fill='#1A2332' text-anchor='middle'>F</text>"
   },
   {
     id: "q-m8-225",
@@ -4973,7 +5014,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "矩形四个角是直角，由勾股定理：AC = √(6² + 8²) = √100 = 10。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='80' y1='50' x2='200' y2='50' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='200' y1='50' x2='200' y2='190' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='200' y1='190' x2='80' y2='190' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='190' x2='80' y2='50' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='50' x2='200' y2='190' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M80,62 L92,62 L92,50' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='68' y='44' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='212' y='44' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='212' y='202' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='68' y='202' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='140' y='38' font-size='12' fill='#0F766E' text-anchor='middle'>6</text>\n<text x='218' y='124' font-size='12' fill='#0F766E' text-anchor='middle'>8</text>"
   },
   {
     id: "q-m8-229",
@@ -5021,7 +5063,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "矩形对角线互相平分且相等，OA = OB。∠AOB = 60°，所以 △AOB 是等边三角形，OA = AB = 4。AC = 2 × OA = 8。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='110' y1='50' x2='190' y2='50' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='190' y1='50' x2='190' y2='188.6' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='190' y1='188.6' x2='110' y2='188.6' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='110' y1='188.6' x2='110' y2='50' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='110' y1='50' x2='190' y2='188.6' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='190' y1='50' x2='110' y2='188.6' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M158,113 A12,12 0 0,0 162,125' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M122,113 A12,12 0 0,1 118,125' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='98' y='44' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='202' y='44' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='202' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='98' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='150' y='116' font-size='12' fill='#1A2332' text-anchor='middle'>O</text>\n<text x='150' y='38' font-size='12' fill='#0F766E' text-anchor='middle'>4</text>\n<text x='182' y='112' font-size='12' fill='#0F766E' text-anchor='middle'>60°</text>"
   },
   {
     id: "q-m8-232",
@@ -5101,7 +5144,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "菱形面积 = 对角线乘积 ÷ 2 = (8 × 6) ÷ 2 = 24。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='160' y1='55' x2='115' y2='115' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='115' y1='115' x2='160' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='175' x2='205' y2='115' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='205' y1='115' x2='160' y2='55' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='55' x2='160' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='115' y1='115' x2='205' y2='115' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='160' y='44' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='102' y='118' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='160' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='218' y='118' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='174' y='90' font-size='12' fill='#0F766E' text-anchor='middle'>8</text>\n<text x='160' y='108' font-size='12' fill='#0F766E' text-anchor='middle'>6</text>"
   },
   {
     id: "q-m8-237",
@@ -5117,7 +5161,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "对角线互相垂直平分。半条对角线 4 和半条另一对角线 x 构成直角三角形：4² + x² = 5²，x = 3。另一对角线 = 2 × 3 = 6。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='160' y1='55' x2='115' y2='115' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='115' y1='115' x2='160' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='175' x2='205' y2='115' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='205' y1='115' x2='160' y2='55' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='55' x2='160' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='160' y='44' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='102' y='118' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='160' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='218' y='118' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='174' y='90' font-size='12' fill='#0F766E' text-anchor='middle'>8</text>\n<text x='128' y='82' font-size='12' fill='#0F766E' text-anchor='middle'>5</text>"
   },
   {
     id: "q-m8-238",
@@ -5149,7 +5194,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "∠A = 60°，AB = AD = 4，所以 △ABD 是等边三角形。面积 = 2 × △ABD = 2 × (√3/4) × 4² = 8√3。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='80' y1='120' x2='175.3' y2='65' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='175.3' y1='65' x2='270.6' y2='120' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='270.6' y1='120' x2='175.3' y2='175' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='175.3' y1='175' x2='80' y2='120' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M94,120 A14,14 0 0,0 87,107.9' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='68' y='116' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='175' y='54' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='282' y='116' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='175' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='112' y='88' font-size='12' fill='#0F766E' text-anchor='middle'>4</text>\n<text x='102' y='142' font-size='12' fill='#0F766E' text-anchor='middle'>60°</text>"
   },
   {
     id: "q-m8-240",
@@ -5229,7 +5275,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "对角线 = 边长 × √2 = 4√2。或由勾股定理：√(4² + 4²) = √32 = 4√2。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='90' y1='50' x2='210' y2='50' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='210' y1='50' x2='210' y2='170' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='210' y1='170' x2='90' y2='170' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='90' y1='170' x2='90' y2='50' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='90' y1='50' x2='210' y2='170' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M90,62 L102,62 L102,50' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='78' y='44' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='222' y='44' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='222' y='184' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='78' y='184' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='150' y='38' font-size='12' fill='#0F766E' text-anchor='middle'>4</text>"
   },
   {
     id: "q-m8-245",
@@ -5245,7 +5292,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "面积 = 对角线² ÷ 2 = 6² ÷ 2 = 18。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='85' y1='55' x2='185' y2='55' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='185' y1='55' x2='185' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='185' y1='155' x2='85' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='85' y1='155' x2='85' y2='55' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='85' y1='55' x2='185' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='185' y1='55' x2='85' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='73' y='48' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='197' y='48' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='197' y='170' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='73' y='170' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='112' y='88' font-size='12' fill='#0F766E' text-anchor='middle'>6</text>"
   },
   {
     id: "q-m8-246",
@@ -5325,7 +5373,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "DE 是中位线，DE = BC ÷ 2 = 10 ÷ 2 = 5。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='160' y1='50' x2='70' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='250' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='70' y1='180' x2='250' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='115' y1='115' x2='205' y2='115' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='107' y1='107' x2='110' y2='110' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='121' y1='107' x2='118' y2='110' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='210' y1='107' x2='207' y2='110' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='196' y1='107' x2='199' y2='110' stroke='#1A2332' stroke-width='1.5'/>\n<text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='58' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='262' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='105' y='128' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='215' y='128' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='160' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>10</text>"
   },
   {
     id: "q-m8-251",
@@ -5357,7 +5406,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "三条中位线分别等于第三边的一半，所以 △DEF 的周长 = △ABC 周长 ÷ 2 = 18 ÷ 2 = 9。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='160' y1='50' x2='70' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='250' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='70' y1='180' x2='250' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='115' y1='115' x2='205' y2='115' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='115' y1='115' x2='160' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='180' x2='205' y2='115' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='58' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='262' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='105' y='110' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='160' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='215' y='110' font-size='12' fill='#1A2332' text-anchor='middle'>F</text>\n<text x='160' y='32' font-size='12' fill='#0F766E' text-anchor='middle'>周长 18</text>"
   },
   {
     id: "q-m8-253",
@@ -5373,7 +5423,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "DE = BC ÷ 2，所以 BC = 2 × DE = 6。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='160' y1='50' x2='70' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='250' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='70' y1='180' x2='250' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='115' y1='115' x2='205' y2='115' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='107' y1='107' x2='110' y2='110' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='121' y1='107' x2='118' y2='110' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='210' y1='107' x2='207' y2='110' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='196' y1='107' x2='199' y2='110' stroke='#1A2332' stroke-width='1.5'/>\n<text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='58' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='262' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='105' y='128' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='215' y='128' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='160' y='108' font-size='12' fill='#0F766E' text-anchor='middle'>3</text>"
   },
   {
     id: "q-m8-254",
@@ -5405,7 +5456,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "DE = BC/2 = 5，EF = AC/2 = 3，DF = AB/2 = 4。3² + 4² = 25 = 5²，由逆定理是直角三角形。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='80' y1='80' x2='80' y2='187' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='80' x2='160' y2='80' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='187' x2='160' y2='80' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='133.5' x2='120' y2='133.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='120' y1='133.5' x2='120' y2='80' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='133.5' x2='120' y2='80' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M80,68 L92,68 L92,80' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='68' y='74' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='68' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='172' y='78' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='68' y='137' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='132' y='148' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='132' y='74' font-size='12' fill='#1A2332' text-anchor='middle'>F</text>\n<text x='62' y='138' font-size='12' fill='#0F766E' text-anchor='middle'>8</text>\n<text x='120' y='200' font-size='12' fill='#0F766E' text-anchor='middle'>10</text>\n<text x='118' y='68' font-size='12' fill='#0F766E' text-anchor='middle'>6</text>"
   },
   {
     id: "q-m8-256",
@@ -5421,7 +5473,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "DE 是中位线，相似比 1:2，面积比 1:4。△ABC 面积 = 4 × 4 = 16。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='160' y1='50' x2='70' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='50' x2='250' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='70' y1='180' x2='250' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='115' y1='115' x2='205' y2='115' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='107' y1='107' x2='110' y2='110' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='121' y1='107' x2='118' y2='110' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='210' y1='107' x2='207' y2='110' stroke='#1A2332' stroke-width='1.5'/>\n<line x1='196' y1='107' x2='199' y2='110' stroke='#1A2332' stroke-width='1.5'/>\n<text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='58' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='262' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='105' y='128' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='215' y='128' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='160' y='102' font-size='12' fill='#0F766E' text-anchor='middle'>4</text>"
   },
   {
     id: "q-m8-257",

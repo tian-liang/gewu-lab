@@ -1174,7 +1174,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "两点之间线段最短：折线 A → C → B 的长度 AC + CB 一定大于线段 AB。只有 C 在线段 AB 上时才取等号。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='85' y1='170' x2='235' y2='170' stroke='#1A2332' stroke-width='1.5'/><line x1='85' y1='170' x2='160' y2='72' stroke='#1A2332' stroke-width='1.5'/><line x1='235' y1='170' x2='160' y2='72' stroke='#1A2332' stroke-width='1.5'/><text x='85' y='190' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='235' y='190' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='160' y='60' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>"
   },
   {
     id: "q-ms-14",
@@ -1190,7 +1191,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "三条路的长度分别是 700 米、600 米、650 米。线段 AB 最短，符合「两点之间线段最短」，最近的路是 ②，长 600 米。",
-    errorTypeHint: "reading"
+    errorTypeHint: "reading",
+    figure: "<line x1='70' y1='115' x2='250' y2='115' stroke='#1A2332' stroke-width='1.5'/><line x1='70' y1='115' x2='177' y2='62' stroke='#1A2332' stroke-width='1.5'/><line x1='177' y1='62' x2='250' y2='115' stroke='#1A2332' stroke-width='1.5'/><line x1='70' y1='115' x2='136' y2='152' stroke='#1A2332' stroke-width='1.5'/><line x1='136' y1='152' x2='250' y2='115' stroke='#1A2332' stroke-width='1.5'/><text x='56' y='119' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='264' y='119' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='177' y='50' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='124' y='170' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='112' y='84' font-size='12' fill='#0F766E' text-anchor='middle'>400</text><text x='228' y='84' font-size='12' fill='#0F766E' text-anchor='middle'>300</text><text x='162' y='134' font-size='12' fill='#0F766E' text-anchor='middle'>600</text><text x='88' y='138' font-size='12' fill='#0F766E' text-anchor='middle'>250</text><text x='210' y='146' font-size='12' fill='#0F766E' text-anchor='middle'>400</text>"
   },
   {
     id: "q-ms-15",
@@ -1206,7 +1208,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "「将军饮马」问题：作 P 关于 l 的对称点 P′，则 PO = P′O，PO + OQ = P′O + OQ ≥ P′Q，当 O 在 P′Q 与 l 的交点处取最小值，依据正是两点之间线段最短。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='50' y1='155' x2='285' y2='155' stroke='#1A2332' stroke-width='1.5'/><text x='296' y='159' font-size='12' fill='#1A2332' text-anchor='middle'>l</text><circle cx='105' cy='65' r='2.5' fill='#1A2332'/><circle cx='235' cy='85' r='2.5' fill='#1A2332'/><text x='105' y='52' font-size='12' fill='#1A2332' text-anchor='middle'>P</text><text x='250' y='80' font-size='12' fill='#1A2332' text-anchor='middle'>Q</text>"
   },
   {
     id: "q-ms-16",
@@ -1334,7 +1337,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "∠AOC 与 ∠BOD 是对顶角，所以 ∠BOD = ∠AOC = 70°。110° 是邻补角 ∠AOD 的度数。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='70' y1='150' x2='250' y2='70' stroke='#1A2332' stroke-width='1.5'/><line x1='155' y1='32' x2='165' y2='188' stroke='#1A2332' stroke-width='1.5'/><text x='58' y='158' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='262' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='142' y='31' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='180' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='172' y='102' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><path d='M143.5,117.3 A18,18 0 0 0 161.2,128' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='136' y='148' font-size='12' fill='#0F766E' text-anchor='middle'>70°</text>"
   },
   {
     id: "q-ms-24",
@@ -1350,7 +1354,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "∠AOC 与 ∠AOD 是邻补角，和为 180°，按 2 : 3 分配得 ∠AOC = 72°、∠AOD = 108°。∠BOD 与 ∠AOC 是对顶角，故 ∠BOD = 72°。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='70' y1='150' x2='250' y2='70' stroke='#1A2332' stroke-width='1.5'/><line x1='152' y1='30' x2='168' y2='190' stroke='#1A2332' stroke-width='1.5'/><text x='58' y='158' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='262' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='138' y='31' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='182' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='146' y='98' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><path d='M143.5,117.3 A16,16 0 0 0 161,126' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M143.5,117.3 A16,16 0 0 1 158.4,94.1' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='142' y='144' font-size='12' fill='#0F766E' text-anchor='middle'>2</text><text x='127' y='93' font-size='12' fill='#0F766E' text-anchor='middle'>3</text>"
   },
   {
     id: "q-ms-25",
@@ -1398,7 +1403,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "点到直线的距离就是垂线段的长度，即 PQ 的最小值 5 cm，此时 Q 为垂足。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='50' y1='150' x2='285' y2='150' stroke='#1A2332' stroke-width='1.5'/><text x='296' y='154' font-size='12' fill='#1A2332' text-anchor='middle'>l</text><line x1='140' y1='72' x2='140' y2='150' stroke='#1A2332' stroke-width='1.5'/><path d='M128,150 L128,138 L140,138' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='140' cy='72' r='2.5' fill='#1A2332'/><text x='128' y='62' font-size='12' fill='#1A2332' text-anchor='middle'>P</text><text x='122' y='115' font-size='12' fill='#0F766E' text-anchor='middle'>5</text><line x1='140' y1='72' x2='232' y2='150' stroke='#1A2332' stroke-width='1.5' stroke-dasharray='4 3'/><circle cx='232' cy='150' r='2.5' fill='#1A2332'/><text x='244' y='166' font-size='12' fill='#1A2332' text-anchor='middle'>Q</text>"
   },
   {
     id: "q-ms-28",
@@ -1430,7 +1436,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "PO = 3，PO ⊥ l，在 Rt△POQ 中由勾股定理 OQ = √(PQ² − PO²) = √(25 − 9) = 4 cm。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='50' y1='150' x2='285' y2='150' stroke='#1A2332' stroke-width='1.5'/><line x1='140' y1='105' x2='140' y2='150' stroke='#1A2332' stroke-width='1.5'/><line x1='140' y1='105' x2='200' y2='150' stroke='#1A2332' stroke-width='1.5'/><path d='M140,138 L152,138 L152,150' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='140' cy='105' r='2.5' fill='#1A2332'/><circle cx='200' cy='150' r='2.5' fill='#1A2332'/><text x='126' y='98' font-size='12' fill='#1A2332' text-anchor='middle'>P</text><text x='128' y='168' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='212' y='168' font-size='12' fill='#1A2332' text-anchor='middle'>Q</text><text x='122' y='132' font-size='12' fill='#0F766E' text-anchor='middle'>3</text><text x='180' y='118' font-size='12' fill='#0F766E' text-anchor='middle'>5</text>"
   },
   {
     id: "q-ms-30",
@@ -1446,7 +1453,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "作 AD ⊥ BC 于 D，由等腰三角形三线合一得 BD = 3，在 Rt△ABD 中 AD = √(5² − 3²) = 4。这就是点 A 到直线 BC 的距离。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='90' y1='172' x2='230' y2='172' stroke='#1A2332' stroke-width='1.5'/><line x1='90' y1='172' x2='160' y2='76' stroke='#1A2332' stroke-width='1.5'/><line x1='230' y1='172' x2='160' y2='76' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='76' x2='160' y2='172' stroke='#1A2332' stroke-width='1.5' stroke-dasharray='4 3'/><path d='M160,160 L172,160 L172,172' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='160' y='64' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='78' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='242' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='110' y='112' font-size='12' fill='#0F766E' text-anchor='middle'>5</text><text x='212' y='112' font-size='12' fill='#0F766E' text-anchor='middle'>5</text><text x='160' y='194' font-size='12' fill='#0F766E' text-anchor='middle'>6</text>"
   },
   {
     id: "q-ms-31",
@@ -1958,7 +1966,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "∠C = 180° − 80° − 50° = 50°。三个内角之和必须是 180°。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='72' y1='178' x2='228' y2='178' stroke='#1A2332' stroke-width='1.5'/><line x1='72' y1='178' x2='150' y2='85' stroke='#1A2332' stroke-width='1.5'/><line x1='228' y1='178' x2='150' y2='85' stroke='#1A2332' stroke-width='1.5'/><text x='150' y='72' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='60' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='240' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><path d='M141,95.7 A14,14 0 0 0 159,95.7' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M81,167.3 A14,14 0 0 1 86,178' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='150' y='122' font-size='12' fill='#0F766E' text-anchor='middle'>80°</text><text x='106' y='163' font-size='12' fill='#0F766E' text-anchor='middle'>50°</text>"
   },
   {
     id: "q-ms-63",
@@ -1974,7 +1983,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "直角三角形两锐角互余：∠B = 90° − 35° = 55°，这也是内角和定理的推论。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='78' y1='182' x2='165' y2='182' stroke='#1A2332' stroke-width='1.5'/><line x1='78' y1='182' x2='78' y2='58' stroke='#1A2332' stroke-width='1.5'/><line x1='165' y1='182' x2='78' y2='58' stroke='#1A2332' stroke-width='1.5'/><path d='M78,170 L90,170 L90,182' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='62' y='52' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='178' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='62' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><path d='M78,72 A14,14 0 0 0 86,69.5' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='96' y='94' font-size='12' fill='#0F766E' text-anchor='middle'>35°</text>"
   },
   {
     id: "q-ms-64",
@@ -1990,7 +2000,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "设三个角为 2x、3x、4x，则 9x = 180°，x = 20°，最大角 4x = 80°。按比例设未知数是关键。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='100' y1='180' x2='210' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='100' y1='180' x2='184' y2='36' stroke='#1A2332' stroke-width='1.5'/><line x1='210' y1='180' x2='184' y2='36' stroke='#1A2332' stroke-width='1.5'/><text x='198' y='30' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='86' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='224' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><path d='M176.9,48.1 A14,14 0 0 0 186.5,49.8' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M107.1,167.9 A14,14 0 0 1 114,180' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M196,180 A14,14 0 0 1 207.5,166.2' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='176' y='74' font-size='12' fill='#0F766E' text-anchor='middle'>2</text><text x='132' y='162' font-size='12' fill='#0F766E' text-anchor='middle'>3</text><text x='181' y='158' font-size='12' fill='#0F766E' text-anchor='middle'>4</text>"
   },
   {
     id: "q-ms-65",
@@ -2006,7 +2017,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "等腰三角形两底角相等，底角 = (180° − 80°) ÷ 2 = 50°。若题目改成「一个内角是 80°」则要分类讨论。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='80' y1='175' x2='240' y2='175' stroke='#1A2332' stroke-width='1.5'/><line x1='80' y1='175' x2='160' y2='80' stroke='#1A2332' stroke-width='1.5'/><line x1='240' y1='175' x2='160' y2='80' stroke='#1A2332' stroke-width='1.5'/><path d='M151,90.7 A14,14 0 0 0 169,90.7' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='160' y='118' font-size='12' fill='#0F766E' text-anchor='middle'>80°</text><line x1='115' y1='122' x2='125' y2='131' stroke='#1A2332' stroke-width='1.5'/><line x1='195' y1='131' x2='205' y2='122' stroke='#1A2332' stroke-width='1.5'/>"
   },
   {
     id: "q-ms-66",
@@ -2598,7 +2610,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "同圆中相等的弦所对的圆心角相等，所以 ∠COD = ∠AOB = 50°。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<circle cx='160' cy='115' r='75' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='160' cy='115' r='3' fill='#1A2332'/><line x1='160' y1='115' x2='134.3' y2='44.5' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='115' x2='197.5' y2='50' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='115' x2='185.7' y2='185.5' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='115' x2='122.5' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='134.3' y1='44.5' x2='197.5' y2='50' stroke='#1A2332' stroke-width='1.5'/><line x1='185.7' y1='185.5' x2='122.5' y2='180' stroke='#1A2332' stroke-width='1.5'/><text x='168' y='108' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='124' y='38' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='212' y='42' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='198' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='108' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><path d='M155.2,101.8 A14,14 0 0 1 167,102.9' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='174' y='82' font-size='12' fill='#0F766E' text-anchor='middle'>50°</text><line x1='165.5' y1='42.3' x2='166.4' y2='52.3' stroke='#1A2332' stroke-width='1.5'/><line x1='153.6' y1='177.7' x2='154.5' y2='187.7' stroke='#1A2332' stroke-width='1.5'/>"
   },
   {
     id: "q-ms-103",
@@ -2630,7 +2643,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "同圆中相等的圆心角所对的弦相等，CD = AB = 2。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<circle cx='160' cy='115' r='75' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='160' cy='115' r='3' fill='#1A2332'/><line x1='160' y1='115' x2='134.3' y2='44.5' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='115' x2='225' y2='77.5' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='115' x2='185.7' y2='185.5' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='115' x2='95' y2='152.5' stroke='#1A2332' stroke-width='1.5'/><line x1='134.3' y1='44.5' x2='225' y2='77.5' stroke='#1A2332' stroke-width='1.5'/><line x1='185.7' y1='185.5' x2='95' y2='152.5' stroke='#1A2332' stroke-width='1.5'/><text x='168' y='108' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='124' y='38' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='238' y='72' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='198' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='80' y='162' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><path d='M155.2,101.8 A14,14 0 0 1 172.1,108' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M164.8,128.2 A14,14 0 0 1 147.9,122' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='184' y='82' font-size='12' fill='#0F766E' text-anchor='middle'>80°</text><text x='138' y='152' font-size='12' fill='#0F766E' text-anchor='middle'>80°</text><text x='196' y='50' font-size='12' fill='#0F766E' text-anchor='middle'>2</text>"
   },
   {
     id: "q-ms-105",
@@ -2694,7 +2708,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "连 OA，由切线性质 PA ⊥ OA，在 Rt△PAO 中 PA = √(PO² − OA²) = √(25 − 9) = 4。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<circle cx='130' cy='115' r='54' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='130' cy='115' r='3' fill='#1A2332'/><line x1='86' y1='61' x2='268' y2='61' stroke='#1A2332' stroke-width='1.5'/><line x1='130' y1='115' x2='130' y2='61' stroke='#1A2332' stroke-width='1.5'/><line x1='202' y1='61' x2='130' y2='115' stroke='#1A2332' stroke-width='1.5'/><path d='M130,73 L142,73 L142,61' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='114' y='126' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='116' y='52' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='216' y='52' font-size='12' fill='#1A2332' text-anchor='middle'>P</text><text x='114' y='92' font-size='12' fill='#0F766E' text-anchor='middle'>3</text><text x='180' y='104' font-size='12' fill='#0F766E' text-anchor='middle'>5</text>"
   },
   {
     id: "q-ms-109",
@@ -2726,7 +2741,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 1,
     explanation: "连 OT，则 OT ⊥ l，OT = 6。在 Rt△OTP 中 PT = √(OP² − OT²) = √(100 − 36) = 8 cm。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<circle cx='120' cy='120' r='54' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='120' cy='120' r='3' fill='#1A2332'/><line x1='72' y1='66' x2='272' y2='66' stroke='#1A2332' stroke-width='1.5'/><text x='284' y='70' font-size='12' fill='#1A2332' text-anchor='middle'>l</text><line x1='120' y1='120' x2='120' y2='66' stroke='#1A2332' stroke-width='1.5'/><line x1='192' y1='66' x2='120' y2='120' stroke='#1A2332' stroke-width='1.5'/><path d='M120,78 L132,78 L132,66' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='106' y='132' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='106' y='56' font-size='12' fill='#1A2332' text-anchor='middle'>T</text><text x='206' y='56' font-size='12' fill='#1A2332' text-anchor='middle'>P</text><text x='104' y='98' font-size='12' fill='#0F766E' text-anchor='middle'>6</text><text x='172' y='110' font-size='12' fill='#0F766E' text-anchor='middle'>10</text>"
   },
   {
     id: "q-ms-111",
@@ -3014,7 +3030,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "平行线分线段成比例：AD/DB = AE/EC，也可写成 AD/AB = AE/AC，对应线段要成对。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='160' y1='55' x2='80' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='55' x2='240' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='80' y1='180' x2='240' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='128' y1='105' x2='192' y2='105' stroke='#1A2332' stroke-width='1.5'/><text x='160' y='44' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='66' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='254' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='114' y='102' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='206' y='102' font-size='12' fill='#1A2332' text-anchor='middle'>E</text><line x1='148' y1='99' x2='148' y2='111' stroke='#1A2332' stroke-width='1.5'/><line x1='153' y1='99' x2='153' y2='111' stroke='#1A2332' stroke-width='1.5'/><line x1='148' y1='174' x2='148' y2='186' stroke='#1A2332' stroke-width='1.5'/><line x1='153' y1='174' x2='153' y2='186' stroke='#1A2332' stroke-width='1.5'/>"
   },
   {
     id: "q-ms-129",
@@ -3030,7 +3047,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "由 AD/DB = AE/EC 得 2/3 = 1.2/EC，解得 EC = 1.8。注意对应关系是同一侧的两段互比。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='160' y1='55' x2='80' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='55' x2='240' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='80' y1='180' x2='240' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='128' y1='105' x2='192' y2='105' stroke='#1A2332' stroke-width='1.5'/><text x='160' y='44' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='66' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='254' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='114' y='102' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='206' y='102' font-size='12' fill='#1A2332' text-anchor='middle'>E</text><text x='130' y='76' font-size='12' fill='#0F766E' text-anchor='middle'>2</text><text x='88' y='150' font-size='12' fill='#0F766E' text-anchor='middle'>3</text><text x='192' y='76' font-size='12' fill='#0F766E' text-anchor='middle'>1.2</text><line x1='148' y1='99' x2='148' y2='111' stroke='#1A2332' stroke-width='1.5'/><line x1='153' y1='99' x2='153' y2='111' stroke='#1A2332' stroke-width='1.5'/><line x1='148' y1='174' x2='148' y2='186' stroke='#1A2332' stroke-width='1.5'/><line x1='153' y1='174' x2='153' y2='186' stroke='#1A2332' stroke-width='1.5'/>"
   },
   {
     id: "q-ms-130",
@@ -3078,7 +3096,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "∠A 的对边是 BC = 3，斜边是 AB = 5，sin A = 3/5。AC = 4 是邻边，用错边会得 4/5。",
-    errorTypeHint: "concept"
+    errorTypeHint: "concept",
+    figure: "<line x1='90' y1='180' x2='174' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='90' y1='180' x2='90' y2='68' stroke='#1A2332' stroke-width='1.5'/><line x1='174' y1='180' x2='90' y2='68' stroke='#1A2332' stroke-width='1.5'/><path d='M90,168 L102,168 L102,180' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='76' y='60' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='186' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='76' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='132' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>3</text><text x='150' y='112' font-size='12' fill='#0F766E' text-anchor='middle'>5</text>"
   },
   {
     id: "q-ms-133",
@@ -3110,7 +3129,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "AC = √(5² − 3²) = 4，tan A = 对边 BC / 邻边 AC = 3/4。sin A = 3/5，不要混淆。",
-    errorTypeHint: "calculation"
+    errorTypeHint: "calculation",
+    figure: "<line x1='90' y1='180' x2='174' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='90' y1='180' x2='90' y2='68' stroke='#1A2332' stroke-width='1.5'/><line x1='174' y1='180' x2='90' y2='68' stroke='#1A2332' stroke-width='1.5'/><path d='M90,168 L102,168 L102,180' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='76' y='60' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='186' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='76' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='132' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>3</text><text x='150' y='112' font-size='12' fill='#0F766E' text-anchor='middle'>5</text>"
   },
   {
     id: "q-ms-135",
@@ -3126,7 +3146,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 2,
     explanation: "sin A = BC/AB = 3/5，即 6/AB = 3/5，解得 AB = 10。三角函数值是比值，与三角形大小无关，注意放大关系。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='90' y1='180' x2='180' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='90' y1='180' x2='90' y2='60' stroke='#1A2332' stroke-width='1.5'/><line x1='180' y1='180' x2='90' y2='60' stroke='#1A2332' stroke-width='1.5'/><path d='M90,168 L102,168 L102,180' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='76' y='52' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='192' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='76' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='135' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>6</text><text x='170' y='56' font-size='12' fill='#0F766E' text-anchor='middle'>sin A = 3/5</text>"
   },
   {
     id: "q-ms-136",
@@ -3190,7 +3211,8 @@ export const questions: Question[] = [
     ],
     answerIndex: 0,
     explanation: "tan 30° = BC/AC，BC = 30 × (√3/3) = 10√3 米。不要把 tan 30° 用成 sin 30° 得 15 米。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='36' y1='180' x2='268' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='200' y1='180' x2='200' y2='99' stroke='#1A2332' stroke-width='1.5'/><line x1='60' y1='180' x2='200' y2='99' stroke='#1A2332' stroke-width='1.5'/><path d='M200,168 L188,168 L188,180' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='48' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='214' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='214' y='92' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><path d='M76,180 A16,16 0 0 0 73.8,172' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='98' y='170' font-size='12' fill='#0F766E' text-anchor='middle'>30°</text><text x='130' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>30</text>"
   },
   {
     id: "q-ms-140",
@@ -3206,6 +3228,7 @@ export const questions: Question[] = [
     ],
     answerIndex: 3,
     explanation: "设上升 h 米，水平宽 2.4h 米，由勾股定理 h² + (2.4h)² = 26²，即 6.76h² = 676，h = 10。对应 5 : 12 : 13 的比例。",
-    errorTypeHint: "method"
+    errorTypeHint: "method",
+    figure: "<line x1='36' y1='180' x2='268' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='60' y1='180' x2='228' y2='110' stroke='#1A2332' stroke-width='1.5'/><line x1='228' y1='180' x2='228' y2='110' stroke='#1A2332' stroke-width='1.5'/><path d='M228,168 L216,168 L216,180' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='152' y='128' font-size='12' fill='#0F766E' text-anchor='middle'>26</text><text x='102' y='152' font-size='12' fill='#0F766E' text-anchor='middle'>i = 1 : 2.4</text>"
   }
 ]

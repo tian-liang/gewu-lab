@@ -3,6 +3,7 @@ import { useApp } from '../store'
 import { getMistakes, resolveMistake } from '../db/indexeddb'
 import type { MistakeEntry } from '../db/types'
 import { getQuestionById as findQuestion } from '../data/questions'
+import Figure from '../components/Figure'
 import { errorTypeLabel, formatDate, difficultyLabel } from '../utils'
 
 const errorTypes = [
@@ -93,6 +94,7 @@ export default function Mistakes() {
 
                 {open && q && (
                   <div style={{ marginTop: 14 }}>
+                    {q.figure && <Figure markup={q.figure} />}
                     <div className="option-list" style={{ marginBottom: 12 }}>
                       {q.options.map((opt, i) => (
                         <div

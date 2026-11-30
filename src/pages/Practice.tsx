@@ -4,6 +4,7 @@ import { questions as allQuestions, getQuestionsByKpIds } from '../data/question
 import { knowledgePoints, getChapterGroups, getGradeLevels, matchGradeLevel } from '../data/knowledge'
 import { addMistake, addPracticeRecord, updateMastery } from '../db/indexeddb'
 import { subjectClass, subjectLabel, difficultyLabel, errorTypeLabel } from '../utils'
+import Figure from '../components/Figure'
 import type { Subject } from '../db/types'
 
 type FilterState = { subject: Subject | 'all'; grade: string; chapter: string }
@@ -234,6 +235,8 @@ export default function Practice() {
         </div>
 
         <p className="question-stem">{q.stem}</p>
+
+        {q.figure && <Figure markup={q.figure} />}
 
         <div className="option-list">
           {q.options.map((opt, i) => {
