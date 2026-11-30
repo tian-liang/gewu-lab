@@ -15,6 +15,8 @@ export interface KnowledgePoint {
   nexts: string[]
   demoId?: string
   mastery?: number
+  /** 概念示意图：SVG 内层标记（定理/概念速览图） */
+  figure?: string
 }
 
 export interface Example {
@@ -22,6 +24,8 @@ export interface Example {
   problem: string
   steps: string[]
   answer: string
+  /** 例题配图：SVG 内层标记，规约同 question.figure */
+  figure?: string
 }
 
 export type ErrorType = 'concept' | 'calculation' | 'reading' | 'method'

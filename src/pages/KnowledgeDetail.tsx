@@ -3,6 +3,7 @@ import { useApp } from '../store'
 import { knowledgePoints, demoConfigs } from '../data/knowledge'
 import { subjectLabel, subjectClass } from '../utils'
 import { Formula } from '../components/Formula'
+import Figure from '../components/Figure'
 
 export default function KnowledgeDetail() {
   const { currentKpId, navigate } = useApp()
@@ -28,6 +29,8 @@ export default function KnowledgeDetail() {
         </div>
         <h1 className="page-title">{kp.name}</h1>
       </div>
+
+      {kp.figure && <Figure markup={kp.figure} />}
 
       <div className="grid-2" style={{ marginBottom: 16 }}>
         <div className="card">
@@ -60,6 +63,7 @@ export default function KnowledgeDetail() {
             </summary>
             <div style={{ padding: '8px 0 4px 18px' }}>
               <p style={{ margin: '0 0 10px' }}>{ex.problem}</p>
+              {ex.figure && <Figure markup={ex.figure} />}
               <ol className="small" style={{ color: 'var(--ink-2)', margin: '0 0 10px', paddingLeft: 18 }}>
                 {ex.steps.map((s, j) => (
                   <li key={j} style={{ marginBottom: 4 }}>{s}</li>

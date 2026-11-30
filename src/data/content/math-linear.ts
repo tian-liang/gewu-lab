@@ -2,200 +2,219 @@ import type { KnowledgePoint, Question } from '../../db/types'
 
 export const knowledgePoints: KnowledgePoint[] = [
   {
-    id: 'kp-linear-def',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '一次函数',
-    name: '一次函数的定义',
-    definition: '形如 y = kx + b（k、b 是常数，k ≠ 0）的函数，叫做一次函数。当 b = 0 时，y = kx 又叫做正比例函数。',
-    intuition:
-      '把一次函数想成"匀速变化"：每增加 1 个 x，y 就固定增加 k。b 是起点——x = 0 时 y 站在哪里。',
-    formulas: ['y = kx + b \\ (k \\neq 0)', 'b = 0 \\Rightarrow y = kx \\text{（正比例函数）}'],
+    id: "kp-linear-def",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "一次函数",
+    name: "一次函数的定义",
+    definition: "形如 y = kx + b（k、b 是常数，k ≠ 0）的函数，叫做一次函数。当 b = 0 时，y = kx 又叫做正比例函数。",
+    intuition: "把一次函数想成\"匀速变化\"：每增加 1 个 x，y 就固定增加 k。b 是起点——x = 0 时 y 站在哪里。",
+    formulas: [
+      "y = kx + b \\ (k \\neq 0)",
+      "b = 0 \\Rightarrow y = kx \\text{（正比例函数）}"
+    ],
     examples: [
       {
-        title: '判断是否为一次函数',
-        problem: '判断 y = 3x − 2、y = x²、y = 5/x、y = 7x 是不是一次函数。',
+        title: "判断是否为一次函数",
+        problem: "判断 y = 3x − 2、y = x²、y = 5/x、y = 7x 是不是一次函数。",
         steps: [
-          'y = 3x − 2：符合 kx + b，k = 3 ≠ 0 → 是',
-          'y = x²：x 的次数是 2 → 不是（是二次函数）',
-          'y = 5/x：x 在分母 → 不是（是反比例函数）',
-          'y = 7x：可写成 7x + 0，b = 0 → 是（也是正比例函数）',
+          "y = 3x − 2：符合 kx + b，k = 3 ≠ 0 → 是",
+          "y = x²：x 的次数是 2 → 不是（是二次函数）",
+          "y = 5/x：x 在分母 → 不是（是反比例函数）",
+          "y = 7x：可写成 7x + 0，b = 0 → 是（也是正比例函数）"
         ],
-        answer: 'y = 3x − 2 和 y = 7x 是一次函数；y = 7x 同时是正比例函数。',
+        answer: "y = 3x − 2 和 y = 7x 是一次函数；y = 7x 同时是正比例函数。"
       },
       {
-        title: '由定义求参数',
-        problem: '已知 y = (m−2)x + m² − 4 是一次函数，求 m 的取值范围。',
+        title: "由定义求参数",
+        problem: "已知 y = (m−2)x + m² − 4 是一次函数，求 m 的取值范围。",
         steps: [
-          '一次函数要求 x 的系数不为 0：m − 2 ≠ 0',
-          '解得 m ≠ 2',
-          'b = m² − 4 可以是任意实数，不额外限制',
+          "一次函数要求 x 的系数不为 0：m − 2 ≠ 0",
+          "解得 m ≠ 2",
+          "b = m² − 4 可以是任意实数，不额外限制"
         ],
-        answer: 'm ≠ 2',
-      },
+        answer: "m ≠ 2"
+      }
     ],
     mistakes: [
-      '忘记 k ≠ 0 这个条件，直接把 k = 0 的情况也算进去',
-      '把 y = x² 误认为一次函数（次数看 x 的最高次）',
-      '误以为 b ≠ 0 才叫一次函数——b = 0 时只是"特殊的"一次函数（正比例函数）',
+      "忘记 k ≠ 0 这个条件，直接把 k = 0 的情况也算进去",
+      "把 y = x² 误认为一次函数（次数看 x 的最高次）",
+      "误以为 b ≠ 0 才叫一次函数——b = 0 时只是\"特殊的\"一次函数（正比例函数）"
     ],
     prerequisites: [],
-    nexts: ['kp-linear-image'],
-    demoId: 'demo-linear',
+    nexts: [
+      "kp-linear-image"
+    ],
+    demoId: "demo-linear"
   },
   {
-    id: 'kp-linear-image',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '一次函数',
-    name: '一次函数的图像与性质',
-    definition:
-      '一次函数 y = kx + b 的图像是一条直线。k 决定倾斜方向和陡峭程度（斜率），b 决定直线与 y 轴的交点（截距）。',
-    intuition:
-      'k 是"坡度"：k > 0 上坡，k < 0 下坡，|k| 越大越陡。b 是"起点高度"：x = 0 时 y 的值。拖动 k、b，看直线怎么动。',
+    id: "kp-linear-image",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "一次函数",
+    name: "一次函数的图像与性质",
+    definition: "一次函数 y = kx + b 的图像是一条直线。k 决定倾斜方向和陡峭程度（斜率），b 决定直线与 y 轴的交点（截距）。",
+    intuition: "k 是\"坡度\"：k > 0 上坡，k < 0 下坡，|k| 越大越陡。b 是\"起点高度\"：x = 0 时 y 的值。拖动 k、b，看直线怎么动。",
     formulas: [
-      'k > 0 \\Rightarrow y \\text{ 随 } x \\text{ 增大而增大}',
-      'k < 0 \\Rightarrow y \\text{ 随 } x \\text{ 增大而减小}',
-      'b = y\\text{轴截距}，\\text{过点 } (0, b)',
+      "k > 0 \\Rightarrow y \\text{ 随 } x \\text{ 增大而增大}",
+      "k < 0 \\Rightarrow y \\text{ 随 } x \\text{ 增大而减小}",
+      "b = y\\text{轴截距}，\\text{过点 } (0, b)"
     ],
     examples: [
       {
-        title: '看 k、b 判断图像走向',
-        problem: '判断直线 y = −2x + 5 经过哪些象限。',
+        title: "看 k、b 判断图像走向",
+        problem: "判断直线 y = −2x + 5 经过哪些象限。",
         steps: [
-          'k = −2 < 0 → 从左上到右下（y 随 x 增大而减小）',
-          'b = 5 > 0 → 与 y 轴交于正半轴 (0, 5)',
-          '画草图：过一、二、四象限',
+          "k = −2 < 0 → 从左上到右下（y 随 x 增大而减小）",
+          "b = 5 > 0 → 与 y 轴交于正半轴 (0, 5)",
+          "画草图：过一、二、四象限"
         ],
-        answer: '经过第一、二、四象限',
+        answer: "经过第一、二、四象限"
       },
       {
-        title: '比较斜率大小',
-        problem: '直线 y = 3x + 1 与 y = 0.5x + 1，哪条更陡？',
-        steps: ['b 相同，都过 (0, 1)', '|3| > |0.5|，斜率绝对值越大越陡'],
-        answer: 'y = 3x + 1 更陡',
-      },
+        title: "比较斜率大小",
+        problem: "直线 y = 3x + 1 与 y = 0.5x + 1，哪条更陡？",
+        steps: [
+          "b 相同，都过 (0, 1)",
+          "|3| > |0.5|，斜率绝对值越大越陡"
+        ],
+        answer: "y = 3x + 1 更陡"
+      }
     ],
     mistakes: [
-      'k < 0 时误以为直线从左下到右上',
-      '把 b 当成"斜率"看，混淆截距和倾斜程度',
-      '忘记 b 影响的是上下平移，k 影响的是倾斜与方向',
+      "k < 0 时误以为直线从左下到右上",
+      "把 b 当成\"斜率\"看，混淆截距和倾斜程度",
+      "忘记 b 影响的是上下平移，k 影响的是倾斜与方向"
     ],
-    prerequisites: ['kp-linear-def'],
-    nexts: ['kp-linear-coeff', 'kp-linear-equation'],
-    demoId: 'demo-linear',
+    prerequisites: [
+      "kp-linear-def"
+    ],
+    nexts: [
+      "kp-linear-coeff",
+      "kp-linear-equation"
+    ],
+    demoId: "demo-linear",
+    figure: "<line x1='60' y1='170' x2='290' y2='170' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='170' x2='60' y2='28' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='294' y='164' font-size='12' fill='#1A2332' text-anchor='middle'>x</text>\n<text x='52' y='24' font-size='12' fill='#1A2332' text-anchor='middle'>y</text>\n<text x='48' y='182' font-size='12' fill='#1A2332' text-anchor='middle'>O</text>\n<line x1='40' y1='118' x2='280' y2='22' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='110' x2='160' y2='110' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/>\n<line x1='160' y1='110' x2='160' y2='70' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/>\n<circle cx='60' cy='110' r='2.2' fill='#1A2332' stroke='none'/>\n<text x='88' y='104' font-size='12' fill='#0F766E' text-anchor='middle'>(0,b)</text>\n<text x='48' y='114' font-size='12' fill='#0F766E' text-anchor='middle'>b</text>\n<text x='188' y='44' font-size='12' fill='#0F766E' text-anchor='middle'>k</text>\n<text x='160' y='200' font-size='13' fill='#0F766E' text-anchor='middle'>y=kx+b</text>"
   },
   {
-    id: 'kp-linear-coeff',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '一次函数',
-    name: '待定系数法',
-    definition:
-      '已知一次函数图像经过的点，把点坐标代入 y = kx + b，列方程组解出 k 和 b，从而确定函数解析式。',
-    intuition: '两个点确定一条直线。就像两点定一条直线的几何事实——代数上就是解二元一次方程组。',
+    id: "kp-linear-coeff",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "一次函数",
+    name: "待定系数法",
+    definition: "已知一次函数图像经过的点，把点坐标代入 y = kx + b，列方程组解出 k 和 b，从而确定函数解析式。",
+    intuition: "两个点确定一条直线。就像两点定一条直线的几何事实——代数上就是解二元一次方程组。",
     formulas: [
-      '\\begin{cases} y_1 = kx_1 + b \\\\ y_2 = kx_2 + b \\end{cases}',
+      "\\begin{cases} y_1 = kx_1 + b \\\\ y_2 = kx_2 + b \\end{cases}"
     ],
     examples: [
       {
-        title: '两点求解析式',
-        problem: '一次函数图像经过点 (1, 3) 和 (−1, −1)，求解析式。',
+        title: "两点求解析式",
+        problem: "一次函数图像经过点 (1, 3) 和 (−1, −1)，求解析式。",
         steps: [
-          '代入 (1, 3)：3 = k + b',
-          '代入 (−1, −1)：−1 = −k + b',
-          '两式相加：2 = 2b → b = 1',
-          '代回：k = 2',
+          "代入 (1, 3)：3 = k + b",
+          "代入 (−1, −1)：−1 = −k + b",
+          "两式相加：2 = 2b → b = 1",
+          "代回：k = 2"
         ],
-        answer: 'y = 2x + 1',
+        answer: "y = 2x + 1"
       },
       {
-        title: '结合图像信息',
-        problem: '一次函数 y = kx + b 与 y 轴交于 (0, −2)，且随 x 增大而增大，经过点 (2, 2)，求解析式。',
+        title: "结合图像信息",
+        problem: "一次函数 y = kx + b 与 y 轴交于 (0, −2)，且随 x 增大而增大，经过点 (2, 2)，求解析式。",
         steps: [
-          'b = −2（y 轴截距）',
-          '代入 (2, 2)：2 = 2k − 2',
-          '2k = 4 → k = 2',
-          'k = 2 > 0，符合"随 x 增大而增大"',
+          "b = −2（y 轴截距）",
+          "代入 (2, 2)：2 = 2k − 2",
+          "2k = 4 → k = 2",
+          "k = 2 > 0，符合\"随 x 增大而增大\""
         ],
-        answer: 'y = 2x − 2',
-      },
+        answer: "y = 2x − 2"
+      }
     ],
     mistakes: [
-      '代入点坐标时把 x、y 写反',
-      '解方程组时两式相减符号出错',
-      '忘记检查 k ≠ 0 以及题目的附加条件（如增减性）',
+      "代入点坐标时把 x、y 写反",
+      "解方程组时两式相减符号出错",
+      "忘记检查 k ≠ 0 以及题目的附加条件（如增减性）"
     ],
-    prerequisites: ['kp-linear-def'],
-    nexts: ['kp-linear-app'],
+    prerequisites: [
+      "kp-linear-def"
+    ],
+    nexts: [
+      "kp-linear-app"
+    ]
   },
   {
-    id: 'kp-linear-equation',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '一次函数',
-    name: '一次函数与方程、不等式',
-    definition:
-      '一次函数 y = kx + b 与一元一次方程 kx + b = 0、一元一次不等式 kx + b > 0 密切相关：方程的解就是图像与 x 轴交点的横坐标，不等式的解就是图像在 x 轴上方/下方时 x 的范围。',
-    intuition: '把函数图像当作"解方程的望远镜"：看直线与 x 轴在哪里相交、在哪里跑到轴的上方。',
+    id: "kp-linear-equation",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "一次函数",
+    name: "一次函数与方程、不等式",
+    definition: "一次函数 y = kx + b 与一元一次方程 kx + b = 0、一元一次不等式 kx + b > 0 密切相关：方程的解就是图像与 x 轴交点的横坐标，不等式的解就是图像在 x 轴上方/下方时 x 的范围。",
+    intuition: "把函数图像当作\"解方程的望远镜\"：看直线与 x 轴在哪里相交、在哪里跑到轴的上方。",
     formulas: [
-      'kx + b = 0 \\Leftrightarrow y = 0，\\text{解为 } x = -\\frac{b}{k}',
-      'kx + b > 0 \\Leftrightarrow y > 0，\\text{图像在 } x \\text{ 轴上方}',
+      "kx + b = 0 \\Leftrightarrow y = 0，\\text{解为 } x = -\\frac{b}{k}",
+      "kx + b > 0 \\Leftrightarrow y > 0，\\text{图像在 } x \\text{ 轴上方}"
     ],
     examples: [
       {
-        title: '图像解不等式',
-        problem: '利用函数 y = 2x − 4 的图像，解不等式 2x − 4 > 0。',
+        title: "图像解不等式",
+        problem: "利用函数 y = 2x − 4 的图像，解不等式 2x − 4 > 0。",
         steps: [
-          '画出 y = 2x − 4，与 x 轴交于 (2, 0)',
-          'k = 2 > 0，图像从左下到右上',
-          'y > 0 的部分在交点右侧',
+          "画出 y = 2x − 4，与 x 轴交于 (2, 0)",
+          "k = 2 > 0，图像从左下到右上",
+          "y > 0 的部分在交点右侧"
         ],
-        answer: 'x > 2',
-      },
+        answer: "x > 2"
+      }
     ],
     mistakes: [
-      '解不等式时忘记变号（除以负数）',
-      '把交点横坐标算成纵坐标',
-      'k < 0 时"上方对应 x 大于交点"的结论搞反',
+      "解不等式时忘记变号（除以负数）",
+      "把交点横坐标算成纵坐标",
+      "k < 0 时\"上方对应 x 大于交点\"的结论搞反"
     ],
-    prerequisites: ['kp-linear-image'],
-    nexts: ['kp-linear-app'],
+    prerequisites: [
+      "kp-linear-image"
+    ],
+    nexts: [
+      "kp-linear-app"
+    ]
   },
   {
-    id: 'kp-linear-app',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '一次函数',
-    name: '一次函数的实际应用',
-    definition:
-      '用一次函数刻画"匀速变化"的实际问题：行程、计费、浓度、利润等。关键是设变量、列解析式、求定义域、解释结果。',
-    intuition: '先找"什么是按固定量在变"，把变化速率写成 k，起点写成 b，再看题目要什么。',
+    id: "kp-linear-app",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "一次函数",
+    name: "一次函数的实际应用",
+    definition: "用一次函数刻画\"匀速变化\"的实际问题：行程、计费、浓度、利润等。关键是设变量、列解析式、求定义域、解释结果。",
+    intuition: "先找\"什么是按固定量在变\"，把变化速率写成 k，起点写成 b，再看题目要什么。",
     formulas: [
-      '\\text{行程：} s = vt + s_0',
-      '\\text{计费：} y = kx + b \\ (\\text{单价} \\times \\text{用量} + \\text{固定费})',
+      "\\text{行程：} s = vt + s_0",
+      "\\text{计费：} y = kx + b \\ (\\text{单价} \\times \\text{用量} + \\text{固定费})"
     ],
     examples: [
       {
-        title: '出租车计费',
-        problem: '某市出租车：3 公里内 10 元，超出部分每公里 2 元。写出车费 y（元）与里程 x（公里）的函数关系（x ≥ 3）。',
+        title: "出租车计费",
+        problem: "某市出租车：3 公里内 10 元，超出部分每公里 2 元。写出车费 y（元）与里程 x（公里）的函数关系（x ≥ 3）。",
         steps: [
-          '超出部分为 (x − 3) 公里',
-          'y = 10 + 2(x − 3)',
-          '化简：y = 2x + 4',
-          '注意定义域 x ≥ 3',
+          "超出部分为 (x − 3) 公里",
+          "y = 10 + 2(x − 3)",
+          "化简：y = 2x + 4",
+          "注意定义域 x ≥ 3"
         ],
-        answer: 'y = 2x + 4（x ≥ 3）',
-      },
+        answer: "y = 2x + 4（x ≥ 3）"
+      }
     ],
     mistakes: [
-      '忘记写定义域（里程不能为负、分段条件）',
-      '分段问题只列一段，漏掉另一段',
-      '单位不统一（小时/分钟、公里/米）',
+      "忘记写定义域（里程不能为负、分段条件）",
+      "分段问题只列一段，漏掉另一段",
+      "单位不统一（小时/分钟、公里/米）"
     ],
-    prerequisites: ['kp-linear-coeff', 'kp-linear-equation'],
-    nexts: [],
-  },
+    prerequisites: [
+      "kp-linear-coeff",
+      "kp-linear-equation"
+    ],
+    nexts: []
+  }
 ]
 
 export const questions: Question[] = [

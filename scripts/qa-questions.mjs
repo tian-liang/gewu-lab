@@ -63,11 +63,30 @@ for (const kp of knowledgePoints) {
   if (kp.examples?.length === 0) warn(`${kp.id} (${kp.name}): 无例题`)
   if ((kp.mistakes?.length ?? 0) < 1) warn(`${kp.id} (${kp.name}): 易错点少于 1 条`)
 
+  // 概念图校验
+  if (kp.figure !== undefined) {
+    const fig = kp.figure
+    if (typeof fig !== 'string' || !fig.trim()) err(`${kp.id}: 概念图为空`)
+    else {
+      if (fig.includes('<svg') || /<script|xlink:href|url\(/.test(fig)) err(`${kp.id}: 概念图含禁用元素`)
+      if (fig.length > 3000) err(`${kp.id}: 概念图超长`)
+      if (!/<(line|path|circle|rect|text|ellipse|polyline|g)\b/.test(fig)) err(`${kp.id}: 概念图无绘图元素`)
+    }
+  }
+
   // 例题结构：必须有 problem、≥2 步 steps、answer
   for (const [i, ex] of (kp.examples ?? []).entries()) {
     if (!ex.problem?.trim()) err(`${kp.id} 例题${i + 1}: problem 为空`)
     if (!Array.isArray(ex.steps) || ex.steps.length < 2) err(`${kp.id} 例题${i + 1}: steps 不足 2 条`)
     if (!ex.answer?.trim()) err(`${kp.id} 例题${i + 1}: answer 为空`)
+    if (ex.figure !== undefined) {
+      const fig = ex.figure
+      if (typeof fig !== 'string' || !fig.trim()) err(`${kp.id} 例题${i + 1}: 图为空`)
+      else {
+        if (fig.includes('<svg') || /<script|xlink:href|url\(/.test(fig)) err(`${kp.id} 例题${i + 1}: 图含禁用元素`)
+        if (fig.length > 3000) err(`${kp.id} 例题${i + 1}: 图超长`)
+      }
+    }
   }
 
   // LaTeX 公式语法：花括号配对、$ 不裸露、空公式

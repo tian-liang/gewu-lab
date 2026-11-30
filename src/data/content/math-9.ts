@@ -2,1094 +2,1205 @@ import type { KnowledgePoint, Question } from '../../db/types'
 
 export const knowledgePoints: KnowledgePoint[] = [
   {
-    id: 'kp-m9-1',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '一元二次方程',
-    name: '一元二次方程的概念',
-    definition:
-      '只含有一个未知数，并且未知数的最高次数是 2 的整式方程，叫做一元二次方程。一般形式为 ax² + bx + c = 0（a ≠ 0），其中 a 是二次项系数，b 是一次项系数，c 是常数项。',
-    intuition:
-      '三个关键词：一元（只有一个未知数）、二次（最高次数是 2）、整式方程（未知数不在分母、根号下）。把方程整理成一般式后，只要 x² 的系数 a 不是 0，它就是一元二次方程。',
-    formulas: ['ax^2 + bx + c = 0 \\ (a \\neq 0)'],
+    id: "kp-m9-1",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "一元二次方程",
+    name: "一元二次方程的概念",
+    definition: "只含有一个未知数，并且未知数的最高次数是 2 的整式方程，叫做一元二次方程。一般形式为 ax² + bx + c = 0（a ≠ 0），其中 a 是二次项系数，b 是一次项系数，c 是常数项。",
+    intuition: "三个关键词：一元（只有一个未知数）、二次（最高次数是 2）、整式方程（未知数不在分母、根号下）。把方程整理成一般式后，只要 x² 的系数 a 不是 0，它就是一元二次方程。",
+    formulas: [
+      "ax^2 + bx + c = 0 \\ (a \\neq 0)"
+    ],
     examples: [
       {
-        title: '化为一般式并指出各项系数',
-        problem: '把方程 2x(x − 1) = 3x + 2 化为一般式，指出二次项系数、一次项系数和常数项。',
+        title: "化为一般式并指出各项系数",
+        problem: "把方程 2x(x − 1) = 3x + 2 化为一般式，指出二次项系数、一次项系数和常数项。",
         steps: [
-          '展开左边：2x² − 2x = 3x + 2',
-          '把所有项移到左边：2x² − 2x − 3x − 2 = 0，即 2x² − 5x − 2 = 0',
-          '对照一般式 ax² + bx + c = 0，得 a = 2，b = −5，c = −2',
+          "展开左边：2x² − 2x = 3x + 2",
+          "把所有项移到左边：2x² − 2x − 3x − 2 = 0，即 2x² − 5x − 2 = 0",
+          "对照一般式 ax² + bx + c = 0，得 a = 2，b = −5，c = −2"
         ],
-        answer: '一般式为 2x² − 5x − 2 = 0，二次项系数 2，一次项系数 −5，常数项 −2。',
-      },
+        answer: "一般式为 2x² − 5x − 2 = 0，二次项系数 2，一次项系数 −5，常数项 −2。"
+      }
     ],
     mistakes: [
-      '忘记 a ≠ 0 这个前提，说 ax² + bx + c = 0 就是一元二次方程',
-      '移项化一般式时符号出错，例如 2x² − 2x = 3x + 2 移项后写成 2x² + 5x − 2 = 0',
+      "忘记 a ≠ 0 这个前提，说 ax² + bx + c = 0 就是一元二次方程",
+      "移项化一般式时符号出错，例如 2x² − 2x = 3x + 2 移项后写成 2x² + 5x − 2 = 0"
     ],
     prerequisites: [],
-    nexts: ['kp-m9-2'],
+    nexts: [
+      "kp-m9-2"
+    ]
   },
   {
-    id: 'kp-m9-2',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '一元二次方程',
-    name: '直接开平方法',
-    definition:
-      '对于形如 (x + m)² = n（n ≥ 0）的方程，两边直接开平方，得到 x + m = ±√n，从而解得 x = −m ± √n。这种解法叫直接开平方法。',
-    intuition:
-      '把方程看成"某个整体的平方等于 n"，开方就能把这个整体解出来。关键是开平方时要取正负两个值，否则会漏掉一个根。',
-    formulas: ['(x+m)^2 = n \\ (n \\geq 0) \\Rightarrow x+m = \\pm\\sqrt{n}', 'x = -m \\pm \\sqrt{n}'],
-    examples: [
-      {
-        title: '解形如 (x − a)² = n 的方程',
-        problem: '用直接开平方法解方程 (x − 3)² = 16。',
-        steps: [
-          '两边开平方，得 x − 3 = ±4',
-          '当 x − 3 = 4 时，x = 7',
-          '当 x − 3 = −4 时，x = −1',
-        ],
-        answer: 'x = 7 或 x = −1',
-      },
-    ],
-    mistakes: [
-      '开平方时忘记 ±，只写出一个根',
-      '遇到 (x − a)² = −4 这类 n < 0 的方程仍然强行开方，实数范围内它没有解',
-    ],
-    prerequisites: ['kp-m9-1'],
-    nexts: ['kp-m9-3'],
-  },
-  {
-    id: 'kp-m9-3',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '一元二次方程',
-    name: '配方法',
-    definition:
-      '通过配成完全平方式来解一元二次方程的方法叫配方法。步骤：把二次项系数化为 1，移常数项到右边，两边加上一次项系数一半的平方，再用直接开平方法求解。',
-    intuition:
-      '配方就是"造一个完全平方"：把 x² + bx 凑成 (x + b/2)²，代价是多加了 (b/2)²，两边同时补上就平衡了。配好后就能开平方。',
+    id: "kp-m9-2",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "一元二次方程",
+    name: "直接开平方法",
+    definition: "对于形如 (x + m)² = n（n ≥ 0）的方程，两边直接开平方，得到 x + m = ±√n，从而解得 x = −m ± √n。这种解法叫直接开平方法。",
+    intuition: "把方程看成\"某个整体的平方等于 n\"，开方就能把这个整体解出来。关键是开平方时要取正负两个值，否则会漏掉一个根。",
     formulas: [
-      'x^2 + bx = \\left(x + \\frac{b}{2}\\right)^2 - \\left(\\frac{b}{2}\\right)^2',
-      '\\left(x + \\frac{b}{2}\\right)^2 = x^2 + bx + \\frac{b^2}{4}',
+      "(x+m)^2 = n \\ (n \\geq 0) \\Rightarrow x+m = \\pm\\sqrt{n}",
+      "x = -m \\pm \\sqrt{n}"
     ],
     examples: [
       {
-        title: '用配方法解一元二次方程',
-        problem: '用配方法解方程 x² − 6x + 4 = 0。',
+        title: "解形如 (x − a)² = n 的方程",
+        problem: "用直接开平方法解方程 (x − 3)² = 16。",
         steps: [
-          '移常数项：x² − 6x = −4',
-          '两边加上一次项系数一半的平方 (−6/2)² = 9：x² − 6x + 9 = −4 + 9，即 (x − 3)² = 5',
-          '开平方：x − 3 = ±√5，得 x = 3 ± √5',
+          "两边开平方，得 x − 3 = ±4",
+          "当 x − 3 = 4 时，x = 7",
+          "当 x − 3 = −4 时，x = −1"
         ],
-        answer: 'x = 3 + √5 或 x = 3 − √5',
-      },
+        answer: "x = 7 或 x = −1"
+      }
     ],
     mistakes: [
-      '只在左边加上 (b/2)²，忘记右边也要加，破坏了等式',
-      '二次项系数不为 1 时没有先化为 1 就直接配方',
+      "开平方时忘记 ±，只写出一个根",
+      "遇到 (x − a)² = −4 这类 n < 0 的方程仍然强行开方，实数范围内它没有解"
     ],
-    prerequisites: ['kp-m9-2'],
-    nexts: ['kp-m9-4'],
+    prerequisites: [
+      "kp-m9-1"
+    ],
+    nexts: [
+      "kp-m9-3"
+    ]
   },
   {
-    id: 'kp-m9-4',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '一元二次方程',
-    name: '公式法',
-    definition:
-      '一元二次方程 ax² + bx + c = 0（a ≠ 0）的求根公式为 x = (−b ± √(b² − 4ac)) / (2a)。其中 Δ = b² − 4ac 叫判别式：Δ > 0 时有两个不相等实根，Δ = 0 时有两个相等实根，Δ < 0 时没有实数根。',
-    intuition:
-      '公式法是把配方过程提前做完的"成品结论"：任何一元二次方程，只要确定 a、b、c 代入即可。判别式 Δ 像"根的探测器"，先算它就知道有几个根。',
+    id: "kp-m9-3",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "一元二次方程",
+    name: "配方法",
+    definition: "通过配成完全平方式来解一元二次方程的方法叫配方法。步骤：把二次项系数化为 1，移常数项到右边，两边加上一次项系数一半的平方，再用直接开平方法求解。",
+    intuition: "配方就是\"造一个完全平方\"：把 x² + bx 凑成 (x + b/2)²，代价是多加了 (b/2)²，两边同时补上就平衡了。配好后就能开平方。",
     formulas: [
-      'x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}',
-      '\\Delta = b^2 - 4ac',
+      "x^2 + bx = \\left(x + \\frac{b}{2}\\right)^2 - \\left(\\frac{b}{2}\\right)^2",
+      "\\left(x + \\frac{b}{2}\\right)^2 = x^2 + bx + \\frac{b^2}{4}"
     ],
     examples: [
       {
-        title: '用求根公式解方程',
-        problem: '用公式法解方程 2x² + 3x − 2 = 0。',
+        title: "用配方法解一元二次方程",
+        problem: "用配方法解方程 x² − 6x + 4 = 0。",
         steps: [
-          '确定 a = 2，b = 3，c = −2',
-          'Δ = 3² − 4 × 2 × (−2) = 9 + 16 = 25 > 0，有两个不相等实根',
-          '代入公式：x = (−3 ± 5) / (2 × 2)，得 x = 1/2 或 x = −2',
+          "移常数项：x² − 6x = −4",
+          "两边加上一次项系数一半的平方 (−6/2)² = 9：x² − 6x + 9 = −4 + 9，即 (x − 3)² = 5",
+          "开平方：x − 3 = ±√5，得 x = 3 ± √5"
         ],
-        answer: 'x = 1/2 或 x = −2',
-      },
+        answer: "x = 3 + √5 或 x = 3 − √5"
+      }
     ],
     mistakes: [
-      '代入 a、b、c 时符号出错，尤其 c 为负数时 b² − 4ac 写成 b² − 4ac 变成加错号',
-      '分母忘记是 2a，写成 (−b ± √Δ) / a',
+      "只在左边加上 (b/2)²，忘记右边也要加，破坏了等式",
+      "二次项系数不为 1 时没有先化为 1 就直接配方"
     ],
-    prerequisites: ['kp-m9-3'],
-    nexts: ['kp-m9-5'],
+    prerequisites: [
+      "kp-m9-2"
+    ],
+    nexts: [
+      "kp-m9-4"
+    ]
   },
   {
-    id: 'kp-m9-5',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '一元二次方程',
-    name: '因式分解法',
-    definition:
-      '如果一元二次方程一边可以化为两个因式的积、另一边为 0，那么使每个因式等于 0，分别求解。常用分解手段：提公因式、平方差公式、完全平方公式。',
-    intuition:
-      '核心依据是"A × B = 0 则 A = 0 或 B = 0"，把一个二次方程拆成两个一次方程。前提是右边必须先变成 0，才能"因式为零"。',
-    formulas: ['AB = 0 \\Leftrightarrow A = 0 \\text{ 或 } B = 0'],
+    id: "kp-m9-4",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "一元二次方程",
+    name: "公式法",
+    definition: "一元二次方程 ax² + bx + c = 0（a ≠ 0）的求根公式为 x = (−b ± √(b² − 4ac)) / (2a)。其中 Δ = b² − 4ac 叫判别式：Δ > 0 时有两个不相等实根，Δ = 0 时有两个相等实根，Δ < 0 时没有实数根。",
+    intuition: "公式法是把配方过程提前做完的\"成品结论\"：任何一元二次方程，只要确定 a、b、c 代入即可。判别式 Δ 像\"根的探测器\"，先算它就知道有几个根。",
+    formulas: [
+      "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+      "\\Delta = b^2 - 4ac"
+    ],
     examples: [
       {
-        title: '因式分解法解方程',
-        problem: '用因式分解法解方程 x² − 5x + 6 = 0。',
+        title: "用求根公式解方程",
+        problem: "用公式法解方程 2x² + 3x − 2 = 0。",
         steps: [
-          '分解二次三项式：x² − 5x + 6 = (x − 2)(x − 3)',
-          '令每个因式为 0：x − 2 = 0 或 x − 3 = 0',
-          '解得 x = 2 或 x = 3',
+          "确定 a = 2，b = 3，c = −2",
+          "Δ = 3² − 4 × 2 × (−2) = 9 + 16 = 25 > 0，有两个不相等实根",
+          "代入公式：x = (−3 ± 5) / (2 × 2)，得 x = 1/2 或 x = −2"
         ],
-        answer: 'x = 2 或 x = 3',
-      },
+        answer: "x = 1/2 或 x = −2"
+      }
     ],
     mistakes: [
-      '方程右边不是 0 就直接分解，例如把 x² − 5x = −6 写成 (x − 2)(x − 3) = −6（错误，应先移项）',
-      '两边同除以含未知数的因式导致丢根，如 x² = 3x 两边除以 x 只得 x = 3，漏了 x = 0',
+      "代入 a、b、c 时符号出错，尤其 c 为负数时 b² − 4ac 写成 b² − 4ac 变成加错号",
+      "分母忘记是 2a，写成 (−b ± √Δ) / a"
     ],
-    prerequisites: ['kp-m9-4'],
-    nexts: ['kp-m9-6'],
+    prerequisites: [
+      "kp-m9-3"
+    ],
+    nexts: [
+      "kp-m9-5"
+    ]
   },
   {
-    id: 'kp-m9-6',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '一元二次方程',
-    name: '根与系数的关系',
-    definition:
-      '若一元二次方程 ax² + bx + c = 0（a ≠ 0）的两个实数根为 x₁、x₂，则 x₁ + x₂ = −b/a，x₁ · x₂ = c/a。这就是根与系数的关系（韦达定理）。',
-    intuition:
-      '不用解方程就能知道两根的"和与积"：和看一次项系数（带负号），积看常数项，都要除以二次项系数。它把"根的对称式"变成系数的运算。',
-    formulas: ['x_1 + x_2 = -\\frac{b}{a}', 'x_1 x_2 = \\frac{c}{a}'],
+    id: "kp-m9-5",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "一元二次方程",
+    name: "因式分解法",
+    definition: "如果一元二次方程一边可以化为两个因式的积、另一边为 0，那么使每个因式等于 0，分别求解。常用分解手段：提公因式、平方差公式、完全平方公式。",
+    intuition: "核心依据是\"A × B = 0 则 A = 0 或 B = 0\"，把一个二次方程拆成两个一次方程。前提是右边必须先变成 0，才能\"因式为零\"。",
+    formulas: [
+      "AB = 0 \\Leftrightarrow A = 0 \\text{ 或 } B = 0"
+    ],
     examples: [
       {
-        title: '利用根与系数求对称式的值',
-        problem: '已知 x² − 3x − 4 = 0 的两根为 x₁、x₂，求 x₁² + x₂² 的值。',
+        title: "因式分解法解方程",
+        problem: "用因式分解法解方程 x² − 5x + 6 = 0。",
         steps: [
-          '由根与系数的关系：x₁ + x₂ = 3，x₁ x₂ = −4',
-          '恒等变形：x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂',
-          '代入：3² − 2 × (−4) = 9 + 8 = 17',
+          "分解二次三项式：x² − 5x + 6 = (x − 2)(x − 3)",
+          "令每个因式为 0：x − 2 = 0 或 x − 3 = 0",
+          "解得 x = 2 或 x = 3"
         ],
-        answer: 'x₁² + x₂² = 17',
-      },
+        answer: "x = 2 或 x = 3"
+      }
     ],
     mistakes: [
-      '两根之和忘记负号，写成 b/a（正确是 −b/a）',
-      '方程没化成一般式就直接套公式',
+      "方程右边不是 0 就直接分解，例如把 x² − 5x = −6 写成 (x − 2)(x − 3) = −6（错误，应先移项）",
+      "两边同除以含未知数的因式导致丢根，如 x² = 3x 两边除以 x 只得 x = 3，漏了 x = 0"
     ],
-    prerequisites: ['kp-m9-5'],
-    nexts: ['kp-m9-7'],
+    prerequisites: [
+      "kp-m9-4"
+    ],
+    nexts: [
+      "kp-m9-6"
+    ]
   },
   {
-    id: 'kp-m9-7',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '一元二次方程',
-    name: '一元二次方程的实际应用',
-    definition:
-      '用一元二次方程解决增长率、面积、传播、利润等实际问题。步骤：设未知数 → 找等量关系列方程 → 解方程 → 检验并取符合实际意义的解。',
-    intuition:
-      '应用题往往列出两个根，其中一个不符合实际（负数、超出范围、不符合题意），所以要"双重检验"：既验算方程，也用实际意义筛选。',
-    formulas: ['a(1+x)^n = b \\text{（增长率模型）}'],
+    id: "kp-m9-6",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "一元二次方程",
+    name: "根与系数的关系",
+    definition: "若一元二次方程 ax² + bx + c = 0（a ≠ 0）的两个实数根为 x₁、x₂，则 x₁ + x₂ = −b/a，x₁ · x₂ = c/a。这就是根与系数的关系（韦达定理）。",
+    intuition: "不用解方程就能知道两根的\"和与积\"：和看一次项系数（带负号），积看常数项，都要除以二次项系数。它把\"根的对称式\"变成系数的运算。",
+    formulas: [
+      "x_1 + x_2 = -\\frac{b}{a}",
+      "x_1 x_2 = \\frac{c}{a}"
+    ],
     examples: [
       {
-        title: '平均降价率问题',
-        problem: '某商品原价 100 元，经过连续两次相同幅度的降价后售价为 81 元，求每次降价的百分率。',
+        title: "利用根与系数求对称式的值",
+        problem: "已知 x² − 3x − 4 = 0 的两根为 x₁、x₂，求 x₁² + x₂² 的值。",
         steps: [
-          '设每次降价百分率为 x，则一次降价后为 100(1 − x) 元，两次后为 100(1 − x)² 元',
-          '列方程：100(1 − x)² = 81，得 (1 − x)² = 0.81',
-          '开平方 1 − x = 0.9（负值 1 − x = −0.9 舍去），x = 0.1 = 10%',
+          "由根与系数的关系：x₁ + x₂ = 3，x₁ x₂ = −4",
+          "恒等变形：x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂",
+          "代入：3² − 2 × (−4) = 9 + 8 = 17"
         ],
-        answer: '每次降价 10%',
-      },
+        answer: "x₁² + x₂² = 17"
+      }
     ],
     mistakes: [
-      '两次增长/降价写成 100(1 + 2x)，正确应为 100(1 + x)²',
-      '解出的根不检验实际意义，把负数或超范围的值当答案',
+      "两根之和忘记负号，写成 b/a（正确是 −b/a）",
+      "方程没化成一般式就直接套公式"
     ],
-    prerequisites: ['kp-m9-6'],
-    nexts: [],
+    prerequisites: [
+      "kp-m9-5"
+    ],
+    nexts: [
+      "kp-m9-7"
+    ]
   },
   {
-    id: 'kp-m9-8',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '旋转',
-    name: '旋转及其性质',
-    definition:
-      '在平面内，把一个图形绕一个定点沿某个方向转动一个角度，这样的图形运动称为旋转。定点叫旋转中心，转动的角度叫旋转角。旋转前后的图形全等。',
-    intuition:
-      '旋转像转盘：图形上每一个点都绕同一个中心转过相同的角度，每个点到中心的距离都不变。抓住"中心、方向、角度"三要素就能复原整个运动。',
-    formulas: ['\\text{对应点到旋转中心的距离相等}', '\\text{对应点与旋转中心连线所成的角等于旋转角}'],
+    id: "kp-m9-7",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "一元二次方程",
+    name: "一元二次方程的实际应用",
+    definition: "用一元二次方程解决增长率、面积、传播、利润等实际问题。步骤：设未知数 → 找等量关系列方程 → 解方程 → 检验并取符合实际意义的解。",
+    intuition: "应用题往往列出两个根，其中一个不符合实际（负数、超出范围、不符合题意），所以要\"双重检验\"：既验算方程，也用实际意义筛选。",
+    formulas: [
+      "a(1+x)^n = b \\text{（增长率模型）}"
+    ],
     examples: [
       {
-        title: '旋转中的不变量',
-        problem: '△ABC 绕点 O 顺时针旋转 60° 得到 △A′B′C′，若 OA = 3 cm，求 OA′ 的长及 ∠AOA′ 的度数。',
+        title: "平均降价率问题",
+        problem: "某商品原价 100 元，经过连续两次相同幅度的降价后售价为 81 元，求每次降价的百分率。",
         steps: [
-          '旋转不改变点到旋转中心的距离，所以 OA′ = OA = 3 cm',
-          '对应点与旋转中心连线的夹角等于旋转角，所以 ∠AOA′ = 60°',
-          '同理 OB′ = OB，∠BOB′ = 60°',
+          "设每次降价百分率为 x，则一次降价后为 100(1 − x) 元，两次后为 100(1 − x)² 元",
+          "列方程：100(1 − x)² = 81，得 (1 − x)² = 0.81",
+          "开平方 1 − x = 0.9（负值 1 − x = −0.9 舍去），x = 0.1 = 10%"
         ],
-        answer: 'OA′ = 3 cm，∠AOA′ = 60°',
-      },
+        answer: "每次降价 10%"
+      }
     ],
     mistakes: [
-      '把"对应点连线的夹角"当成旋转角，正确的旋转角是对应点与旋转中心连线的夹角',
-      '漏掉旋转三要素中的旋转方向（顺时针与逆时针结果不同）',
+      "两次增长/降价写成 100(1 + 2x)，正确应为 100(1 + x)²",
+      "解出的根不检验实际意义，把负数或超范围的值当答案"
+    ],
+    prerequisites: [
+      "kp-m9-6"
+    ],
+    nexts: []
+  },
+  {
+    id: "kp-m9-8",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "旋转",
+    name: "旋转及其性质",
+    definition: "在平面内，把一个图形绕一个定点沿某个方向转动一个角度，这样的图形运动称为旋转。定点叫旋转中心，转动的角度叫旋转角。旋转前后的图形全等。",
+    intuition: "旋转像转盘：图形上每一个点都绕同一个中心转过相同的角度，每个点到中心的距离都不变。抓住\"中心、方向、角度\"三要素就能复原整个运动。",
+    formulas: [
+      "\\text{对应点到旋转中心的距离相等}",
+      "\\text{对应点与旋转中心连线所成的角等于旋转角}"
+    ],
+    examples: [
+      {
+        title: "旋转中的不变量",
+        problem: "△ABC 绕点 O 顺时针旋转 60° 得到 △A′B′C′，若 OA = 3 cm，求 OA′ 的长及 ∠AOA′ 的度数。",
+        steps: [
+          "旋转不改变点到旋转中心的距离，所以 OA′ = OA = 3 cm",
+          "对应点与旋转中心连线的夹角等于旋转角，所以 ∠AOA′ = 60°",
+          "同理 OB′ = OB，∠BOB′ = 60°"
+        ],
+        answer: "OA′ = 3 cm，∠AOA′ = 60°"
+      }
+    ],
+    mistakes: [
+      "把\"对应点连线的夹角\"当成旋转角，正确的旋转角是对应点与旋转中心连线的夹角",
+      "漏掉旋转三要素中的旋转方向（顺时针与逆时针结果不同）"
     ],
     prerequisites: [],
-    nexts: ['kp-m9-9'],
+    nexts: [
+      "kp-m9-9"
+    ]
   },
   {
-    id: 'kp-m9-9',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '旋转',
-    name: '中心对称',
-    definition:
-      '把一个图形绕某一点旋转 180°，如果旋转后的图形能与另一个图形重合，那么这两个图形关于这个点对称或中心对称，这个点叫对称中心。绕对称中心旋转 180° 能与自身重合的图形叫中心对称图形。',
-    intuition:
-      '中心对称就是"绕点转半圈后重合"，像风车相对的两片叶子。对称中心恰好是每一对对应点连线的中点。',
-    formulas: ['\\text{对称中心是对应点连线的中点}'],
+    id: "kp-m9-9",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "旋转",
+    name: "中心对称",
+    definition: "把一个图形绕某一点旋转 180°，如果旋转后的图形能与另一个图形重合，那么这两个图形关于这个点对称或中心对称，这个点叫对称中心。绕对称中心旋转 180° 能与自身重合的图形叫中心对称图形。",
+    intuition: "中心对称就是\"绕点转半圈后重合\"，像风车相对的两片叶子。对称中心恰好是每一对对应点连线的中点。",
+    formulas: [
+      "\\text{对称中心是对应点连线的中点}"
+    ],
     examples: [
       {
-        title: '判断中心对称图形',
-        problem: '判断平行四边形是否为中心对称图形，若是，指出对称中心。',
+        title: "判断中心对称图形",
+        problem: "判断平行四边形是否为中心对称图形，若是，指出对称中心。",
         steps: [
-          '平行四边形的对角线互相平分，交点记为 O',
-          '绕 O 旋转 180° 后，每个顶点都落在其对顶点上，图形与自身重合',
-          '因此平行四边形是中心对称图形，对称中心是对角线的交点',
+          "平行四边形的对角线互相平分，交点记为 O",
+          "绕 O 旋转 180° 后，每个顶点都落在其对顶点上，图形与自身重合",
+          "因此平行四边形是中心对称图形，对称中心是对角线的交点"
         ],
-        answer: '平行四边形是中心对称图形，对称中心为两条对角线的交点。',
-      },
+        answer: "平行四边形是中心对称图形，对称中心为两条对角线的交点。"
+      }
     ],
     mistakes: [
-      '混淆轴对称与中心对称：轴对称是"对折重合"，中心对称是"旋转 180° 重合"',
-      '认为等边三角形是中心对称图形（它是轴对称图形，但不是中心对称图形）',
+      "混淆轴对称与中心对称：轴对称是\"对折重合\"，中心对称是\"旋转 180° 重合\"",
+      "认为等边三角形是中心对称图形（它是轴对称图形，但不是中心对称图形）"
     ],
-    prerequisites: ['kp-m9-8'],
-    nexts: [],
+    prerequisites: [
+      "kp-m9-8"
+    ],
+    nexts: []
   },
   {
-    id: 'kp-m9-10',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '圆',
-    name: '圆的概念与性质',
-    definition:
-      '在平面内，到定点的距离等于定长的点的集合叫做圆。定点叫圆心，定长叫半径。连接圆上任意两点的线段叫弦，经过圆心的弦叫直径。同圆或等圆的半径相等，直径是圆中最长的弦，且 d = 2r。',
-    intuition:
-      '圆是"到中心一样远的所有点"：用绳子固定一端，拉直画一圈就得到圆。圆上每一点到圆心的距离都等于半径，这是圆最根本的性质。',
-    formulas: ['d = 2r'],
+    id: "kp-m9-10",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "圆",
+    name: "圆的概念与性质",
+    definition: "在平面内，到定点的距离等于定长的点的集合叫做圆。定点叫圆心，定长叫半径。连接圆上任意两点的线段叫弦，经过圆心的弦叫直径。同圆或等圆的半径相等，直径是圆中最长的弦，且 d = 2r。",
+    intuition: "圆是\"到中心一样远的所有点\"：用绳子固定一端，拉直画一圈就得到圆。圆上每一点到圆心的距离都等于半径，这是圆最根本的性质。",
+    formulas: [
+      "d = 2r"
+    ],
     examples: [
       {
-        title: '圆中半径与直径的计算',
-        problem: '矩形 ABCD 中，AB = 6，BC = 8，若 A、B、C、D 四点都在同一个圆上，求这个圆的半径。',
+        title: "圆中半径与直径的计算",
+        problem: "矩形 ABCD 中，AB = 6，BC = 8，若 A、B、C、D 四点都在同一个圆上，求这个圆的半径。",
         steps: [
-          '矩形的四个顶点共圆时，圆心是对角线的交点，直径就是对角线',
-          '由勾股定理，AC = √(AB² + BC²) = √(36 + 64) = 10',
-          '半径 r = AC / 2 = 5',
+          "矩形的四个顶点共圆时，圆心是对角线的交点，直径就是对角线",
+          "由勾股定理，AC = √(AB² + BC²) = √(36 + 64) = 10",
+          "半径 r = AC / 2 = 5"
         ],
-        answer: '圆的半径为 5',
-      },
+        answer: "圆的半径为 5"
+      }
     ],
     mistakes: [
-      '说"直径是弦"正确，但说"弦是直径"错误——只有过圆心的弦才是直径',
-      '把"半径相等的圆"当作同一个圆（它们可能是等圆，圆心不同）',
+      "说\"直径是弦\"正确，但说\"弦是直径\"错误——只有过圆心的弦才是直径",
+      "把\"半径相等的圆\"当作同一个圆（它们可能是等圆，圆心不同）"
     ],
     prerequisites: [],
-    nexts: ['kp-m9-11'],
+    nexts: [
+      "kp-m9-11"
+    ],
+    figure: "<circle cx='150' cy='105' r='72' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<circle cx='150' cy='105' r='2.2' fill='#1A2332' stroke='none'/>\n<line x1='78' y1='105' x2='222' y2='105' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='82.3' y1='80.4' x2='186' y2='167.4' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='150' y1='105' x2='205.2' y2='58.7' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/>\n<text x='142' y='96' font-size='12' fill='#1A2332' text-anchor='middle'>O</text>\n<text x='68' y='98' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='232' y='98' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='72' y='74' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='196' y='180' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='180' y='76' font-size='12' fill='#0F766E' text-anchor='middle'>r</text>\n<text x='248' y='200' font-size='12' fill='#0F766E' text-anchor='middle'>d=2r</text>"
   },
   {
-    id: 'kp-m9-11',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '圆',
-    name: '垂径定理',
-    definition:
-      '垂直于弦的直径平分这条弦，并且平分弦所对的两条弧。反之，平分弦（弦不是直径）的直径垂直于弦，并且平分弦所对的两条弧。',
-    intuition:
-      '圆沿任意直径对折都会重合，所以垂直于弦的直径就像对称轴，把弦和它对的弧一起"对折平分"。常用辅助线：过圆心作弦的垂线，构成"半径、半弦、弦心距"的直角三角形。',
-    formulas: ['OM \\perp AB \\Rightarrow AM = MB', 'r^2 = d^2 + \\left(\\frac{l}{2}\\right)^2'],
-    examples: [
-      {
-        title: '利用垂径定理求弦心距',
-        problem: '⊙O 的半径为 5，弦 AB = 8，求圆心 O 到弦 AB 的距离。',
-        steps: [
-          '过 O 作 OM ⊥ AB 于 M，由垂径定理，M 是 AB 中点，AM = 4',
-          '在 Rt△OAM 中，OA = 5，AM = 4',
-          '由勾股定理，OM = √(OA² − AM²) = √(25 − 16) = 3',
-        ],
-        answer: '圆心到弦 AB 的距离为 3',
-      },
-    ],
-    mistakes: [
-      '使用"平分弦的直径垂直于弦"时忘记弦不能是直径这一条件',
-      '勾股定理中把半径、半弦、弦心距的对应关系弄混（半径是斜边）',
-    ],
-    prerequisites: ['kp-m9-10'],
-    nexts: ['kp-m9-12'],
-  },
-  {
-    id: 'kp-m9-12',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '圆',
-    name: '圆周角',
-    definition:
-      '顶点在圆上，两边都与圆相交的角叫圆周角。同弧或等弧所对的圆周角等于这条弧所对圆心角的一半；同弧所对的圆周角相等；直径（或半圆）所对的圆周角是直角；90° 的圆周角所对的弦是直径。',
-    intuition:
-      '圆周角是"站在圆边上向弧张望"的角，无论站在弧上哪个位置，看到的弧一样大，所以圆周角相等；它永远是对应圆心角的一半。',
-    formulas: ['\\angle \\text{圆周角} = \\frac{1}{2} \\angle \\text{圆心角}', '\\text{直径所对圆周角} = 90^\\circ'],
-    examples: [
-      {
-        title: '圆周角与圆心角的换算',
-        problem: '⊙O 中，弧 AB 所对的圆心角 ∠AOB = 100°，点 C 在优弧 AB 上，求圆周角 ∠ACB 的度数。',
-        steps: [
-          '∠ACB 是弧 AB 所对的圆周角，∠AOB 是同弧所对的圆心角',
-          '由圆周角定理，∠ACB = 1/2 ∠AOB',
-          '∠ACB = 1/2 × 100° = 50°',
-        ],
-        answer: '∠ACB = 50°',
-      },
-    ],
-    mistakes: [
-      '同一条弦所对的圆周角：在弦同侧相等，在弦异侧互补，漏掉"同侧/异侧"的讨论',
-      '把圆心角与圆周角的关系记反，写成"圆周角是圆心角的 2 倍"',
-    ],
-    prerequisites: ['kp-m9-11'],
-    nexts: ['kp-m9-13'],
-  },
-  {
-    id: 'kp-m9-13',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '圆',
-    name: '点与圆的位置关系',
-    definition:
-      '设圆的半径为 r，点到圆心的距离为 d：当 d < r 时，点在圆内；当 d = r 时，点在圆上；当 d > r 时，点在圆外。',
-    intuition:
-      '把圆想成一个"势力范围"，d 是点到圆心的距离。拿 d 和半径比一比：比半径小就在圆内，正好等于就在圆上，比半径大就在圆外。',
-    formulas: ['d < r \\Leftrightarrow \\text{点在圆内}', 'd = r \\Leftrightarrow \\text{点在圆上}', 'd > r \\Leftrightarrow \\text{点在圆外}'],
-    examples: [
-      {
-        title: '判断点与圆的位置关系',
-        problem: '⊙O 的半径为 4，OA = 3，OB = 4，OC = 5，判断 A、B、C 三点与⊙O 的位置关系。',
-        steps: [
-          'OA = 3 < 4 = r，所以点 A 在圆内',
-          'OB = 4 = r，所以点 B 在圆上',
-          'OC = 5 > 4 = r，所以点 C 在圆外',
-        ],
-        answer: 'A 在圆内，B 在圆上，C 在圆外',
-      },
-    ],
-    mistakes: [
-      '把 d < r 与 d > r 的对应关系记反',
-      '过三点作圆时忽略"三点不共线"的条件（共线的三点不能确定一个圆）',
-    ],
-    prerequisites: ['kp-m9-12'],
-    nexts: ['kp-m9-14'],
-  },
-  {
-    id: 'kp-m9-14',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '圆',
-    name: '直线与圆的位置关系',
-    definition:
-      '设圆心到直线的距离为 d，圆的半径为 r：d > r 时直线与圆相离；d = r 时直线与圆相切（此时直线是圆的切线）；d < r 时直线与圆相交。切线垂直于过切点的半径。',
-    intuition:
-      '直线像一把尺子从远处靠近圆：d 是圆心到直线的最近距离。最近距离比半径大就碰不到（相离），正好等于半径就擦边（相切），小于半径就穿过去（相交）。',
-    formulas: ['d > r \\text{ 相离}', 'd = r \\text{ 相切}', 'd < r \\text{ 相交}'],
-    examples: [
-      {
-        title: '判断直线与圆的位置关系',
-        problem: '⊙O 的半径为 3，圆心 O 到直线 l 的距离为 5，判断直线 l 与⊙O 的位置关系。',
-        steps: [
-          '圆心到直线的距离 d = 5，半径 r = 3',
-          '因为 d = 5 > 3 = r',
-          '所以直线 l 与⊙O 相离',
-        ],
-        answer: '直线 l 与⊙O 相离',
-      },
-    ],
-    mistakes: [
-      '把"圆心到直线的距离"与"直线上的点到圆心的距离"混为一谈（前者是垂线段长）',
-      '忘记切线的重要性质：切线垂直于过切点的半径（常用辅助线：连切点与圆心）',
-    ],
-    prerequisites: ['kp-m9-13'],
-    nexts: ['kp-m9-15'],
-  },
-  {
-    id: 'kp-m9-15',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '圆',
-    name: '圆与圆的位置关系',
-    definition:
-      '设两圆半径为 R、r（R ≥ r），圆心距为 d：d > R + r 时外离；d = R + r 时外切；R − r < d < R + r 时相交；d = R − r 时内切；d < R − r 时内含。',
-    intuition:
-      '两个圆像两个泡泡，看圆心距与半径的和、差：和 R + r 是"外侧刚好碰到"的临界，差 R − r 是"小圆刚好被套住"的临界，夹在中间就是相交。',
+    id: "kp-m9-11",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "圆",
+    name: "垂径定理",
+    definition: "垂直于弦的直径平分这条弦，并且平分弦所对的两条弧。反之，平分弦（弦不是直径）的直径垂直于弦，并且平分弦所对的两条弧。",
+    intuition: "圆沿任意直径对折都会重合，所以垂直于弦的直径就像对称轴，把弦和它对的弧一起\"对折平分\"。常用辅助线：过圆心作弦的垂线，构成\"半径、半弦、弦心距\"的直角三角形。",
     formulas: [
-      'd > R+r \\text{ 外离};\\ d = R+r \\text{ 外切};\\ R-r < d < R+r \\text{ 相交}',
-      'd = R-r \\text{ 内切};\\ d < R-r \\text{ 内含}',
+      "OM \\perp AB \\Rightarrow AM = MB",
+      "r^2 = d^2 + \\left(\\frac{l}{2}\\right)^2"
     ],
     examples: [
       {
-        title: '由圆心距判断两圆位置关系',
-        problem: '两圆半径分别为 5 和 3，圆心距 d = 8，判断两圆的位置关系。',
+        title: "利用垂径定理求弦心距",
+        problem: "⊙O 的半径为 5，弦 AB = 8，求圆心 O 到弦 AB 的距离。",
         steps: [
-          'R + r = 5 + 3 = 8',
-          '圆心距 d = 8 = R + r',
-          '所以两圆外切',
+          "过 O 作 OM ⊥ AB 于 M，由垂径定理，M 是 AB 中点，AM = 4",
+          "在 Rt△OAM 中，OA = 5，AM = 4",
+          "由勾股定理，OM = √(OA² − AM²) = √(25 − 16) = 3"
         ],
-        answer: '两圆外切',
-      },
+        answer: "圆心到弦 AB 的距离为 3",
+        figure: "<circle cx='160' cy='108' r='60' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='160' cy='108' r='3' fill='#1A2332'/><line x1='160' y1='108' x2='112' y2='144' stroke='#1A2332' stroke-width='1.5'/><line x1='112' y1='144' x2='208' y2='144' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='108' x2='160' y2='144' stroke='#1A2332' stroke-width='1.5' stroke-dasharray='4 3'/><path d='M160,136 L168,136 L168,144' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='170' y='124' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='102' y='160' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='218' y='160' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='128' y='96' font-size='12' fill='#0F766E' text-anchor='middle'>5</text><text x='160' y='164' font-size='12' fill='#0F766E' text-anchor='middle'>8</text>"
+      }
     ],
     mistakes: [
-      '判断内切、内含时错误地与 R + r 比较（应该与 R − r 比较）',
-      '忘记约定 R ≥ r，小圆半径减大圆半径出现负数',
+      "使用\"平分弦的直径垂直于弦\"时忘记弦不能是直径这一条件",
+      "勾股定理中把半径、半弦、弦心距的对应关系弄混（半径是斜边）"
     ],
-    prerequisites: ['kp-m9-14'],
-    nexts: ['kp-m9-16'],
+    prerequisites: [
+      "kp-m9-10"
+    ],
+    nexts: [
+      "kp-m9-12"
+    ],
+    figure: "<circle cx='150' cy='80' r='75' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<circle cx='150' cy='80' r='2.2' fill='#1A2332' stroke='none'/>\n<line x1='96' y1='132' x2='204' y2='132' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='150' y1='80' x2='150' y2='132' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='150' y1='80' x2='96' y2='132' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/>\n<path d='M150,122 L140,122 L140,132' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='158' y='72' font-size='12' fill='#1A2332' text-anchor='middle'>O</text>\n<text x='158' y='146' font-size='12' fill='#1A2332' text-anchor='middle'>M</text>\n<text x='86' y='146' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='214' y='146' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='140' y='106' font-size='12' fill='#0F766E' text-anchor='middle'>d</text>\n<text x='112' y='100' font-size='12' fill='#0F766E' text-anchor='middle'>r</text>\n<text x='150' y='200' font-size='12' fill='#0F766E' text-anchor='middle'>OM⊥AB ⇒ AM=MB</text>\n<line x1='123' y1='128.5' x2='123' y2='135.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='177' y1='128.5' x2='177' y2='135.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>"
   },
   {
-    id: 'kp-m9-16',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '圆',
-    name: '正多边形与圆',
-    definition:
-      '各边相等、各角也相等的多边形叫正多边形。任何正多边形都有一个外接圆和一个内切圆，它们是同心圆，圆心叫正多边形的中心。正 n 边形的中心角等于 360°/n，把圆 n 等分后顺次连接分点就得到正 n 边形。',
-    intuition:
-      '正多边形是"把圆均匀刻度后连起来的形状"：正六边形像蜂窝的一格，正三角形像三等分披萨。边数越多越像圆。',
+    id: "kp-m9-12",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "圆",
+    name: "圆周角",
+    definition: "顶点在圆上，两边都与圆相交的角叫圆周角。同弧或等弧所对的圆周角等于这条弧所对圆心角的一半；同弧所对的圆周角相等；直径（或半圆）所对的圆周角是直角；90° 的圆周角所对的弦是直径。",
+    intuition: "圆周角是\"站在圆边上向弧张望\"的角，无论站在弧上哪个位置，看到的弧一样大，所以圆周角相等；它永远是对应圆心角的一半。",
     formulas: [
-      '\\text{中心角} = \\frac{360^\\circ}{n}',
-      '\\text{内角} = \\frac{(n-2) \\times 180^\\circ}{n}',
+      "\\angle \\text{圆周角} = \\frac{1}{2} \\angle \\text{圆心角}",
+      "\\text{直径所对圆周角} = 90^\\circ"
     ],
     examples: [
       {
-        title: '正六边形的半径',
-        problem: '已知正六边形的边长为 2，求它的外接圆半径。',
+        title: "圆周角与圆心角的换算",
+        problem: "⊙O 中，弧 AB 所对的圆心角 ∠AOB = 100°，点 C 在优弧 AB 上，求圆周角 ∠ACB 的度数。",
         steps: [
-          '正六边形的中心角为 360°/6 = 60°',
-          '正六边形被半径分成 6 个正三角形，边长等于外接圆半径',
-          '所以外接圆半径 R = 2',
+          "∠ACB 是弧 AB 所对的圆周角，∠AOB 是同弧所对的圆心角",
+          "由圆周角定理，∠ACB = 1/2 ∠AOB",
+          "∠ACB = 1/2 × 100° = 50°"
         ],
-        answer: '外接圆半径为 2',
-      },
+        answer: "∠ACB = 50°",
+        figure: "<circle cx='160' cy='115' r='60' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='160' cy='115' r='3' fill='#1A2332'/><line x1='160' y1='115' x2='114' y2='76' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='115' x2='206' y2='76' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='175' x2='114' y2='76' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='175' x2='206' y2='76' stroke='#1A2332' stroke-width='1.5'/><path d='M146.3,103.4 A18,18 0 0 1 173.7,103.4' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M152.4,158.7 A18,18 0 0 1 167.6,158.7' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='104' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='216' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='160' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='172' y='112' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='160' y='88' font-size='12' fill='#0F766E' text-anchor='middle'>100°</text>"
+      }
     ],
     mistakes: [
-      '把中心角 360°/n 与内角 (n−2)×180°/n 混淆',
-      '认为任意多边形都有外接圆（只有正多边形或特定多边形才有）',
+      "同一条弦所对的圆周角：在弦同侧相等，在弦异侧互补，漏掉\"同侧/异侧\"的讨论",
+      "把圆心角与圆周角的关系记反，写成\"圆周角是圆心角的 2 倍\""
     ],
-    prerequisites: ['kp-m9-15'],
-    nexts: ['kp-m9-17'],
+    prerequisites: [
+      "kp-m9-11"
+    ],
+    nexts: [
+      "kp-m9-13"
+    ],
+    figure: "<circle cx='150' cy='110' r='70' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<circle cx='150' cy='110' r='2.2' fill='#1A2332' stroke='none'/>\n<line x1='150' y1='110' x2='89.4' y2='145' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='150' y1='110' x2='210.6' y2='145' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='150' y1='40' x2='89.4' y2='145' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='150' y1='40' x2='210.6' y2='145' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='89.4' y1='145' x2='210.6' y2='145' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M142.5,53 A15,15 0 0,0 157.5,53' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M137,117.5 A15,15 0 0,0 163,117.5' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='162' y='104' font-size='12' fill='#1A2332' text-anchor='middle'>O</text>\n<text x='77.4' y='161' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='222.6' y='161' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='150' y='28' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='150' y='68' font-size='12' fill='#0F766E' text-anchor='middle'>θ</text>\n<text x='150' y='137' font-size='12' fill='#0F766E' text-anchor='middle'>2θ</text>\n<text x='150' y='200' font-size='12' fill='#0F766E' text-anchor='middle'>∠AOB=2∠ACB</text>"
   },
   {
-    id: 'kp-m9-17',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '圆',
-    name: '弧长与扇形面积',
-    definition:
-      '半径为 r 的圆中，n° 的圆心角所对的弧长 l = nπr/180；该圆心角所在的扇形面积 S = nπr²/360，也可以写成 S = lr/2。',
-    intuition:
-      '弧长是"圆周长的一段"，扇形是"圆面积的一块"，它们都占整个圆的 n/360。记住：弧长按一次比例分圆周，面积按同样比例分圆面积。',
+    id: "kp-m9-13",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "圆",
+    name: "点与圆的位置关系",
+    definition: "设圆的半径为 r，点到圆心的距离为 d：当 d < r 时，点在圆内；当 d = r 时，点在圆上；当 d > r 时，点在圆外。",
+    intuition: "把圆想成一个\"势力范围\"，d 是点到圆心的距离。拿 d 和半径比一比：比半径小就在圆内，正好等于就在圆上，比半径大就在圆外。",
     formulas: [
-      'l = \\frac{n\\pi r}{180}',
-      'S = \\frac{n\\pi r^2}{360} = \\frac{1}{2}lr',
+      "d < r \\Leftrightarrow \\text{点在圆内}",
+      "d = r \\Leftrightarrow \\text{点在圆上}",
+      "d > r \\Leftrightarrow \\text{点在圆外}"
     ],
     examples: [
       {
-        title: '求弧长与扇形面积',
-        problem: '已知扇形的半径为 6，圆心角为 120°，求它的弧长和面积。',
+        title: "判断点与圆的位置关系",
+        problem: "⊙O 的半径为 4，OA = 3，OB = 4，OC = 5，判断 A、B、C 三点与⊙O 的位置关系。",
         steps: [
-          '弧长 l = 120 × π × 6 / 180 = 4π',
-          '面积 S = 120 × π × 6² / 360 = 12π',
-          '验证 S = lr/2 = 4π × 6 / 2 = 12π，一致',
+          "OA = 3 < 4 = r，所以点 A 在圆内",
+          "OB = 4 = r，所以点 B 在圆上",
+          "OC = 5 > 4 = r，所以点 C 在圆外"
         ],
-        answer: '弧长 4π，扇形面积 12π',
-      },
+        answer: "A 在圆内，B 在圆上，C 在圆外",
+        figure: "<circle cx='160' cy='110' r='60' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='160' cy='110' r='3' fill='#1A2332'/><line x1='160' y1='110' x2='121' y2='133' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='110' x2='160' y2='50' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='110' x2='226' y2='72' stroke='#1A2332' stroke-width='1.5'/><circle cx='121' cy='133' r='2' fill='#1A2332'/><circle cx='160' cy='50' r='2' fill='#1A2332'/><circle cx='226' cy='72' r='2' fill='#1A2332'/><text x='150' y='128' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='110' y='148' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='148' y='42' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='238' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='128' y='112' font-size='12' fill='#0F766E' text-anchor='middle'>3</text><text x='172' y='88' font-size='12' fill='#0F766E' text-anchor='middle'>4</text><text x='210' y='100' font-size='12' fill='#0F766E' text-anchor='middle'>5</text>"
+      }
     ],
     mistakes: [
-      '公式里代入直径而不是半径',
-      'S = lr/2 中的 l 是弧长，误用成圆的周长 2πr',
+      "把 d < r 与 d > r 的对应关系记反",
+      "过三点作圆时忽略\"三点不共线\"的条件（共线的三点不能确定一个圆）"
     ],
-    prerequisites: ['kp-m9-16'],
-    nexts: [],
+    prerequisites: [
+      "kp-m9-12"
+    ],
+    nexts: [
+      "kp-m9-14"
+    ]
   },
   {
-    id: 'kp-m9-18',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '概率初步',
-    name: '随机事件',
-    definition:
-      '在一定条件下，可能发生也可能不发生的事件叫随机事件；必然会发生的事件叫必然事件；不可能发生的事件叫不可能事件。必然事件与不可能事件统称确定事件。',
-    intuition:
-      '生活里"明天下雨"可能下也可能不下——随机；"太阳从东方升起"——必然；"石头孵出小鸡"——不可能。判断关键是"一定条件下"这件事到底能不能发生。',
+    id: "kp-m9-14",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "圆",
+    name: "直线与圆的位置关系",
+    definition: "设圆心到直线的距离为 d，圆的半径为 r：d > r 时直线与圆相离；d = r 时直线与圆相切（此时直线是圆的切线）；d < r 时直线与圆相交。切线垂直于过切点的半径。",
+    intuition: "直线像一把尺子从远处靠近圆：d 是圆心到直线的最近距离。最近距离比半径大就碰不到（相离），正好等于半径就擦边（相切），小于半径就穿过去（相交）。",
+    formulas: [
+      "d > r \\text{ 相离}",
+      "d = r \\text{ 相切}",
+      "d < r \\text{ 相交}"
+    ],
+    examples: [
+      {
+        title: "判断直线与圆的位置关系",
+        problem: "⊙O 的半径为 3，圆心 O 到直线 l 的距离为 5，判断直线 l 与⊙O 的位置关系。",
+        steps: [
+          "圆心到直线的距离 d = 5，半径 r = 3",
+          "因为 d = 5 > 3 = r",
+          "所以直线 l 与⊙O 相离"
+        ],
+        answer: "直线 l 与⊙O 相离",
+        figure: "<circle cx='130' cy='130' r='45' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='130' cy='130' r='3' fill='#1A2332'/><line x1='50' y1='55' x2='285' y2='55' stroke='#1A2332' stroke-width='1.5'/><text x='296' y='59' font-size='12' fill='#1A2332' text-anchor='middle'>l</text><line x1='130' y1='130' x2='130' y2='55' stroke='#1A2332' stroke-width='1.5' stroke-dasharray='4 3'/><path d='M130,63 L138,63 L138,55' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='130' y1='130' x2='130' y2='85' stroke='#1A2332' stroke-width='1.5'/><text x='118' y='148' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='112' y='102' font-size='12' fill='#0F766E' text-anchor='middle'>3</text><text x='142' y='98' font-size='12' fill='#0F766E' text-anchor='middle'>5</text>"
+      }
+    ],
+    mistakes: [
+      "把\"圆心到直线的距离\"与\"直线上的点到圆心的距离\"混为一谈（前者是垂线段长）",
+      "忘记切线的重要性质：切线垂直于过切点的半径（常用辅助线：连切点与圆心）"
+    ],
+    prerequisites: [
+      "kp-m9-13"
+    ],
+    nexts: [
+      "kp-m9-15"
+    ]
+  },
+  {
+    id: "kp-m9-15",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "圆",
+    name: "圆与圆的位置关系",
+    definition: "设两圆半径为 R、r（R ≥ r），圆心距为 d：d > R + r 时外离；d = R + r 时外切；R − r < d < R + r 时相交；d = R − r 时内切；d < R − r 时内含。",
+    intuition: "两个圆像两个泡泡，看圆心距与半径的和、差：和 R + r 是\"外侧刚好碰到\"的临界，差 R − r 是\"小圆刚好被套住\"的临界，夹在中间就是相交。",
+    formulas: [
+      "d > R+r \\text{ 外离};\\ d = R+r \\text{ 外切};\\ R-r < d < R+r \\text{ 相交}",
+      "d = R-r \\text{ 内切};\\ d < R-r \\text{ 内含}"
+    ],
+    examples: [
+      {
+        title: "由圆心距判断两圆位置关系",
+        problem: "两圆半径分别为 5 和 3，圆心距 d = 8，判断两圆的位置关系。",
+        steps: [
+          "R + r = 5 + 3 = 8",
+          "圆心距 d = 8 = R + r",
+          "所以两圆外切"
+        ],
+        answer: "两圆外切",
+        figure: "<circle cx='110' cy='110' r='50' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='190' cy='110' r='30' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='110' cy='110' r='3' fill='#1A2332'/><circle cx='190' cy='110' r='3' fill='#1A2332'/><line x1='110' y1='110' x2='190' y2='110' stroke='#1A2332' stroke-width='1.5' stroke-dasharray='4 3'/><line x1='110' y1='110' x2='110' y2='60' stroke='#1A2332' stroke-width='1.5'/><line x1='190' y1='110' x2='220' y2='110' stroke='#1A2332' stroke-width='1.5'/><text x='118' y='84' font-size='12' fill='#0F766E' text-anchor='middle'>5</text><text x='212' y='102' font-size='12' fill='#0F766E' text-anchor='middle'>3</text><text x='150' y='100' font-size='12' fill='#0F766E' text-anchor='middle'>d = 8</text>"
+      }
+    ],
+    mistakes: [
+      "判断内切、内含时错误地与 R + r 比较（应该与 R − r 比较）",
+      "忘记约定 R ≥ r，小圆半径减大圆半径出现负数"
+    ],
+    prerequisites: [
+      "kp-m9-14"
+    ],
+    nexts: [
+      "kp-m9-16"
+    ]
+  },
+  {
+    id: "kp-m9-16",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "圆",
+    name: "正多边形与圆",
+    definition: "各边相等、各角也相等的多边形叫正多边形。任何正多边形都有一个外接圆和一个内切圆，它们是同心圆，圆心叫正多边形的中心。正 n 边形的中心角等于 360°/n，把圆 n 等分后顺次连接分点就得到正 n 边形。",
+    intuition: "正多边形是\"把圆均匀刻度后连起来的形状\"：正六边形像蜂窝的一格，正三角形像三等分披萨。边数越多越像圆。",
+    formulas: [
+      "\\text{中心角} = \\frac{360^\\circ}{n}",
+      "\\text{内角} = \\frac{(n-2) \\times 180^\\circ}{n}"
+    ],
+    examples: [
+      {
+        title: "正六边形的半径",
+        problem: "已知正六边形的边长为 2，求它的外接圆半径。",
+        steps: [
+          "正六边形的中心角为 360°/6 = 60°",
+          "正六边形被半径分成 6 个正三角形，边长等于外接圆半径",
+          "所以外接圆半径 R = 2"
+        ],
+        answer: "外接圆半径为 2",
+        figure: "<circle cx='160' cy='112' r='52' stroke='#1A2332' stroke-width='1.5' fill='none'/><circle cx='160' cy='112' r='3' fill='#1A2332'/><line x1='160' y1='60' x2='205' y2='86' stroke='#1A2332' stroke-width='1.5'/><line x1='205' y1='86' x2='205' y2='138' stroke='#1A2332' stroke-width='1.5'/><line x1='205' y1='138' x2='160' y2='164' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='164' x2='115' y2='138' stroke='#1A2332' stroke-width='1.5'/><line x1='115' y1='138' x2='115' y2='86' stroke='#1A2332' stroke-width='1.5'/><line x1='115' y1='86' x2='160' y2='60' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='112' x2='205' y2='86' stroke='#1A2332' stroke-width='1.5'/><text x='224' y='116' font-size='12' fill='#0F766E' text-anchor='middle'>2</text>"
+      }
+    ],
+    mistakes: [
+      "把中心角 360°/n 与内角 (n−2)×180°/n 混淆",
+      "认为任意多边形都有外接圆（只有正多边形或特定多边形才有）"
+    ],
+    prerequisites: [
+      "kp-m9-15"
+    ],
+    nexts: [
+      "kp-m9-17"
+    ]
+  },
+  {
+    id: "kp-m9-17",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "圆",
+    name: "弧长与扇形面积",
+    definition: "半径为 r 的圆中，n° 的圆心角所对的弧长 l = nπr/180；该圆心角所在的扇形面积 S = nπr²/360，也可以写成 S = lr/2。",
+    intuition: "弧长是\"圆周长的一段\"，扇形是\"圆面积的一块\"，它们都占整个圆的 n/360。记住：弧长按一次比例分圆周，面积按同样比例分圆面积。",
+    formulas: [
+      "l = \\frac{n\\pi r}{180}",
+      "S = \\frac{n\\pi r^2}{360} = \\frac{1}{2}lr"
+    ],
+    examples: [
+      {
+        title: "求弧长与扇形面积",
+        problem: "已知扇形的半径为 6，圆心角为 120°，求它的弧长和面积。",
+        steps: [
+          "弧长 l = 120 × π × 6 / 180 = 4π",
+          "面积 S = 120 × π × 6² / 360 = 12π",
+          "验证 S = lr/2 = 4π × 6 / 2 = 12π，一致"
+        ],
+        answer: "弧长 4π，扇形面积 12π",
+        figure: "<path d='M102.4,104.5 A55,55 0 0 1 197.6,104.5' stroke='#1A2332' stroke-width='1.5' fill='none'/><line x1='150' y1='132' x2='102.4' y2='104.5' stroke='#1A2332' stroke-width='1.5'/><line x1='150' y1='132' x2='197.6' y2='104.5' stroke='#1A2332' stroke-width='1.5'/><circle cx='150' cy='132' r='3' fill='#1A2332'/><path d='M134.4,123 A18,18 0 0 1 165.6,123' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='138' y='150' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='150' y='102' font-size='12' fill='#0F766E' text-anchor='middle'>120°</text><text x='116' y='112' font-size='12' fill='#0F766E' text-anchor='middle'>6</text>"
+      }
+    ],
+    mistakes: [
+      "公式里代入直径而不是半径",
+      "S = lr/2 中的 l 是弧长，误用成圆的周长 2πr"
+    ],
+    prerequisites: [
+      "kp-m9-16"
+    ],
+    nexts: []
+  },
+  {
+    id: "kp-m9-18",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "概率初步",
+    name: "随机事件",
+    definition: "在一定条件下，可能发生也可能不发生的事件叫随机事件；必然会发生的事件叫必然事件；不可能发生的事件叫不可能事件。必然事件与不可能事件统称确定事件。",
+    intuition: "生活里\"明天下雨\"可能下也可能不下——随机；\"太阳从东方升起\"——必然；\"石头孵出小鸡\"——不可能。判断关键是\"一定条件下\"这件事到底能不能发生。",
     formulas: [],
     examples: [
       {
-        title: '判断事件类型',
-        problem: '判断下列事件是必然事件、不可能事件还是随机事件：(1) 掷一枚均匀骰子，点数大于 6；(2) 画一个三角形，内角和为 180°；(3) 抛一枚硬币，正面朝上。',
+        title: "判断事件类型",
+        problem: "判断下列事件是必然事件、不可能事件还是随机事件：(1) 掷一枚均匀骰子，点数大于 6；(2) 画一个三角形，内角和为 180°；(3) 抛一枚硬币，正面朝上。",
         steps: [
-          '骰子点数最大是 6，不可能大于 6，是不可能事件',
-          '三角形内角和恒为 180°，是必然事件',
-          '硬币可能正面朝上也可能反面朝上，是随机事件',
+          "骰子点数最大是 6，不可能大于 6，是不可能事件",
+          "三角形内角和恒为 180°，是必然事件",
+          "硬币可能正面朝上也可能反面朝上，是随机事件"
         ],
-        answer: '(1) 不可能事件；(2) 必然事件；(3) 随机事件',
-      },
+        answer: "(1) 不可能事件；(2) 必然事件；(3) 随机事件"
+      }
     ],
     mistakes: [
-      '把"可能性很小"的随机事件当作不可能事件（如买彩票中奖仍是随机事件）',
-      '忽略"一定条件下"这个前提，脱离条件判断事件类型',
+      "把\"可能性很小\"的随机事件当作不可能事件（如买彩票中奖仍是随机事件）",
+      "忽略\"一定条件下\"这个前提，脱离条件判断事件类型"
     ],
     prerequisites: [],
-    nexts: ['kp-m9-19'],
+    nexts: [
+      "kp-m9-19"
+    ]
   },
   {
-    id: 'kp-m9-19',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '概率初步',
-    name: '概率',
-    definition:
-      '一般地，对于随机事件 A，把刻画其发生可能性大小的数值叫做事件 A 的概率，记作 P(A)。0 ≤ P(A) ≤ 1：必然事件 P(A) = 1，不可能事件 P(A) = 0。',
-    intuition:
-      '概率是"可能性的刻度尺"，从 0（绝无可能）到 1（必定发生）。概率越大，发生的可能性越大，但概率大不等于一定发生。',
-    formulas: ['0 \\leq P(A) \\leq 1', 'P(\\text{必然事件}) = 1', 'P(\\text{不可能事件}) = 0'],
+    id: "kp-m9-19",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "概率初步",
+    name: "概率",
+    definition: "一般地，对于随机事件 A，把刻画其发生可能性大小的数值叫做事件 A 的概率，记作 P(A)。0 ≤ P(A) ≤ 1：必然事件 P(A) = 1，不可能事件 P(A) = 0。",
+    intuition: "概率是\"可能性的刻度尺\"，从 0（绝无可能）到 1（必定发生）。概率越大，发生的可能性越大，但概率大不等于一定发生。",
+    formulas: [
+      "0 \\leq P(A) \\leq 1",
+      "P(\\text{必然事件}) = 1",
+      "P(\\text{不可能事件}) = 0"
+    ],
     examples: [
       {
-        title: '求简单事件的概率',
-        problem: '掷一枚均匀的骰子，求点数为 3 的概率。',
+        title: "求简单事件的概率",
+        problem: "掷一枚均匀的骰子，求点数为 3 的概率。",
         steps: [
-          '所有等可能结果有 6 种：1、2、3、4、5、6',
-          '点数为 3 的结果只有 1 种',
-          'P(点数为 3) = 1/6',
+          "所有等可能结果有 6 种：1、2、3、4、5、6",
+          "点数为 3 的结果只有 1 种",
+          "P(点数为 3) = 1/6"
         ],
-        answer: 'P(点数为 3) = 1/6',
-      },
+        answer: "P(点数为 3) = 1/6"
+      }
     ],
     mistakes: [
-      '认为概率大的事件一定会发生（概率只是可能性大小）',
-      '把 P = 0.5 理解成"两次试验必有一次发生"',
+      "认为概率大的事件一定会发生（概率只是可能性大小）",
+      "把 P = 0.5 理解成\"两次试验必有一次发生\""
     ],
-    prerequisites: ['kp-m9-18'],
-    nexts: ['kp-m9-20'],
+    prerequisites: [
+      "kp-m9-18"
+    ],
+    nexts: [
+      "kp-m9-20"
+    ]
   },
   {
-    id: 'kp-m9-20',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '概率初步',
-    name: '列举法求概率',
-    definition:
-      '当一次试验涉及两步或结果有限且等可能时，用列表法或树状图列出所有等可能的结果，再按 P(A) = m/n 求概率，其中 n 是所有等可能结果数，m 是事件 A 包含的结果数。',
-    intuition:
-      '先把所有可能"数清楚"，概率就是"目标结果数 ÷ 总结果数"。列表适合两步试验，树状图适合两步及以上，别漏掉任何分支。',
-    formulas: ['P(A) = \\frac{m}{n}'],
+    id: "kp-m9-20",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "概率初步",
+    name: "列举法求概率",
+    definition: "当一次试验涉及两步或结果有限且等可能时，用列表法或树状图列出所有等可能的结果，再按 P(A) = m/n 求概率，其中 n 是所有等可能结果数，m 是事件 A 包含的结果数。",
+    intuition: "先把所有可能\"数清楚\"，概率就是\"目标结果数 ÷ 总结果数\"。列表适合两步试验，树状图适合两步及以上，别漏掉任何分支。",
+    formulas: [
+      "P(A) = \\frac{m}{n}"
+    ],
     examples: [
       {
-        title: '用列表法求概率',
-        problem: '同时抛掷两枚均匀硬币，求恰好一枚正面朝上的概率。',
+        title: "用列表法求概率",
+        problem: "同时抛掷两枚均匀硬币，求恰好一枚正面朝上的概率。",
         steps: [
-          '列出所有等可能结果：(正,正)、(正,反)、(反,正)、(反,反)，共 4 种',
-          '恰好一枚正面朝上的结果有 2 种：(正,反)、(反,正)',
-          'P = 2/4 = 1/2',
+          "列出所有等可能结果：(正,正)、(正,反)、(反,正)、(反,反)，共 4 种",
+          "恰好一枚正面朝上的结果有 2 种：(正,反)、(反,正)",
+          "P = 2/4 = 1/2"
         ],
-        answer: 'P(恰好一枚正面朝上) = 1/2',
-      },
+        answer: "P(恰好一枚正面朝上) = 1/2"
+      }
     ],
     mistakes: [
-      '结果不等可能却直接数个数（如两枚骰子"点数和为 2"只有一种排法，"和为 7"有六种，不能当作各占一份）',
-      '树状图或列表漏掉分支，导致总结果数偏少',
+      "结果不等可能却直接数个数（如两枚骰子\"点数和为 2\"只有一种排法，\"和为 7\"有六种，不能当作各占一份）",
+      "树状图或列表漏掉分支，导致总结果数偏少"
     ],
-    prerequisites: ['kp-m9-19'],
-    nexts: ['kp-m9-21'],
+    prerequisites: [
+      "kp-m9-19"
+    ],
+    nexts: [
+      "kp-m9-21"
+    ]
   },
   {
-    id: 'kp-m9-21',
-    subject: 'math',
-    grade: '九年级上',
-    chapter: '概率初步',
-    name: '用频率估计概率',
-    definition:
-      '在大量重复试验中，随机事件发生的频率会稳定在某个常数附近，这个常数就是该事件的概率。因此，当直接求概率困难时，可以用频率来估计概率。',
-    intuition:
-      '抛硬币 1000 次，正面朝上的频率会越来越接近 0.5。频率是"试验版的概率"：试验次数越多，频率越接近真实概率。',
-    formulas: ['\\text{频率} = \\frac{\\text{频数}}{\\text{试验次数}}'],
+    id: "kp-m9-21",
+    subject: "math",
+    grade: "九年级上",
+    chapter: "概率初步",
+    name: "用频率估计概率",
+    definition: "在大量重复试验中，随机事件发生的频率会稳定在某个常数附近，这个常数就是该事件的概率。因此，当直接求概率困难时，可以用频率来估计概率。",
+    intuition: "抛硬币 1000 次，正面朝上的频率会越来越接近 0.5。频率是\"试验版的概率\"：试验次数越多，频率越接近真实概率。",
+    formulas: [
+      "\\text{频率} = \\frac{\\text{频数}}{\\text{试验次数}}"
+    ],
     examples: [
       {
-        title: '用频率估计概率',
-        problem: '某射手射击 200 次，命中 120 环（即命中目标 120 次），用频率估计他命中目标的概率。',
+        title: "用频率估计概率",
+        problem: "某射手射击 200 次，命中 120 环（即命中目标 120 次），用频率估计他命中目标的概率。",
         steps: [
-          '频率 = 命中次数 / 射击总次数 = 120 / 200',
-          '计算得 0.6',
-          '用频率估计概率约为 0.6',
+          "频率 = 命中次数 / 射击总次数 = 120 / 200",
+          "计算得 0.6",
+          "用频率估计概率约为 0.6"
         ],
-        answer: '命中目标的概率约为 0.6',
-      },
+        answer: "命中目标的概率约为 0.6"
+      }
     ],
     mistakes: [
-      '用很少次试验的频率直接当作精确概率（试验次数必须足够大）',
-      '认为频率恒等于概率（频率在小范围波动，只稳定在概率附近）',
+      "用很少次试验的频率直接当作精确概率（试验次数必须足够大）",
+      "认为频率恒等于概率（频率在小范围波动，只稳定在概率附近）"
     ],
-    prerequisites: ['kp-m9-20'],
-    nexts: [],
+    prerequisites: [
+      "kp-m9-20"
+    ],
+    nexts: []
   },
   {
-    id: 'kp-m9-22',
-    subject: 'math',
-    grade: '九年级下',
-    chapter: '二次函数',
-    name: '二次函数的概念',
-    definition:
-      '一般地，形如 y = ax² + bx + c（a、b、c 是常数，a ≠ 0）的函数，叫做二次函数。其中 a ≠ 0 是关键条件，自变量 x 的最高次数是 2。',
-    intuition:
-      '二次函数描述"抛物线运动"：喷泉的水流、投篮的轨迹都是它的影子。a 决定开口的方向与胖瘦，b、c 影响位置。判断一个函数是不是二次函数，就看能不能化成标准形式且 x² 的系数不为 0。',
-    formulas: ['y = ax^2 + bx + c \\ (a \\neq 0)'],
+    id: "kp-m9-22",
+    subject: "math",
+    grade: "九年级下",
+    chapter: "二次函数",
+    name: "二次函数的概念",
+    definition: "一般地，形如 y = ax² + bx + c（a、b、c 是常数，a ≠ 0）的函数，叫做二次函数。其中 a ≠ 0 是关键条件，自变量 x 的最高次数是 2。",
+    intuition: "二次函数描述\"抛物线运动\"：喷泉的水流、投篮的轨迹都是它的影子。a 决定开口的方向与胖瘦，b、c 影响位置。判断一个函数是不是二次函数，就看能不能化成标准形式且 x² 的系数不为 0。",
+    formulas: [
+      "y = ax^2 + bx + c \\ (a \\neq 0)"
+    ],
     examples: [
       {
-        title: '判断二次函数并确定系数',
-        problem: '判断 y = 3x²、y = −2x² + x、y = x² + 1/x 是否为二次函数，并指出二次项系数。',
+        title: "判断二次函数并确定系数",
+        problem: "判断 y = 3x²、y = −2x² + x、y = x² + 1/x 是否为二次函数，并指出二次项系数。",
         steps: [
-          'y = 3x²：符合定义，a = 3，是二次函数',
-          'y = −2x² + x：符合定义，a = −2，是二次函数',
-          'y = x² + 1/x：含 1/x 不是整式，不是二次函数',
+          "y = 3x²：符合定义，a = 3，是二次函数",
+          "y = −2x² + x：符合定义，a = −2，是二次函数",
+          "y = x² + 1/x：含 1/x 不是整式，不是二次函数"
         ],
-        answer: 'y = 3x² 和 y = −2x² + x 是二次函数；y = x² + 1/x 不是二次函数。',
-      },
+        answer: "y = 3x² 和 y = −2x² + x 是二次函数；y = x² + 1/x 不是二次函数。"
+      }
     ],
     mistakes: [
-      '忘记 a ≠ 0 的条件，认为 y = bx + c 在 b = 0 时也是二次函数',
-      '把 y = x² + 1/x、y = x² + √x 等非整式函数误认为二次函数',
+      "忘记 a ≠ 0 的条件，认为 y = bx + c 在 b = 0 时也是二次函数",
+      "把 y = x² + 1/x、y = x² + √x 等非整式函数误认为二次函数"
     ],
     prerequisites: [],
-    nexts: ['kp-m9-23'],
+    nexts: [
+      "kp-m9-23"
+    ]
   },
   {
-    id: 'kp-m9-23',
-    subject: 'math',
-    grade: '九年级下',
-    chapter: '二次函数',
-    name: '二次函数的图像与性质',
-    definition:
-      '二次函数的图像是抛物线。y = a(x − h)² + k 的顶点是 (h, k)，对称轴是直线 x = h。a > 0 时开口向上，函数有最小值 k；a < 0 时开口向下，函数有最大值 k。|a| 越大开口越窄。',
-    intuition:
-      '顶点是抛物线的"山峰或谷底"，对称轴是它的"中线"，图像沿对称轴对折完全重合。|a| 控制胖瘦：a 大就陡峭，a 小就平缓。',
+    id: "kp-m9-23",
+    subject: "math",
+    grade: "九年级下",
+    chapter: "二次函数",
+    name: "二次函数的图像与性质",
+    definition: "二次函数的图像是抛物线。y = a(x − h)² + k 的顶点是 (h, k)，对称轴是直线 x = h。a > 0 时开口向上，函数有最小值 k；a < 0 时开口向下，函数有最大值 k。|a| 越大开口越窄。",
+    intuition: "顶点是抛物线的\"山峰或谷底\"，对称轴是它的\"中线\"，图像沿对称轴对折完全重合。|a| 控制胖瘦：a 大就陡峭，a 小就平缓。",
     formulas: [
-      'y = a(x-h)^2 + k \\Rightarrow \\text{顶点}(h,k),\\ \\text{对称轴 } x = h',
-      'y = ax^2+bx+c \\Rightarrow x = -\\frac{b}{2a},\\ y_{\\text{顶点}} = \\frac{4ac-b^2}{4a}',
+      "y = a(x-h)^2 + k \\Rightarrow \\text{顶点}(h,k),\\ \\text{对称轴 } x = h",
+      "y = ax^2+bx+c \\Rightarrow x = -\\frac{b}{2a},\\ y_{\\text{顶点}} = \\frac{4ac-b^2}{4a}"
     ],
     examples: [
       {
-        title: '读出顶点式的关键信息',
-        problem: '指出二次函数 y = −2(x − 1)² + 3 的开口方向、顶点坐标、对称轴和最值。',
+        title: "读出顶点式的关键信息",
+        problem: "指出二次函数 y = −2(x − 1)² + 3 的开口方向、顶点坐标、对称轴和最值。",
         steps: [
-          'a = −2 < 0，开口向下',
-          '顶点式中 h = 1，k = 3，顶点为 (1, 3)',
-          '对称轴为直线 x = 1；开口向下时顶点是最高点，最大值为 3',
+          "a = −2 < 0，开口向下",
+          "顶点式中 h = 1，k = 3，顶点为 (1, 3)",
+          "对称轴为直线 x = 1；开口向下时顶点是最高点，最大值为 3"
         ],
-        answer: '开口向下，顶点 (1, 3)，对称轴 x = 1，最大值 3',
-      },
+        answer: "开口向下，顶点 (1, 3)，对称轴 x = 1，最大值 3"
+      }
     ],
     mistakes: [
-      '对称轴公式 x = −b/(2a) 漏掉负号',
-      '顶点式中把 (x − h) 的 h 符号看反，例如 y = (x − 3)² 的顶点写成 (−3, 0)',
+      "对称轴公式 x = −b/(2a) 漏掉负号",
+      "顶点式中把 (x − h) 的 h 符号看反，例如 y = (x − 3)² 的顶点写成 (−3, 0)"
     ],
-    prerequisites: ['kp-m9-22'],
-    nexts: ['kp-m9-24'],
+    prerequisites: [
+      "kp-m9-22"
+    ],
+    nexts: [
+      "kp-m9-24"
+    ],
+    figure: "<line x1='60' y1='180' x2='290' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='180' x2='60' y2='28' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='296' y='185' font-size='12' fill='#1A2332' text-anchor='middle'>x</text>\n<text x='52' y='24' font-size='12' fill='#1A2332' text-anchor='middle'>y</text>\n<text x='48' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>O</text>\n<path d='M55,32.5 L63.8,52.1 L72.5,69.9 L81.2,86.1 L90,100.6 L98.8,113.3 L107.5,124.4 L116.2,133.7 L125,141.4 L133.8,147.3 L142.5,151.6 L151.2,154.1 L160,155 L168.8,154.1 L177.5,151.6 L186.2,147.3 L195,141.4 L203.8,133.7 L212.5,124.4 L221.2,113.3 L230,100.6 L238.8,86.1 L247.5,69.9 L256.2,52.1 L265,32.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='160' y1='30' x2='160' y2='180' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/>\n<line x1='60' y1='155' x2='160' y2='155' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/>\n<circle cx='160' cy='155' r='2.2' fill='#1A2332' stroke='none'/>\n<text x='176' y='40' font-size='12' fill='#0F766E' text-anchor='middle'>x=h</text>\n<text x='48' y='158' font-size='12' fill='#0F766E' text-anchor='middle'>k</text>\n<text x='180' y='168' font-size='12' fill='#0F766E' text-anchor='middle'>(h,k)</text>\n<text x='160' y='200' font-size='13' fill='#0F766E' text-anchor='middle'>y=a(x-h)²+k</text>"
   },
   {
-    id: 'kp-m9-24',
-    subject: 'math',
-    grade: '九年级下',
-    chapter: '二次函数',
-    name: '二次函数解析式',
-    definition:
-      '二次函数解析式有三种常用形式：一般式 y = ax² + bx + c；顶点式 y = a(x − h)² + k；交点式 y = a(x − x₁)(x − x₂)，其中 x₁、x₂ 是抛物线与 x 轴交点的横坐标。根据已知条件选设解析式，用待定系数法求出参数。',
-    intuition:
-      '知道什么就设什么形式：知道顶点用顶点式，知道与 x 轴的两个交点用交点式，知道任意三个点用一般式。选对形式，计算量减半。',
+    id: "kp-m9-24",
+    subject: "math",
+    grade: "九年级下",
+    chapter: "二次函数",
+    name: "二次函数解析式",
+    definition: "二次函数解析式有三种常用形式：一般式 y = ax² + bx + c；顶点式 y = a(x − h)² + k；交点式 y = a(x − x₁)(x − x₂)，其中 x₁、x₂ 是抛物线与 x 轴交点的横坐标。根据已知条件选设解析式，用待定系数法求出参数。",
+    intuition: "知道什么就设什么形式：知道顶点用顶点式，知道与 x 轴的两个交点用交点式，知道任意三个点用一般式。选对形式，计算量减半。",
     formulas: [
-      'y = ax^2 + bx + c',
-      'y = a(x-h)^2 + k',
-      'y = a(x-x_1)(x-x_2)',
+      "y = ax^2 + bx + c",
+      "y = a(x-h)^2 + k",
+      "y = a(x-x_1)(x-x_2)"
     ],
     examples: [
       {
-        title: '由顶点和一点求解析式',
-        problem: '已知抛物线顶点为 (2, −1) 且经过点 (0, 3)，求其解析式。',
+        title: "由顶点和一点求解析式",
+        problem: "已知抛物线顶点为 (2, −1) 且经过点 (0, 3)，求其解析式。",
         steps: [
-          '设顶点式 y = a(x − 2)² − 1',
-          '代入点 (0, 3)：3 = a(0 − 2)² − 1，即 3 = 4a − 1，解得 a = 1',
-          '所以 y = (x − 2)² − 1，展开得 y = x² − 4x + 3',
+          "设顶点式 y = a(x − 2)² − 1",
+          "代入点 (0, 3)：3 = a(0 − 2)² − 1，即 3 = 4a − 1，解得 a = 1",
+          "所以 y = (x − 2)² − 1，展开得 y = x² − 4x + 3"
         ],
-        answer: 'y = (x − 2)² − 1 或 y = x² − 4x + 3',
-      },
+        answer: "y = (x − 2)² − 1 或 y = x² − 4x + 3"
+      }
     ],
     mistakes: [
-      '交点式中把与 x 轴交点 (x₁, 0) 写成 (x + x₁) 因式（应为 (x − x₁)）',
-      '待定系数时代入点的坐标符号出错',
+      "交点式中把与 x 轴交点 (x₁, 0) 写成 (x + x₁) 因式（应为 (x − x₁)）",
+      "待定系数时代入点的坐标符号出错"
     ],
-    prerequisites: ['kp-m9-23'],
-    nexts: ['kp-m9-25'],
+    prerequisites: [
+      "kp-m9-23"
+    ],
+    nexts: [
+      "kp-m9-25"
+    ]
   },
   {
-    id: 'kp-m9-25',
-    subject: 'math',
-    grade: '九年级下',
-    chapter: '二次函数',
-    name: '二次函数与一元二次方程',
-    definition:
-      '二次函数 y = ax² + bx + c 的图像与 x 轴交点的横坐标，就是一元二次方程 ax² + bx + c = 0 的实数根。Δ = b² − 4ac > 0 时抛物线与 x 轴有两个交点；Δ = 0 时有一个交点（相切）；Δ < 0 时没有交点。',
-    intuition:
-      '抛物线与 x 轴"碰几次"，方程就有几个实数根。判别式 Δ 就是"交点个数的判官"：Δ 的正负直接对应交点个数。',
+    id: "kp-m9-25",
+    subject: "math",
+    grade: "九年级下",
+    chapter: "二次函数",
+    name: "二次函数与一元二次方程",
+    definition: "二次函数 y = ax² + bx + c 的图像与 x 轴交点的横坐标，就是一元二次方程 ax² + bx + c = 0 的实数根。Δ = b² − 4ac > 0 时抛物线与 x 轴有两个交点；Δ = 0 时有一个交点（相切）；Δ < 0 时没有交点。",
+    intuition: "抛物线与 x 轴\"碰几次\"，方程就有几个实数根。判别式 Δ 就是\"交点个数的判官\"：Δ 的正负直接对应交点个数。",
     formulas: [
-      '\\Delta > 0 \\Leftrightarrow \\text{两个交点}',
-      '\\Delta = 0 \\Leftrightarrow \\text{一个交点}',
-      '\\Delta < 0 \\Leftrightarrow \\text{没有交点}',
+      "\\Delta > 0 \\Leftrightarrow \\text{两个交点}",
+      "\\Delta = 0 \\Leftrightarrow \\text{一个交点}",
+      "\\Delta < 0 \\Leftrightarrow \\text{没有交点}"
     ],
     examples: [
       {
-        title: '求抛物线与 x 轴的交点',
-        problem: '求抛物线 y = x² − 4x + 3 与 x 轴的交点坐标。',
+        title: "求抛物线与 x 轴的交点",
+        problem: "求抛物线 y = x² − 4x + 3 与 x 轴的交点坐标。",
         steps: [
-          '令 y = 0，得 x² − 4x + 3 = 0',
-          '因式分解 (x − 1)(x − 3) = 0，解得 x = 1 或 x = 3',
-          '交点为 (1, 0) 和 (3, 0)',
+          "令 y = 0，得 x² − 4x + 3 = 0",
+          "因式分解 (x − 1)(x − 3) = 0，解得 x = 1 或 x = 3",
+          "交点为 (1, 0) 和 (3, 0)"
         ],
-        answer: '与 x 轴交于 (1, 0) 和 (3, 0)',
-      },
+        answer: "与 x 轴交于 (1, 0) 和 (3, 0)"
+      }
     ],
     mistakes: [
-      '把抛物线与 y 轴的交点 (0, c) 误认为与 x 轴的交点',
-      'Δ = 0 时说成"没有交点"（其实是抛物线与 x 轴相切，有一个交点）',
+      "把抛物线与 y 轴的交点 (0, c) 误认为与 x 轴的交点",
+      "Δ = 0 时说成\"没有交点\"（其实是抛物线与 x 轴相切，有一个交点）"
     ],
-    prerequisites: ['kp-m9-24'],
-    nexts: ['kp-m9-26'],
+    prerequisites: [
+      "kp-m9-24"
+    ],
+    nexts: [
+      "kp-m9-26"
+    ]
   },
   {
-    id: 'kp-m9-26',
-    subject: 'math',
-    grade: '九年级下',
-    chapter: '二次函数',
-    name: '二次函数的实际应用',
-    definition:
-      '二次函数常用于求最值问题：利润最大、用料最省、高度最大等。关键是建立函数关系式，写出自变量的取值范围，再结合顶点坐标和端点值确定最大（小）值。',
-    intuition:
-      '实际问题中的抛物线往往只取一段（x 有范围限制），最值可能在顶点，也可能在边界上。记住"两头都看"：顶点与端点一起比较才能定最值。',
-    formulas: ['\\text{利润} = (\\text{售价} - \\text{成本}) \\times \\text{销量}'],
+    id: "kp-m9-26",
+    subject: "math",
+    grade: "九年级下",
+    chapter: "二次函数",
+    name: "二次函数的实际应用",
+    definition: "二次函数常用于求最值问题：利润最大、用料最省、高度最大等。关键是建立函数关系式，写出自变量的取值范围，再结合顶点坐标和端点值确定最大（小）值。",
+    intuition: "实际问题中的抛物线往往只取一段（x 有范围限制），最值可能在顶点，也可能在边界上。记住\"两头都看\"：顶点与端点一起比较才能定最值。",
+    formulas: [
+      "\\text{利润} = (\\text{售价} - \\text{成本}) \\times \\text{销量}"
+    ],
     examples: [
       {
-        title: '利润最大化问题',
-        problem: '某商品进价 40 元，售价为 x 元时每天销量为 (300 − 10x) 件。问售价定为多少元时每天利润最大，最大利润是多少？',
+        title: "利润最大化问题",
+        problem: "某商品进价 40 元，售价为 x 元时每天销量为 (300 − 10x) 件。问售价定为多少元时每天利润最大，最大利润是多少？",
         steps: [
-          '设每天利润为 W 元，则 W = (x − 40)(300 − 10x)',
-          '展开配方：W = −10x² + 700x − 12000 = −10(x − 35)² + 250',
-          'a = −10 < 0，当 x = 35 时 W 取最大值 250',
+          "设每天利润为 W 元，则 W = (x − 40)(300 − 10x)",
+          "展开配方：W = −10x² + 700x − 12000 = −10(x − 35)² + 250",
+          "a = −10 < 0，当 x = 35 时 W 取最大值 250"
         ],
-        answer: '售价定为 35 元时利润最大，最大利润 250 元。',
-      },
+        answer: "售价定为 35 元时利润最大，最大利润 250 元。"
+      }
     ],
     mistakes: [
-      '列关系式时把销量表达式写错或漏乘',
-      '忽略 x 的实际取值范围（如售价必须高于进价、销量不能为负）',
+      "列关系式时把销量表达式写错或漏乘",
+      "忽略 x 的实际取值范围（如售价必须高于进价、销量不能为负）"
     ],
-    prerequisites: ['kp-m9-25'],
-    nexts: [],
+    prerequisites: [
+      "kp-m9-25"
+    ],
+    nexts: []
   },
   {
-    id: 'kp-m9-27',
-    subject: 'math',
-    grade: '九年级下',
-    chapter: '相似',
-    name: '图形的相似',
-    definition:
-      '形状相同、大小不一定相等的两个图形叫做相似图形。对应角相等、对应边成比例的两个多边形叫做相似多边形，对应边的比叫相似比。',
-    intuition:
-      '相似就是"放大或缩小的照片"：形状完全没变，只是尺寸变了。判断两个多边形是否相似，既要对应角相等，也要对应边成比例，缺一不可。',
-    formulas: ['\\frac{A_1B_1}{A_2B_2} = \\frac{B_1C_1}{B_2C_2} = \\frac{C_1A_1}{C_2A_2} = k'],
+    id: "kp-m9-27",
+    subject: "math",
+    grade: "九年级下",
+    chapter: "相似",
+    name: "图形的相似",
+    definition: "形状相同、大小不一定相等的两个图形叫做相似图形。对应角相等、对应边成比例的两个多边形叫做相似多边形，对应边的比叫相似比。",
+    intuition: "相似就是\"放大或缩小的照片\"：形状完全没变，只是尺寸变了。判断两个多边形是否相似，既要对应角相等，也要对应边成比例，缺一不可。",
+    formulas: [
+      "\\frac{A_1B_1}{A_2B_2} = \\frac{B_1C_1}{B_2C_2} = \\frac{C_1A_1}{C_2A_2} = k"
+    ],
     examples: [
       {
-        title: '判断两个多边形是否相似',
-        problem: '矩形 ABCD 的边长为 2 和 3，矩形 A′B′C′D′ 的边长为 4 和 6，它们相似吗？若相似，求相似比。',
+        title: "判断两个多边形是否相似",
+        problem: "矩形 ABCD 的边长为 2 和 3，矩形 A′B′C′D′ 的边长为 4 和 6，它们相似吗？若相似，求相似比。",
         steps: [
-          '对应角都是 90°，相等',
-          '对应边的比 2/4 = 3/6 = 1/2，成比例',
-          '所以两矩形相似，相似比为 1:2',
+          "对应角都是 90°，相等",
+          "对应边的比 2/4 = 3/6 = 1/2，成比例",
+          "所以两矩形相似，相似比为 1:2"
         ],
-        answer: '相似，相似比为 1:2',
-      },
+        answer: "相似，相似比为 1:2",
+        figure: "<line x1='55' y1='85' x2='120' y2='85' stroke='#1A2332' stroke-width='1.5'/><line x1='120' y1='85' x2='120' y2='130' stroke='#1A2332' stroke-width='1.5'/><line x1='120' y1='130' x2='55' y2='130' stroke='#1A2332' stroke-width='1.5'/><line x1='55' y1='130' x2='55' y2='85' stroke='#1A2332' stroke-width='1.5'/><line x1='175' y1='75' x2='295' y2='75' stroke='#1A2332' stroke-width='1.5'/><line x1='295' y1='75' x2='295' y2='155' stroke='#1A2332' stroke-width='1.5'/><line x1='295' y1='155' x2='175' y2='155' stroke='#1A2332' stroke-width='1.5'/><line x1='175' y1='155' x2='175' y2='75' stroke='#1A2332' stroke-width='1.5'/><path d='M63,85 L63,93 L55,93' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M183,75 L183,83 L175,83' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='45' y='78' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='130' y='78' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='130' y='148' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='45' y='148' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='167' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>A′</text><text x='305' y='66' font-size='12' fill='#1A2332' text-anchor='middle'>B′</text><text x='305' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>C′</text><text x='167' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>D′</text><text x='90' y='76' font-size='12' fill='#0F766E' text-anchor='middle'>3</text><text x='38' y='118' font-size='12' fill='#0F766E' text-anchor='middle'>2</text><text x='235' y='66' font-size='12' fill='#0F766E' text-anchor='middle'>6</text><text x='156' y='118' font-size='12' fill='#0F766E' text-anchor='middle'>4</text>"
+      }
     ],
     mistakes: [
-      '只验证对应边成比例就下结论（还要对应角相等），或反之',
-      '相似比的顺序颠倒（前图形比后图形，不能混）',
+      "只验证对应边成比例就下结论（还要对应角相等），或反之",
+      "相似比的顺序颠倒（前图形比后图形，不能混）"
     ],
     prerequisites: [],
-    nexts: ['kp-m9-28'],
+    nexts: [
+      "kp-m9-28"
+    ]
   },
   {
-    id: 'kp-m9-28',
-    subject: 'math',
-    grade: '九年级下',
-    chapter: '相似',
-    name: '相似三角形的判定',
-    definition:
-      '判定三角形相似的方法：(1) 两角分别相等的两个三角形相似；(2) 两边成比例且夹角相等的两个三角形相似；(3) 三边成比例的两个三角形相似。平行于三角形一边的直线截得的三角形与原三角形相似。',
-    intuition:
-      '判定像"全等的放宽版"：全等要尺寸一样，相似只要形状一样。角是形状的骨架，所以"两角相等"最常用；两边成比例时必须是夹角，不能是任意角。',
+    id: "kp-m9-28",
+    subject: "math",
+    grade: "九年级下",
+    chapter: "相似",
+    name: "相似三角形的判定",
+    definition: "判定三角形相似的方法：(1) 两角分别相等的两个三角形相似；(2) 两边成比例且夹角相等的两个三角形相似；(3) 三边成比例的两个三角形相似。平行于三角形一边的直线截得的三角形与原三角形相似。",
+    intuition: "判定像\"全等的放宽版\"：全等要尺寸一样，相似只要形状一样。角是形状的骨架，所以\"两角相等\"最常用；两边成比例时必须是夹角，不能是任意角。",
     formulas: [
-      '\\angle A = \\angle A\',\\ \\angle B = \\angle B\' \\Rightarrow \\triangle ABC \\sim \\triangle A\'B\'C\'',
-      '\\frac{AB}{A\'B\'} = \\frac{AC}{A\'C\'},\\ \\angle A = \\angle A\' \\Rightarrow \\triangle ABC \\sim \\triangle A\'B\'C\'',
+      "\\angle A = \\angle A',\\ \\angle B = \\angle B' \\Rightarrow \\triangle ABC \\sim \\triangle A'B'C'",
+      "\\frac{AB}{A'B'} = \\frac{AC}{A'C'},\\ \\angle A = \\angle A' \\Rightarrow \\triangle ABC \\sim \\triangle A'B'C'"
     ],
     examples: [
       {
-        title: '平行线截得相似三角形',
-        problem: '△ABC 中，DE ∥ BC 交 AB 于 D、交 AC 于 E，且 AD/AB = 1/3，求 DE:BC。',
+        title: "平行线截得相似三角形",
+        problem: "△ABC 中，DE ∥ BC 交 AB 于 D、交 AC 于 E，且 AD/AB = 1/3，求 DE:BC。",
         steps: [
-          'DE ∥ BC，所以 ∠ADE = ∠ABC，∠AED = ∠ACB',
-          '两角分别相等，△ADE ∽ △ABC',
-          '相似比 AD/AB = 1/3，所以 DE/BC = 1/3',
+          "DE ∥ BC，所以 ∠ADE = ∠ABC，∠AED = ∠ACB",
+          "两角分别相等，△ADE ∽ △ABC",
+          "相似比 AD/AB = 1/3，所以 DE/BC = 1/3"
         ],
-        answer: 'DE:BC = 1:3',
-      },
+        answer: "DE:BC = 1:3",
+        figure: "<line x1='160' y1='50' x2='70' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='50' x2='250' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='70' y1='180' x2='250' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='130' y1='93.3' x2='190' y2='93.3' stroke='#1A2332' stroke-width='1.5'/><line x1='156.8' y1='88.8' x2='156.8' y2='97.8' stroke='#1A2332' stroke-width='1.5'/><line x1='163.2' y1='88.8' x2='163.2' y2='97.8' stroke='#1A2332' stroke-width='1.5'/><line x1='156.8' y1='175.5' x2='156.8' y2='184.5' stroke='#1A2332' stroke-width='1.5'/><line x1='163.2' y1='175.5' x2='163.2' y2='184.5' stroke='#1A2332' stroke-width='1.5'/><text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='58' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='262' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='116' y='93.3' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='204' y='93.3' font-size='12' fill='#1A2332' text-anchor='middle'>E</text><text x='112' y='128' font-size='12' fill='#0F766E' text-anchor='middle'>AD/AB = 1/3</text>"
+      }
     ],
     mistakes: [
-      '用"两边成比例且其中一边的对角相等"判定相似（这是 SSA，不能判定）',
-      '平行截线后对应边找错，AD/AB 与 AD/DB 混淆',
+      "用\"两边成比例且其中一边的对角相等\"判定相似（这是 SSA，不能判定）",
+      "平行截线后对应边找错，AD/AB 与 AD/DB 混淆"
     ],
-    prerequisites: ['kp-m9-27'],
-    nexts: ['kp-m9-29'],
+    prerequisites: [
+      "kp-m9-27"
+    ],
+    nexts: [
+      "kp-m9-29"
+    ],
+    figure: "<path d='M45,155 L125,155 L75,65 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M190,155 L238,155 L214,101 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='38' y='168' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='132' y='168' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='75' y='55' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='182' y='168' font-size='12' fill='#1A2332' text-anchor='middle'>A'</text>\n<text x='246' y='168' font-size='12' fill='#1A2332' text-anchor='middle'>B'</text>\n<text x='214' y='92' font-size='12' fill='#1A2332' text-anchor='middle'>C'</text>\n<text x='160' y='30' font-size='12' fill='#0F766E' text-anchor='middle'>∠A=∠A', ∠B=∠B'</text>\n<text x='160' y='192' font-size='12' fill='#0F766E' text-anchor='middle'>△ABC∼△A'B'C'</text>\n<path d='M58,155 A13,13 0 0,0 49.1,142.7' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='53.1' y1='149.2' x2='58' y2='145.6' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M203,155 A13,13 0 0,0 195.3,143.1' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='198.4' y1='149.6' x2='203.4' y2='146.3' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M112,155 A13,13 0 0,1 118.7,143.6' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='116.2' y1='150.3' x2='110.9' y2='147.4' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='116.6' y1='149.6' x2='111.5' y2='146.4' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M225,155 A13,13 0 0,1 232.7,143.1' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='229.4' y1='149.9' x2='224.3' y2='146.8' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='229.8' y1='149.2' x2='224.9' y2='145.8' stroke='#1A2332' stroke-width='1.2' fill='none'/>"
   },
   {
-    id: 'kp-m9-29',
-    subject: 'math',
-    grade: '九年级下',
-    chapter: '相似',
-    name: '相似三角形的性质',
-    definition:
-      '相似三角形的对应角相等；对应边、对应中线、对应高、对应角平分线的比都等于相似比；周长比等于相似比；面积比等于相似比的平方。',
-    intuition:
-      '所有"线性的长度"都按相似比 k 放缩，而面积是二维的，所以按 k² 放缩。这就是为什么地图放大 2 倍，路线长 2 倍、区域面积 4 倍。',
-    formulas: ['\\frac{C_1}{C_2} = k', '\\frac{S_1}{S_2} = k^2'],
-    examples: [
-      {
-        title: '由相似比求面积比',
-        problem: '两个相似三角形的相似比为 2:3，求它们的周长比和面积比。',
-        steps: [
-          '周长比等于相似比，即 2:3',
-          '面积比等于相似比的平方，即 2²:3² = 4:9',
-          '与对应高的比一致（对应高的比也是 2:3）',
-        ],
-        answer: '周长比 2:3，面积比 4:9',
-      },
-    ],
-    mistakes: [
-      '把面积比当成相似比（应为相似比的平方）',
-      '把周长比误算成面积比的平方',
-    ],
-    prerequisites: ['kp-m9-28'],
-    nexts: ['kp-m9-30'],
-  },
-  {
-    id: 'kp-m9-30',
-    subject: 'math',
-    grade: '九年级下',
-    chapter: '相似',
-    name: '位似',
-    definition:
-      '两个相似图形的对应顶点的连线相交于一点，且对应边互相平行（或在同一直线上），这两个图形叫做位似图形，交点叫位似中心。位似是特殊的相似，位似比等于相似比。',
-    intuition:
-      '位似像"投影仪放缩"：所有点沿从位似中心出发的射线，按同一个比例伸缩。放缩可以在中心的同侧，也可以在异侧（坐标乘负系数）。',
-    formulas: ['\\text{位似比} = k'],
-    examples: [
-      {
-        title: '求位似变换后的坐标',
-        problem: '在平面直角坐标系中，以原点为位似中心，把点 (2, 4) 按位似比 2 放大，求对应点的坐标。',
-        steps: [
-          '位似中心为原点时，对应点坐标 = 原坐标 × 位似比（或 × −位似比）',
-          '同侧：(2 × 2, 4 × 2) = (4, 8)',
-          '异侧：(2 × (−2), 4 × (−2)) = (−4, −8)',
-        ],
-        answer: '(4, 8) 或 (−4, −8)',
-      },
-    ],
-    mistakes: [
-      '只考虑同侧放大，漏掉异侧（坐标乘 −k）的情况',
-      '把一般的相似图形当作位似图形（对应顶点连线不一定交于一点）',
-    ],
-    prerequisites: ['kp-m9-29'],
-    nexts: [],
-  },
-  {
-    id: 'kp-m9-31',
-    subject: 'math',
-    grade: '九年级下',
-    chapter: '锐角三角函数',
-    name: '锐角三角函数',
-    definition:
-      '在直角三角形中，锐角 A 的正弦 sin A = ∠A 的对边/斜边，余弦 cos A = ∠A 的邻边/斜边，正切 tan A = ∠A 的对边/邻边。它们只与角的大小有关，与三角形的大小无关。',
-    intuition:
-      'sin 是"高度占斜边的比例"，cos 是"底边占斜边的比例"，tan 是"坡度"（高比底）。对边、邻边永远相对所讨论的那个锐角来说。',
+    id: "kp-m9-29",
+    subject: "math",
+    grade: "九年级下",
+    chapter: "相似",
+    name: "相似三角形的性质",
+    definition: "相似三角形的对应角相等；对应边、对应中线、对应高、对应角平分线的比都等于相似比；周长比等于相似比；面积比等于相似比的平方。",
+    intuition: "所有\"线性的长度\"都按相似比 k 放缩，而面积是二维的，所以按 k² 放缩。这就是为什么地图放大 2 倍，路线长 2 倍、区域面积 4 倍。",
     formulas: [
-      '\\sin A = \\frac{\\text{对边}}{\\text{斜边}},\\quad \\cos A = \\frac{\\text{邻边}}{\\text{斜边}},\\quad \\tan A = \\frac{\\text{对边}}{\\text{邻边}}',
-      '\\sin 30^\\circ = \\frac{1}{2},\\ \\cos 30^\\circ = \\frac{\\sqrt{3}}{2},\\ \\tan 30^\\circ = \\frac{\\sqrt{3}}{3}',
+      "\\frac{C_1}{C_2} = k",
+      "\\frac{S_1}{S_2} = k^2"
     ],
     examples: [
       {
-        title: '求锐角的正弦值',
-        problem: 'Rt△ABC 中，∠C = 90°，AC = 3，BC = 4，求 sin A。',
+        title: "由相似比求面积比",
+        problem: "两个相似三角形的相似比为 2:3，求它们的周长比和面积比。",
         steps: [
-          '由勾股定理，AB = √(AC² + BC²) = √(9 + 16) = 5',
-          '∠A 的对边是 BC = 4，斜边是 AB = 5',
-          'sin A = BC/AB = 4/5',
+          "周长比等于相似比，即 2:3",
+          "面积比等于相似比的平方，即 2²:3² = 4:9",
+          "与对应高的比一致（对应高的比也是 2:3）"
         ],
-        answer: 'sin A = 4/5',
-      },
+        answer: "周长比 2:3，面积比 4:9",
+        figure: "<line x1='60' y1='180' x2='120' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='60' y1='180' x2='85' y2='118' stroke='#1A2332' stroke-width='1.5'/><line x1='85' y1='118' x2='120' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='175' y1='180' x2='265' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='175' y1='180' x2='212' y2='87' stroke='#1A2332' stroke-width='1.5'/><line x1='212' y1='87' x2='265' y2='180' stroke='#1A2332' stroke-width='1.5'/><path d='M79.8,131 A14,14 0 0 0 91.9,130.2' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M205.3,103.7 A18,18 0 0 0 220.9,102.6' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='160' y='210' font-size='12' fill='#0F766E' text-anchor='middle'>相似比 2 : 3</text>"
+      }
     ],
     mistakes: [
-      '对边、邻边找错：它们相对所讨论的锐角，∠A 的邻边是 AC（不是 BC）',
-      '特殊角的值记混，如把 sin 30° 记成 √3/2（那是 cos 30°）',
+      "把面积比当成相似比（应为相似比的平方）",
+      "把周长比误算成面积比的平方"
+    ],
+    prerequisites: [
+      "kp-m9-28"
+    ],
+    nexts: [
+      "kp-m9-30"
+    ]
+  },
+  {
+    id: "kp-m9-30",
+    subject: "math",
+    grade: "九年级下",
+    chapter: "相似",
+    name: "位似",
+    definition: "两个相似图形的对应顶点的连线相交于一点，且对应边互相平行（或在同一直线上），这两个图形叫做位似图形，交点叫位似中心。位似是特殊的相似，位似比等于相似比。",
+    intuition: "位似像\"投影仪放缩\"：所有点沿从位似中心出发的射线，按同一个比例伸缩。放缩可以在中心的同侧，也可以在异侧（坐标乘负系数）。",
+    formulas: [
+      "\\text{位似比} = k"
+    ],
+    examples: [
+      {
+        title: "求位似变换后的坐标",
+        problem: "在平面直角坐标系中，以原点为位似中心，把点 (2, 4) 按位似比 2 放大，求对应点的坐标。",
+        steps: [
+          "位似中心为原点时，对应点坐标 = 原坐标 × 位似比（或 × −位似比）",
+          "同侧：(2 × 2, 4 × 2) = (4, 8)",
+          "异侧：(2 × (−2), 4 × (−2)) = (−4, −8)"
+        ],
+        answer: "(4, 8) 或 (−4, −8)"
+      }
+    ],
+    mistakes: [
+      "只考虑同侧放大，漏掉异侧（坐标乘 −k）的情况",
+      "把一般的相似图形当作位似图形（对应顶点连线不一定交于一点）"
+    ],
+    prerequisites: [
+      "kp-m9-29"
+    ],
+    nexts: []
+  },
+  {
+    id: "kp-m9-31",
+    subject: "math",
+    grade: "九年级下",
+    chapter: "锐角三角函数",
+    name: "锐角三角函数",
+    definition: "在直角三角形中，锐角 A 的正弦 sin A = ∠A 的对边/斜边，余弦 cos A = ∠A 的邻边/斜边，正切 tan A = ∠A 的对边/邻边。它们只与角的大小有关，与三角形的大小无关。",
+    intuition: "sin 是\"高度占斜边的比例\"，cos 是\"底边占斜边的比例\"，tan 是\"坡度\"（高比底）。对边、邻边永远相对所讨论的那个锐角来说。",
+    formulas: [
+      "\\sin A = \\frac{\\text{对边}}{\\text{斜边}},\\quad \\cos A = \\frac{\\text{邻边}}{\\text{斜边}},\\quad \\tan A = \\frac{\\text{对边}}{\\text{邻边}}",
+      "\\sin 30^\\circ = \\frac{1}{2},\\ \\cos 30^\\circ = \\frac{\\sqrt{3}}{2},\\ \\tan 30^\\circ = \\frac{\\sqrt{3}}{3}"
+    ],
+    examples: [
+      {
+        title: "求锐角的正弦值",
+        problem: "Rt△ABC 中，∠C = 90°，AC = 3，BC = 4，求 sin A。",
+        steps: [
+          "由勾股定理，AB = √(AC² + BC²) = √(9 + 16) = 5",
+          "∠A 的对边是 BC = 4，斜边是 AB = 5",
+          "sin A = BC/AB = 4/5"
+        ],
+        answer: "sin A = 4/5",
+        figure: "<line x1='60' y1='180' x2='200' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='60' y1='180' x2='60' y2='60' stroke='#1A2332' stroke-width='1.5'/><line x1='60' y1='60' x2='200' y2='180' stroke='#1A2332' stroke-width='1.5'/><path d='M60,170 L70,170 L70,180' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='210' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='48' y='52' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='46' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='130' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>4</text><text x='42' y='124' font-size='12' fill='#0F766E' text-anchor='middle'>3</text>"
+      }
+    ],
+    mistakes: [
+      "对边、邻边找错：它们相对所讨论的锐角，∠A 的邻边是 AC（不是 BC）",
+      "特殊角的值记混，如把 sin 30° 记成 √3/2（那是 cos 30°）"
     ],
     prerequisites: [],
-    nexts: ['kp-m9-32'],
+    nexts: [
+      "kp-m9-32"
+    ],
+    figure: "<path d='M80,70 L220,170 L80,170 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M80,160 L90,160 L90,170' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M80,86 A16,16 0 0,0 93,79.3' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='66' y='62' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='232' y='182' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='66' y='184' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='152' y='186' font-size='12' fill='#0F766E' text-anchor='middle'>a</text>\n<text x='64' y='122' font-size='12' fill='#0F766E' text-anchor='middle'>b</text>\n<text x='162' y='112' font-size='12' fill='#0F766E' text-anchor='middle'>c</text>\n<text x='196' y='40' font-size='12' fill='#0F766E' text-anchor='middle'>sinA=a/c  cosA=b/c  tanA=a/b</text>\n<text x='252' y='124' font-size='12' fill='#0F766E' text-anchor='middle'>∠C=90°</text>"
   },
   {
-    id: 'kp-m9-32',
-    subject: 'math',
-    grade: '九年级下',
-    chapter: '锐角三角函数',
-    name: '解直角三角形',
-    definition:
-      '由直角三角形中已知的元素（除直角外至少有一条边），求出其余所有未知元素的过程叫解直角三角形。依据：两个锐角互余、勾股定理、锐角三角函数关系。',
-    intuition:
-      '直角三角形只有 3 个独立自由度，知道"一角一边"或"两边"就能全部解出，像拿到一把钥匙就能开锁。先画图、标出已知，再选合适的三角函数。',
+    id: "kp-m9-32",
+    subject: "math",
+    grade: "九年级下",
+    chapter: "锐角三角函数",
+    name: "解直角三角形",
+    definition: "由直角三角形中已知的元素（除直角外至少有一条边），求出其余所有未知元素的过程叫解直角三角形。依据：两个锐角互余、勾股定理、锐角三角函数关系。",
+    intuition: "直角三角形只有 3 个独立自由度，知道\"一角一边\"或\"两边\"就能全部解出，像拿到一把钥匙就能开锁。先画图、标出已知，再选合适的三角函数。",
     formulas: [
-      'a^2 + b^2 = c^2',
-      '\\sin A = \\frac{a}{c},\\quad \\cos A = \\frac{b}{c},\\quad \\tan A = \\frac{a}{b}',
+      "a^2 + b^2 = c^2",
+      "\\sin A = \\frac{a}{c},\\quad \\cos A = \\frac{b}{c},\\quad \\tan A = \\frac{a}{b}"
     ],
     examples: [
       {
-        title: '解含 30° 角的直角三角形',
-        problem: 'Rt△ABC 中，∠C = 90°，∠A = 30°，BC = 2，求 AB 和 AC。',
+        title: "解含 30° 角的直角三角形",
+        problem: "Rt△ABC 中，∠C = 90°，∠A = 30°，BC = 2，求 AB 和 AC。",
         steps: [
-          'sin A = BC/AB，即 sin 30° = 2/AB，AB = 2 ÷ (1/2) = 4',
-          'tan A = BC/AC，即 tan 30° = 2/AC，AC = 2 ÷ (√3/3) = 2√3',
-          '验证勾股定理：2² + (2√3)² = 4 + 12 = 16 = 4²，正确',
+          "sin A = BC/AB，即 sin 30° = 2/AB，AB = 2 ÷ (1/2) = 4",
+          "tan A = BC/AC，即 tan 30° = 2/AC，AC = 2 ÷ (√3/3) = 2√3",
+          "验证勾股定理：2² + (2√3)² = 4 + 12 = 16 = 4²，正确"
         ],
-        answer: 'AB = 4，AC = 2√3',
-      },
+        answer: "AB = 4，AC = 2√3",
+        figure: "<line x1='70' y1='180' x2='145' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='70' y1='180' x2='70' y2='58' stroke='#1A2332' stroke-width='1.5'/><line x1='70' y1='58' x2='145' y2='180' stroke='#1A2332' stroke-width='1.5'/><path d='M70,170 L80,170 L80,180' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M70,76 A18,18 0 0 0 79.4,73.3' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='58' y='50' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='158' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='56' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='108' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>2</text><text x='98' y='92' font-size='12' fill='#0F766E' text-anchor='middle'>30°</text>"
+      }
     ],
     mistakes: [
-      '该用 tan 时用了 sin，比值关系（对/邻）与（对/斜）选错',
-      '把 ∠B 的三角函数值用到 ∠A 的边上（参考角搞错）',
+      "该用 tan 时用了 sin，比值关系（对/邻）与（对/斜）选错",
+      "把 ∠B 的三角函数值用到 ∠A 的边上（参考角搞错）"
     ],
-    prerequisites: ['kp-m9-31'],
-    nexts: ['kp-m9-33'],
+    prerequisites: [
+      "kp-m9-31"
+    ],
+    nexts: [
+      "kp-m9-33"
+    ]
   },
   {
-    id: 'kp-m9-33',
-    subject: 'math',
-    grade: '九年级下',
-    chapter: '锐角三角函数',
-    name: '应用举例',
-    definition:
-      '锐角三角函数广泛用于测量问题：仰角与俯角、坡度与坡角、方向角等。解题关键是画出几何图形，把实际问题转化为解直角三角形（或可分割为直角三角形的图形）。',
-    intuition:
-      '应用题先"建模画图"：把楼、山、船抽象成线段，把仰角、俯角画成水平线与视线的夹角。水平线永远与地面平行，这是列式的基准。',
-    formulas: ['\\text{坡度} i = \\tan \\alpha = \\frac{\\text{竖直高度}}{\\text{水平宽度}}'],
+    id: "kp-m9-33",
+    subject: "math",
+    grade: "九年级下",
+    chapter: "锐角三角函数",
+    name: "应用举例",
+    definition: "锐角三角函数广泛用于测量问题：仰角与俯角、坡度与坡角、方向角等。解题关键是画出几何图形，把实际问题转化为解直角三角形（或可分割为直角三角形的图形）。",
+    intuition: "应用题先\"建模画图\"：把楼、山、船抽象成线段，把仰角、俯角画成水平线与视线的夹角。水平线永远与地面平行，这是列式的基准。",
+    formulas: [
+      "\\text{坡度} i = \\tan \\alpha = \\frac{\\text{竖直高度}}{\\text{水平宽度}}"
+    ],
     examples: [
       {
-        title: '仰角测量楼高',
-        problem: '在水平地面 C 处测得楼顶仰角为 30°，向楼前进 20 米到 D 处，测得仰角为 45°，求楼高（结果保留根号）。',
+        title: "仰角测量楼高",
+        problem: "在水平地面 C 处测得楼顶仰角为 30°，向楼前进 20 米到 D 处，测得仰角为 45°，求楼高（结果保留根号）。",
         steps: [
-          '设楼高 AB = h 米。在 Rt△ABD 中，∠ADB = 45°，所以 BD = AB = h',
-          '在 Rt△ABC 中，∠ACB = 30°，BC = AB / tan 30° = h√3',
-          'BC − BD = CD = 20，即 h√3 − h = 20，h(√3 − 1) = 20，h = 10(√3 + 1)',
+          "设楼高 AB = h 米。在 Rt△ABD 中，∠ADB = 45°，所以 BD = AB = h",
+          "在 Rt△ABC 中，∠ACB = 30°，BC = AB / tan 30° = h√3",
+          "BC − BD = CD = 20，即 h√3 − h = 20，h(√3 − 1) = 20，h = 10(√3 + 1)"
         ],
-        answer: '楼高为 10(√3 + 1) 米',
-      },
+        answer: "楼高为 10(√3 + 1) 米",
+        figure: "<line x1='40' y1='182' x2='285' y2='182' stroke='#1A2332' stroke-width='1.5'/><line x1='220' y1='182' x2='220' y2='93' stroke='#1A2332' stroke-width='1.5'/><line x1='70' y1='182' x2='220' y2='93' stroke='#1A2332' stroke-width='1.5'/><line x1='133' y1='182' x2='220' y2='93' stroke='#1A2332' stroke-width='1.5'/><path d='M220,172 L210,172 L210,182' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M92,182 A22,22 0 0 0 88.9,170.8' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M155,182 A22,22 0 0 0 148.4,166.3' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='58' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='133' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='102' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>20</text><text x='96' y='172' font-size='12' fill='#0F766E' text-anchor='middle'>30°</text><text x='160' y='172' font-size='12' fill='#0F766E' text-anchor='middle'>45°</text>"
+      }
     ],
     mistakes: [
-      '仰角画错：仰角是向上看时视线与水平线的夹角，不是与地面铅垂线的夹角',
-      '前进方向搞反，线段差列成 BC + BD = 20',
+      "仰角画错：仰角是向上看时视线与水平线的夹角，不是与地面铅垂线的夹角",
+      "前进方向搞反，线段差列成 BC + BD = 20"
     ],
-    prerequisites: ['kp-m9-32'],
-    nexts: [],
+    prerequisites: [
+      "kp-m9-32"
+    ],
+    nexts: []
   },
   {
-    id: 'kp-m9-34',
-    subject: 'math',
-    grade: '九年级下',
-    chapter: '投影与视图',
-    name: '投影',
-    definition:
-      '用光线照射物体，在某个平面（如地面、墙面）上得到的影子叫做投影。由平行光线（如阳光）形成的投影叫平行投影；由点光源（如灯光）发出的光线形成的投影叫中心投影。',
-    intuition:
-      '阳光下旗杆的影子是平行投影——光线彼此平行，影子随位置变长变短但光线不散开；手电筒或路灯下的影子是中心投影——光线从一点散开，影子会放大。',
+    id: "kp-m9-34",
+    subject: "math",
+    grade: "九年级下",
+    chapter: "投影与视图",
+    name: "投影",
+    definition: "用光线照射物体，在某个平面（如地面、墙面）上得到的影子叫做投影。由平行光线（如阳光）形成的投影叫平行投影；由点光源（如灯光）发出的光线形成的投影叫中心投影。",
+    intuition: "阳光下旗杆的影子是平行投影——光线彼此平行，影子随位置变长变短但光线不散开；手电筒或路灯下的影子是中心投影——光线从一点散开，影子会放大。",
     formulas: [],
     examples: [
       {
-        title: '区分两种投影',
-        problem: '判断下列现象属于平行投影还是中心投影：(1) 阳光下旗杆的影子；(2) 路灯下行人的影子；(3) 太阳下树木的影子。',
+        title: "区分两种投影",
+        problem: "判断下列现象属于平行投影还是中心投影：(1) 阳光下旗杆的影子；(2) 路灯下行人的影子；(3) 太阳下树木的影子。",
         steps: [
-          '太阳光线可看作平行光线，所以 (1) 是平行投影',
-          '路灯是点光源，光线从一点发出，所以 (2) 是中心投影',
-          '太阳下树木的影子同样是平行光线形成，是平行投影',
+          "太阳光线可看作平行光线，所以 (1) 是平行投影",
+          "路灯是点光源，光线从一点发出，所以 (2) 是中心投影",
+          "太阳下树木的影子同样是平行光线形成，是平行投影"
         ],
-        answer: '(1) 平行投影；(2) 中心投影；(3) 平行投影',
-      },
+        answer: "(1) 平行投影；(2) 中心投影；(3) 平行投影"
+      }
     ],
     mistakes: [
-      '混淆平行投影与中心投影，不看光源是平行光还是点光源',
-      '误以为平行投影中影子长度始终不变（不同位置、不同时刻影长不同）',
+      "混淆平行投影与中心投影，不看光源是平行光还是点光源",
+      "误以为平行投影中影子长度始终不变（不同位置、不同时刻影长不同）"
     ],
     prerequisites: [],
-    nexts: ['kp-m9-35'],
+    nexts: [
+      "kp-m9-35"
+    ]
   },
   {
-    id: 'kp-m9-35',
-    subject: 'math',
-    grade: '九年级下',
-    chapter: '投影与视图',
-    name: '三视图',
-    definition:
-      '从物体的正面、上面、左面观察所得到的图形分别叫主视图、俯视图、左视图，统称三视图。三视图的画法规律：主视图与俯视图长对正，主视图与左视图高平齐，俯视图与左视图宽相等。',
-    intuition:
-      '三视图是物体的"三张证件照"：主视图看长与高，俯视图看长与宽，左视图看高与宽。三张合起来才能完整表达立体形状。',
+    id: "kp-m9-35",
+    subject: "math",
+    grade: "九年级下",
+    chapter: "投影与视图",
+    name: "三视图",
+    definition: "从物体的正面、上面、左面观察所得到的图形分别叫主视图、俯视图、左视图，统称三视图。三视图的画法规律：主视图与俯视图长对正，主视图与左视图高平齐，俯视图与左视图宽相等。",
+    intuition: "三视图是物体的\"三张证件照\"：主视图看长与高，俯视图看长与宽，左视图看高与宽。三张合起来才能完整表达立体形状。",
     formulas: [
-      '\\text{主视图与俯视图长对正}',
-      '\\text{主视图与左视图高平齐}',
-      '\\text{俯视图与左视图宽相等}',
+      "\\text{主视图与俯视图长对正}",
+      "\\text{主视图与左视图高平齐}",
+      "\\text{俯视图与左视图宽相等}"
     ],
     examples: [
       {
-        title: '基本几何体的三视图',
-        problem: '说出正方体的三视图分别是什么图形。',
+        title: "基本几何体的三视图",
+        problem: "说出正方体的三视图分别是什么图形。",
         steps: [
-          '从正面看正方体，看到一个正方形，即主视图是正方形',
-          '从上面看也是正方形，俯视图是正方形',
-          '从左面看还是正方形，左视图是正方形',
+          "从正面看正方体，看到一个正方形，即主视图是正方形",
+          "从上面看也是正方形，俯视图是正方形",
+          "从左面看还是正方形，左视图是正方形"
         ],
-        answer: '正方体的主视图、俯视图、左视图都是正方形。',
-      },
+        answer: "正方体的主视图、俯视图、左视图都是正方形。"
+      }
     ],
     mistakes: [
-      '把左视图与右视图混淆（左视图是从物体左面看到的图形）',
-      '画三视图时不遵守"宽相等"，俯视图与左视图宽度不一致',
+      "把左视图与右视图混淆（左视图是从物体左面看到的图形）",
+      "画三视图时不遵守\"宽相等\"，俯视图与左视图宽度不一致"
     ],
-    prerequisites: ['kp-m9-34'],
-    nexts: [],
-  },
+    prerequisites: [
+      "kp-m9-34"
+    ],
+    nexts: []
+  }
 ]
 
 export const questions: Question[] = [

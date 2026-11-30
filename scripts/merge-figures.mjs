@@ -48,49 +48,88 @@ const { all } = await import('/tmp/qa/bundle.mjs')
 let applied = 0
 let kept = 0
 const unknown = []
-for (const mod of all) {
-  const known = new Set(mod.questions.map((q) => q.id))
-  for (const q of mod.questions) {
-    const fig = figures[q.id]
-    if (fig !== undefined) {
-      if (q.figure && !overwrite) {
-        kept++
-        continue
-      }
-      // 基本校验
-      if (typeof fig !== 'string' || !fig.trim()) {
-        console.error(`✗ ${q.id}: figure 为空`)
-        process.exit(1)
-      }
-      if (fig.includes('<svg') || /<script|xlink:href|url\(/.test(fig)) {
-        console.error(`✗ ${q.id}: figure 含禁用内容`)
-        process.exit(1)
-      }
-      if (fig.length > 3000) {
-        console.error(`✗ ${q.id}: figure 超长 ${fig.length}`)
-        process.exit(1)
-      }
-      q.figure = fig
-      applied++
-    }
+
+function checkFig(key, fig) {
+  if (typeof fig !== 'string' || !fig.trim()) {
+    console.error(`✗ ${key}: figure 为空`)
+    process.exit(1)
+  }
+  if (fig.includes('<svg') || /<script|xlink:href|url\(/.test(fig)) {
+    console.error(`✗ ${key}: figure 含禁用内容`)
+    process.exit(1)
+  }
+  if (fig.length > 3000) {
+    console.error(`✗ ${key}: figure 超长 ${fig.length}`)
+    process.exit(1)
   }
 }
-for (const id of Object.keys(figures)) {
-  if (!all.some((m) => m.questions.some((q) => q.id === id))) unknown.push(id)
+
+const knownQ = new Set()
+const knownKp = new Set()
+for (const mod of all) {
+  for (const q of mod.questions) knownQ.add(q.id)
+  for (const k of mod.knowledgePoints) knownKp.add(k.id)
+}
+
+for (const [key, fig] of Object.entries(figures)) {
+  if (key.includes('::')) {
+    // 例题图：kpId::exN → knowledgePoints 的 examples[N]
+    const [kpId, exPart] = key.split('::')
+    const idx = Number(exPart.replace(/^ex/, ''))
+    let target = null
+    for (const mod of all) {
+      const kp = mod.knowledgePoints.find((k) => k.id === kpId)
+      if (kp && kp.examples[idx]) { target = kp.examples[idx]; break }
+    }
+    if (!target) { unknown.push(key); continue }
+    if (target.figure && !overwrite) { kept++; continue }
+    checkFig(key, fig)
+    target.figure = fig
+    applied++
+  } else if (knownQ.has(key)) {
+    // 题目图
+    let target = null
+    for (const mod of all) {
+      target = mod.questions.find((q) => q.id === key)
+      if (target) break
+    }
+    if (target.figure && !overwrite) { kept++; continue }
+    checkFig(key, fig)
+    target.figure = fig
+    applied++
+  } else if (knownKp.has(key)) {
+    // 概念图：knowledgePoint.figure
+    let target = null
+    for (const mod of all) {
+      target = mod.knowledgePoints.find((k) => k.id === key)
+      if (target) break
+    }
+    if (target.figure && !overwrite) { kept++; continue }
+    checkFig(key, fig)
+    target.figure = fig
+    applied++
+  } else {
+    unknown.push(key)
+  }
 }
 if (unknown.length) {
   console.error(`✗ 配图包中有未知题目 id: ${unknown.slice(0, 10).join(', ')}`)
   process.exit(1)
 }
 
-// ── 回写各文件题库段落 ────────────────────────────
+// ── 回写各文件（知识点段 + 题库段整体重建，保持可读格式）──
 for (const mod of all) {
   const filePath = mod.file
   const text = readFileSync(filePath, 'utf8')
-  const cut = text.indexOf('export const questions')
-  const prefix = text.slice(0, cut)
-  const ser = JSON.stringify(mod.questions, null, 2).replace(/"([^"]+)":/g, '$1:')
-  writeFileSync(filePath, prefix + 'export const questions: Question[] = ' + ser + '\n')
+  const head = text.slice(0, text.indexOf('export const knowledgePoints'))
+  const serKp = JSON.stringify(mod.knowledgePoints, null, 2).replace(/"([^"]+)":/g, '$1:')
+  const serQ = JSON.stringify(mod.questions, null, 2).replace(/"([^"]+)":/g, '$1:')
+  writeFileSync(
+    filePath,
+    head +
+      'export const knowledgePoints: KnowledgePoint[] = ' + serKp + '\n\n' +
+      'export const questions: Question[] = ' + serQ + '\n'
+  )
 }
 console.log(`写入 ${applied} 张新图，保留 ${kept} 张已有图`)
 const withFig = all.reduce((s, m) => s + m.questions.filter((q) => q.figure).length, 0)

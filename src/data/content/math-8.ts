@@ -2,1328 +2,1434 @@ import type { KnowledgePoint, Question } from '../../db/types'
 
 export const knowledgePoints: KnowledgePoint[] = [
   {
-    id: 'kp-m8-1',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '三角形',
-    name: '三角形的边角关系',
-    definition:
-      '三角形任意两边之和大于第三边；三角形任意两边之差小于第三边。这是三条线段能否围成三角形的判定依据。',
-    intuition:
-      '两点之间线段最短——从 A 走到 B，直接走线段 AB 一定比绕道 C（走 AC + CB）近，所以 AC + CB > AB。反过来，两边之差就是"绕远多出来的部分"，必然比第三边短。',
-    formulas: ['a + b > c', '|a - b| < c'],
+    id: "kp-m8-1",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "三角形",
+    name: "三角形的边角关系",
+    definition: "三角形任意两边之和大于第三边；三角形任意两边之差小于第三边。这是三条线段能否围成三角形的判定依据。",
+    intuition: "两点之间线段最短——从 A 走到 B，直接走线段 AB 一定比绕道 C（走 AC + CB）近，所以 AC + CB > AB。反过来，两边之差就是\"绕远多出来的部分\"，必然比第三边短。",
+    formulas: [
+      "a + b > c",
+      "|a - b| < c"
+    ],
     examples: [
       {
-        title: '判断三条线段能否组成三角形',
-        problem: '三条线段的长度分别为 3、5、7，它们能组成三角形吗？',
+        title: "判断三条线段能否组成三角形",
+        problem: "三条线段的长度分别为 3、5、7，它们能组成三角形吗？",
         steps: [
-          '只需验证较短两边之和是否大于最长边：3 + 5 = 8',
-          '因为 8 > 7，满足"两边之和大于第三边"',
-          '其余组合（3 + 7 > 5、5 + 7 > 3）自动成立，无需逐一验证',
+          "只需验证较短两边之和是否大于最长边：3 + 5 = 8",
+          "因为 8 > 7，满足\"两边之和大于第三边\"",
+          "其余组合（3 + 7 > 5、5 + 7 > 3）自动成立，无需逐一验证"
         ],
-        answer: '能组成三角形。',
-      },
+        answer: "能组成三角形。"
+      }
     ],
     mistakes: [
-      '误以为要验证所有三组两边之和，其实只需检验较短两边之和大于最长边即可',
-      '使用"两边之差小于第三边"时忘记加绝对值，当 a < b 时算出负数导致判断混乱',
+      "误以为要验证所有三组两边之和，其实只需检验较短两边之和大于最长边即可",
+      "使用\"两边之差小于第三边\"时忘记加绝对值，当 a < b 时算出负数导致判断混乱"
     ],
     prerequisites: [],
-    nexts: ['kp-m8-2'],
+    nexts: [
+      "kp-m8-2"
+    ]
   },
   {
-    id: 'kp-m8-2',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '三角形',
-    name: '三角形的高、中线与角平分线',
-    definition:
-      '从三角形的一个顶点向对边作垂线，顶点和垂足之间的线段叫做三角形的高；连接顶点和对边中点的线段叫做中线；一个内角的平分线与对边相交，顶点到交点之间的线段叫做角平分线。',
-    intuition:
-      '三条线都从顶点出发到对边：高是"垂直高度"（量身高），中线把对边"一分为二"（找中点），角平分线把角"一分为二"（切蛋糕）。注意三角形的角平分线是线段，不是射线。',
+    id: "kp-m8-2",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "三角形",
+    name: "三角形的高、中线与角平分线",
+    definition: "从三角形的一个顶点向对边作垂线，顶点和垂足之间的线段叫做三角形的高；连接顶点和对边中点的线段叫做中线；一个内角的平分线与对边相交，顶点到交点之间的线段叫做角平分线。",
+    intuition: "三条线都从顶点出发到对边：高是\"垂直高度\"（量身高），中线把对边\"一分为二\"（找中点），角平分线把角\"一分为二\"（切蛋糕）。注意三角形的角平分线是线段，不是射线。",
     formulas: [
-      '中线: BD = DC = \\frac{1}{2}BC',
-      '角平分线: \\angle BAD = \\angle CAD = \\frac{1}{2}\\angle BAC',
+      "中线: BD = DC = \\frac{1}{2}BC",
+      "角平分线: \\angle BAD = \\angle CAD = \\frac{1}{2}\\angle BAC"
     ],
     examples: [
       {
-        title: '利用中线求线段长',
-        problem: '在 △ABC 中，AD 是 BC 边上的中线，BC = 10 cm，求 BD 的长。',
+        title: "利用中线求线段长",
+        problem: "在 △ABC 中，AD 是 BC 边上的中线，BC = 10 cm，求 BD 的长。",
         steps: [
-          'AD 是中线，所以 D 是 BC 的中点',
-          'BD = DC = BC ÷ 2',
-          'BD = 10 ÷ 2 = 5 cm',
+          "AD 是中线，所以 D 是 BC 的中点",
+          "BD = DC = BC ÷ 2",
+          "BD = 10 ÷ 2 = 5 cm"
         ],
-        answer: 'BD = 5 cm。',
-      },
+        answer: "BD = 5 cm。"
+      }
     ],
     mistakes: [
-      '把三角形的角平分线与角的平分线（射线）混为一谈——三角形的角平分线是有限长的线段',
-      '钝角三角形的高在三角形外部，画图时误以为高一定在三角形内部',
+      "把三角形的角平分线与角的平分线（射线）混为一谈——三角形的角平分线是有限长的线段",
+      "钝角三角形的高在三角形外部，画图时误以为高一定在三角形内部"
     ],
-    prerequisites: ['kp-m8-1'],
-    nexts: ['kp-m8-3'],
+    prerequisites: [
+      "kp-m8-1"
+    ],
+    nexts: [
+      "kp-m8-3"
+    ]
   },
   {
-    id: 'kp-m8-3',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '三角形',
-    name: '三角形的稳定性',
-    definition:
-      '三角形三边的长度确定之后，三角形的形状和大小就完全确定，这个性质叫做三角形的稳定性。四边形等多边形不具有稳定性。',
-    intuition:
-      '用木条钉一个三角形框架，怎么推都不会变形；而四边形框架一推就歪成平行四边形。因为三边长固定后，三角形只有一种"拼法"。',
+    id: "kp-m8-3",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "三角形",
+    name: "三角形的稳定性",
+    definition: "三角形三边的长度确定之后，三角形的形状和大小就完全确定，这个性质叫做三角形的稳定性。四边形等多边形不具有稳定性。",
+    intuition: "用木条钉一个三角形框架，怎么推都不会变形；而四边形框架一推就歪成平行四边形。因为三边长固定后，三角形只有一种\"拼法\"。",
     formulas: [],
     examples: [
       {
-        title: '稳定性在生活中的应用',
-        problem: '为什么自行车车架、伸缩门中的支撑、建筑屋顶的桁架都做成三角形形状？',
+        title: "稳定性在生活中的应用",
+        problem: "为什么自行车车架、伸缩门中的支撑、建筑屋顶的桁架都做成三角形形状？",
         steps: [
-          '这些结构都需要在受力时保持形状不变',
-          '三角形具有稳定性：三边长度确定后形状无法改变',
-          '四边形容易变形，不能单独承受不规则的力',
+          "这些结构都需要在受力时保持形状不变",
+          "三角形具有稳定性：三边长度确定后形状无法改变",
+          "四边形容易变形，不能单独承受不规则的力"
         ],
-        answer: '利用三角形的稳定性，使结构在受力时不变形。',
-      },
+        answer: "利用三角形的稳定性，使结构在受力时不变形。"
+      }
     ],
     mistakes: [
-      '误以为四边形也有稳定性——四边形容易变形，需要加对角线变成三角形才稳定',
-      '把"稳定性"理解成"不容易断"——稳定性指的是形状不易改变，与材料强度无关',
+      "误以为四边形也有稳定性——四边形容易变形，需要加对角线变成三角形才稳定",
+      "把\"稳定性\"理解成\"不容易断\"——稳定性指的是形状不易改变，与材料强度无关"
     ],
-    prerequisites: ['kp-m8-2'],
-    nexts: ['kp-m8-4'],
+    prerequisites: [
+      "kp-m8-2"
+    ],
+    nexts: [
+      "kp-m8-4"
+    ]
   },
   {
-    id: 'kp-m8-4',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '三角形',
-    name: '三角形的内角和',
-    definition: '三角形三个内角的和等于 180°。这是三角形最基本的角的关系。',
-    intuition:
-      '把三角形的三个角撕下来，可以正好拼成一个平角（180°）。也可以过一个顶点作对边的平行线，利用平行线的同旁内角互补来理解。',
-    formulas: ['\\angle A + \\angle B + \\angle C = 180^{\\circ}'],
-    examples: [
-      {
-        title: '求三角形的第三个角',
-        problem: '在 △ABC 中，∠A = 50°，∠B = 60°，求 ∠C。',
-        steps: [
-          '由三角形内角和定理：∠A + ∠B + ∠C = 180°',
-          '代入已知：50° + 60° + ∠C = 180°',
-          '∠C = 180° − 110° = 70°',
-        ],
-        answer: '∠C = 70°。',
-      },
-    ],
-    mistakes: [
-      '直角三角形中只记住"两个锐角互余"而忘了它只是内角和 180° 的特殊情况',
-      '在复杂图形中找错哪个角是三角形的内角，把外角或其他角混进来加',
-    ],
-    prerequisites: ['kp-m8-3'],
-    nexts: ['kp-m8-5'],
-  },
-  {
-    id: 'kp-m8-5',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '三角形',
-    name: '三角形的外角',
-    definition:
-      '三角形的一边与另一边的延长线组成的角叫做三角形的外角。三角形的一个外角等于与它不相邻的两个内角之和，并且大于任何一个与它不相邻的内角。',
-    intuition:
-      '外角是三角形"伸出去的角"。想象把三角形的一个角"掰开"变成外角，掰开的量恰好是另外两个角加起来的量——所以外角 = 不相邻两内角之和。',
+    id: "kp-m8-4",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "三角形",
+    name: "三角形的内角和",
+    definition: "三角形三个内角的和等于 180°。这是三角形最基本的角的关系。",
+    intuition: "把三角形的三个角撕下来，可以正好拼成一个平角（180°）。也可以过一个顶点作对边的平行线，利用平行线的同旁内角互补来理解。",
     formulas: [
-      '\\angle_{外} = \\angle_{不相邻1} + \\angle_{不相邻2}',
-      '\\angle_{外} > \\angle_{不相邻1}, \\quad \\angle_{外} > \\angle_{不相邻2}',
+      "\\angle A + \\angle B + \\angle C = 180^{\\circ}"
     ],
     examples: [
       {
-        title: '利用外角定理求角',
-        problem: '在 △ABC 中，∠A = 40°，∠B = 70°，求 ∠ACB 的外角（即 BC 延长线与 AC 的夹角）。',
+        title: "求三角形的第三个角",
+        problem: "在 △ABC 中，∠A = 50°，∠B = 60°，求 ∠C。",
         steps: [
-          '∠ACB 的外角等于与它不相邻的两个内角之和',
-          '不相邻的内角是 ∠A 和 ∠B',
-          '外角 = 40° + 70° = 110°',
+          "由三角形内角和定理：∠A + ∠B + ∠C = 180°",
+          "代入已知：50° + 60° + ∠C = 180°",
+          "∠C = 180° − 110° = 70°"
         ],
-        answer: '∠ACB 的外角等于 110°。',
-      },
+        answer: "∠C = 70°。",
+        figure: "<line x1='166' y1='52' x2='90' y2='185' stroke='#1A2332' stroke-width='1.5'/><line x1='166' y1='52' x2='215' y2='185' stroke='#1A2332' stroke-width='1.5'/><line x1='90' y1='185' x2='215' y2='185' stroke='#1A2332' stroke-width='1.5'/><path d='M158.1,65.9 A16,16 0 0 0 171.5,67' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M106,185 A16,16 0 0 0 97.9,171.1' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='172' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='76' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='230' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='170' y='78' font-size='12' fill='#0F766E' text-anchor='middle'>50°</text><text x='114' y='172' font-size='12' fill='#0F766E' text-anchor='middle'>60°</text>"
+      }
     ],
     mistakes: [
-      '误把"相邻的内角"也算进去——外角只等于两个"不相邻"内角之和',
-      '以为每个顶点只有 1 个外角——每个顶点实际有 2 个相等的对顶外角',
+      "直角三角形中只记住\"两个锐角互余\"而忘了它只是内角和 180° 的特殊情况",
+      "在复杂图形中找错哪个角是三角形的内角，把外角或其他角混进来加"
     ],
-    prerequisites: ['kp-m8-4'],
-    nexts: ['kp-m8-6'],
+    prerequisites: [
+      "kp-m8-3"
+    ],
+    nexts: [
+      "kp-m8-5"
+    ]
   },
   {
-    id: 'kp-m8-6',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '三角形',
-    name: '多边形的内角和',
-    definition:
-      'n 边形的内角和等于 (n − 2) × 180°。n 边形从一个顶点出发可以引 (n − 3) 条对角线，把 n 边形分成 (n − 2) 个三角形。',
-    intuition:
-      '从 n 边形的一个顶点出发画对角线，能把 n 边形切成 (n − 2) 个三角形。每个三角形贡献 180°，所以内角和就是 (n − 2) 个 180°。',
+    id: "kp-m8-5",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "三角形",
+    name: "三角形的外角",
+    definition: "三角形的一边与另一边的延长线组成的角叫做三角形的外角。三角形的一个外角等于与它不相邻的两个内角之和，并且大于任何一个与它不相邻的内角。",
+    intuition: "外角是三角形\"伸出去的角\"。想象把三角形的一个角\"掰开\"变成外角，掰开的量恰好是另外两个角加起来的量——所以外角 = 不相邻两内角之和。",
     formulas: [
-      '(n - 2) \\times 180^{\\circ}',
-      '\\text{对角线条数} = \\frac{n(n - 3)}{2}',
+      "\\angle_{外} = \\angle_{不相邻1} + \\angle_{不相邻2}",
+      "\\angle_{外} > \\angle_{不相邻1}, \\quad \\angle_{外} > \\angle_{不相邻2}"
     ],
     examples: [
       {
-        title: '求多边形的内角和',
-        problem: '求十边形的内角和。',
+        title: "利用外角定理求角",
+        problem: "在 △ABC 中，∠A = 40°，∠B = 70°，求 ∠ACB 的外角（即 BC 延长线与 AC 的夹角）。",
         steps: [
-          '十边形的 n = 10',
-          '代入公式：(10 − 2) × 180°',
-          '= 8 × 180° = 1440°',
+          "∠ACB 的外角等于与它不相邻的两个内角之和",
+          "不相邻的内角是 ∠A 和 ∠B",
+          "外角 = 40° + 70° = 110°"
         ],
-        answer: '十边形的内角和是 1440°。',
-      },
+        answer: "∠ACB 的外角等于 110°。",
+        figure: "<line x1='160' y1='48' x2='110' y2='185' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='48' x2='210' y2='185' stroke='#1A2332' stroke-width='1.5'/><line x1='110' y1='185' x2='210' y2='185' stroke='#1A2332' stroke-width='1.5'/><line x1='210' y1='185' x2='285' y2='185' stroke='#1A2332' stroke-width='1.5' stroke-dasharray='4 3'/><path d='M154.5,63 A16,16 0 0 0 165.5,63' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M126,185 A16,16 0 0 0 115.5,170' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M203.8,168.1 A18,18 0 0 1 228,185' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='164' y='38' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='96' y='200' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='210' y='202' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='164' y='72' font-size='12' fill='#0F766E' text-anchor='middle'>40°</text><text x='128' y='174' font-size='12' fill='#0F766E' text-anchor='middle'>70°</text>"
+      }
     ],
     mistakes: [
-      '把公式记成 n × 180°，忘记减去 2 个三角形（应是 n − 2）',
-      '求"每个内角的度数"（正多边形）时只求了内角和，忘记再除以 n',
+      "误把\"相邻的内角\"也算进去——外角只等于两个\"不相邻\"内角之和",
+      "以为每个顶点只有 1 个外角——每个顶点实际有 2 个相等的对顶外角"
     ],
-    prerequisites: ['kp-m8-5'],
-    nexts: ['kp-m8-7'],
+    prerequisites: [
+      "kp-m8-4"
+    ],
+    nexts: [
+      "kp-m8-6"
+    ]
   },
   {
-    id: 'kp-m8-7',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '全等三角形',
-    name: '全等三角形及其性质',
-    definition:
-      '能够完全重合的两个三角形叫做全等三角形。全等三角形的对应边相等，对应角相等。重合的顶点叫做对应顶点，重合的边叫做对应边，重合的角叫做对应角。',
-    intuition:
-      '全等就是"一模一样、能完全叠在一起"。像用同一个模子印出的两块饼干——大小形状完全相同。写全等符号时，对应顶点的字母顺序必须一致。',
+    id: "kp-m8-6",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "三角形",
+    name: "多边形的内角和",
+    definition: "n 边形的内角和等于 (n − 2) × 180°。n 边形从一个顶点出发可以引 (n − 3) 条对角线，把 n 边形分成 (n − 2) 个三角形。",
+    intuition: "从 n 边形的一个顶点出发画对角线，能把 n 边形切成 (n − 2) 个三角形。每个三角形贡献 180°，所以内角和就是 (n − 2) 个 180°。",
     formulas: [
-      '\\triangle ABC \\cong \\triangle DEF \\Rightarrow AB = DE, BC = EF, AC = DF',
-      '\\angle A = \\angle D, \\angle B = \\angle E, \\angle C = \\angle F',
+      "(n - 2) \\times 180^{\\circ}",
+      "\\text{对角线条数} = \\frac{n(n - 3)}{2}"
     ],
     examples: [
       {
-        title: '找对应边和对应角',
-        problem: '已知 △ABC ≌ △DEF，AB = 6 cm，∠A = 45°，求 DE 的长和 ∠D 的度数。',
+        title: "求多边形的内角和",
+        problem: "求十边形的内角和。",
         steps: [
-          '由 △ABC ≌ △DEF，对应顶点为 A↔D、B↔E、C↔F',
-          '对应边相等：DE = AB = 6 cm',
-          '对应角相等：∠D = ∠A = 45°',
+          "十边形的 n = 10",
+          "代入公式：(10 − 2) × 180°",
+          "= 8 × 180° = 1440°"
         ],
-        answer: 'DE = 6 cm，∠D = 45°。',
-      },
+        answer: "十边形的内角和是 1440°。",
+        figure: "<line x1='160' y1='40' x2='202.3' y2='53.8' stroke='#1A2332' stroke-width='1.5'/><line x1='202.3' y1='53.8' x2='228.5' y2='89.8' stroke='#1A2332' stroke-width='1.5'/><line x1='228.5' y1='89.8' x2='228.5' y2='134.2' stroke='#1A2332' stroke-width='1.5'/><line x1='228.5' y1='134.2' x2='202.3' y2='170.2' stroke='#1A2332' stroke-width='1.5'/><line x1='202.3' y1='170.2' x2='160' y2='184' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='184' x2='117.7' y2='170.2' stroke='#1A2332' stroke-width='1.5'/><line x1='117.7' y1='170.2' x2='91.5' y2='134.2' stroke='#1A2332' stroke-width='1.5'/><line x1='91.5' y1='134.2' x2='91.5' y2='89.8' stroke='#1A2332' stroke-width='1.5'/><line x1='91.5' y1='89.8' x2='117.7' y2='53.8' stroke='#1A2332' stroke-width='1.5'/><line x1='117.7' y1='53.8' x2='160' y2='40' stroke='#1A2332' stroke-width='1.5'/><text x='160' y='122' font-size='12' fill='#0F766E' text-anchor='middle'>十边形</text>"
+      }
     ],
     mistakes: [
-      '写全等关系时对应顶点字母顺序不匹配，如写成 △ABC ≌ △EDF，导致对应边找错',
-      '只记住"对应边相等"而忽略"对应角也相等"，在求角时无从下手',
+      "把公式记成 n × 180°，忘记减去 2 个三角形（应是 n − 2）",
+      "求\"每个内角的度数\"（正多边形）时只求了内角和，忘记再除以 n"
+    ],
+    prerequisites: [
+      "kp-m8-5"
+    ],
+    nexts: [
+      "kp-m8-7"
+    ]
+  },
+  {
+    id: "kp-m8-7",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "全等三角形",
+    name: "全等三角形及其性质",
+    definition: "能够完全重合的两个三角形叫做全等三角形。全等三角形的对应边相等，对应角相等。重合的顶点叫做对应顶点，重合的边叫做对应边，重合的角叫做对应角。",
+    intuition: "全等就是\"一模一样、能完全叠在一起\"。像用同一个模子印出的两块饼干——大小形状完全相同。写全等符号时，对应顶点的字母顺序必须一致。",
+    formulas: [
+      "\\triangle ABC \\cong \\triangle DEF \\Rightarrow AB = DE, BC = EF, AC = DF",
+      "\\angle A = \\angle D, \\angle B = \\angle E, \\angle C = \\angle F"
+    ],
+    examples: [
+      {
+        title: "找对应边和对应角",
+        problem: "已知 △ABC ≌ △DEF，AB = 6 cm，∠A = 45°，求 DE 的长和 ∠D 的度数。",
+        steps: [
+          "由 △ABC ≌ △DEF，对应顶点为 A↔D、B↔E、C↔F",
+          "对应边相等：DE = AB = 6 cm",
+          "对应角相等：∠D = ∠A = 45°"
+        ],
+        answer: "DE = 6 cm，∠D = 45°。",
+        figure: "<line x1='60' y1='70' x2='40' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='60' y1='70' x2='140' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='40' y1='180' x2='140' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='210' y1='70' x2='190' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='210' y1='70' x2='290' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='190' y1='180' x2='290' y2='180' stroke='#1A2332' stroke-width='1.5'/><path d='M56.8,87.7 A18,18 0 0 0 70.6,84.6' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='48' y='60' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='28' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='152' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='198' y='60' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='178' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>E</text><text x='302' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>F</text><text x='30' y='118' font-size='12' fill='#0F766E' text-anchor='middle'>6</text><text x='88' y='96' font-size='12' fill='#0F766E' text-anchor='middle'>45°</text>"
+      }
+    ],
+    mistakes: [
+      "写全等关系时对应顶点字母顺序不匹配，如写成 △ABC ≌ △EDF，导致对应边找错",
+      "只记住\"对应边相等\"而忽略\"对应角也相等\"，在求角时无从下手"
     ],
     prerequisites: [],
-    nexts: ['kp-m8-8'],
+    nexts: [
+      "kp-m8-8"
+    ]
   },
   {
-    id: 'kp-m8-8',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '全等三角形',
-    name: '边边边判定（SSS）',
-    definition: '三边分别相等的两个三角形全等，简写成"边边边"或"SSS"。',
-    intuition:
-      '三条边的长度都定了，三角形的形状就唯一确定（稳定性），所以两个三边对应相等的三角形必然完全重合。这是三角形稳定性的直接推论。',
-    formulas: ['AB = A\'B\', \\ BC = B\'C\', \\ AC = A\'C\' \\Rightarrow \\triangle ABC \\cong \\triangle A\'B\'C\''],
-    examples: [
-      {
-        title: '用 SSS 证明全等',
-        problem: '如图，点 B、E、C、F 在一条直线上，AB = DE，AC = DF，BE = CF。求证 △ABC ≌ △DEF。',
-        steps: [
-          '由 BE = CF，两边同时加 EC，得 BE + EC = CF + EC，即 BC = EF',
-          '在 △ABC 和 △DEF 中：AB = DE，AC = DF，BC = EF',
-          '由 SSS 得 △ABC ≌ △DEF',
-        ],
-        answer: '△ABC ≌ △DEF（SSS）。',
-      },
-    ],
-    mistakes: [
-      '用 SSS 时没有把边对应好，把两个三角形的边随意配对导致条件不成立',
-      '公共边、公共角、对顶角等隐含条件没有找出来，导致缺少一组边相等',
-    ],
-    prerequisites: ['kp-m8-7'],
-    nexts: ['kp-m8-9'],
-  },
-  {
-    id: 'kp-m8-9',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '全等三角形',
-    name: '边角边判定（SAS）',
-    definition:
-      '两边和它们的夹角分别相等的两个三角形全等，简写成"边角边"或"SAS"。注意必须是两边的"夹角"，不能是任意一角。',
-    intuition:
-      '两根木条的长度定了，它们之间的夹角也定了，那么第三条边就被"锁死"了——三角形形状唯一确定。关键是角必须夹在两边中间。',
+    id: "kp-m8-8",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "全等三角形",
+    name: "边边边判定（SSS）",
+    definition: "三边分别相等的两个三角形全等，简写成\"边边边\"或\"SSS\"。",
+    intuition: "三条边的长度都定了，三角形的形状就唯一确定（稳定性），所以两个三边对应相等的三角形必然完全重合。这是三角形稳定性的直接推论。",
     formulas: [
-      'AB = A\'B\', \\ \\angle B = \\angle B\', \\ BC = B\'C\' \\Rightarrow \\triangle ABC \\cong \\triangle A\'B\'C\'',
+      "AB = A'B', \\ BC = B'C', \\ AC = A'C' \\Rightarrow \\triangle ABC \\cong \\triangle A'B'C'"
     ],
     examples: [
       {
-        title: '用 SAS 证明全等',
-        problem: '已知 AB = AD，∠BAC = ∠DAC，AC 是公共边。求证 △ABC ≌ △ADC。',
+        title: "用 SSS 证明全等",
+        problem: "如图，点 B、E、C、F 在一条直线上，AB = DE，AC = DF，BE = CF。求证 △ABC ≌ △DEF。",
         steps: [
-          '在 △ABC 和 △ADC 中，列出三组条件',
-          'AB = AD（已知），∠BAC = ∠DAC（已知），AC = AC（公共边）',
-          '两边及其夹角对应相等，由 SAS 得 △ABC ≌ △ADC',
+          "由 BE = CF，两边同时加 EC，得 BE + EC = CF + EC，即 BC = EF",
+          "在 △ABC 和 △DEF 中：AB = DE，AC = DF，BC = EF",
+          "由 SSS 得 △ABC ≌ △DEF"
         ],
-        answer: '△ABC ≌ △ADC（SAS）。',
-      },
+        answer: "△ABC ≌ △DEF（SSS）。",
+        figure: "<line x1='40' y1='180' x2='270' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='100' y1='70' x2='60' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='100' y1='70' x2='180' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='70' x2='120' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='70' x2='240' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='84.2' y1='126.5' x2='75.8' y2='123.5' stroke='#1A2332' stroke-width='1.5'/><line x1='144.2' y1='126.5' x2='135.8' y2='123.5' stroke='#1A2332' stroke-width='1.5'/><line x1='141.8' y1='119.8' x2='134.5' y2='125.1' stroke='#1A2332' stroke-width='1.5'/><line x1='145.5' y1='124.9' x2='138.2' y2='130.2' stroke='#1A2332' stroke-width='1.5'/><line x1='201.8' y1='119.8' x2='194.5' y2='125.1' stroke='#1A2332' stroke-width='1.5'/><line x1='205.5' y1='124.9' x2='198.2' y2='130.2' stroke='#1A2332' stroke-width='1.5'/><line x1='90' y1='175.5' x2='90' y2='184.5' stroke='#1A2332' stroke-width='1.5'/><line x1='210' y1='175.5' x2='210' y2='184.5' stroke='#1A2332' stroke-width='1.5'/><text x='100' y='58' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='160' y='58' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='48' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='116' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>E</text><text x='184' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='252' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>F</text>"
+      }
     ],
     mistakes: [
-      '把"边边角"（SSA）误当成 SAS——两边和其中一边的对角相等不能判定全等',
-      '找夹角时认错角，比如用 ∠A 而不是 AB 与 BC 的夹角 ∠B',
+      "用 SSS 时没有把边对应好，把两个三角形的边随意配对导致条件不成立",
+      "公共边、公共角、对顶角等隐含条件没有找出来，导致缺少一组边相等"
     ],
-    prerequisites: ['kp-m8-8'],
-    nexts: ['kp-m8-10'],
+    prerequisites: [
+      "kp-m8-7"
+    ],
+    nexts: [
+      "kp-m8-9"
+    ],
+    figure: "<path d='M50,55 L30,160 L110,160 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M210,55 L190,160 L270,160 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='42' y='48' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='22' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='118' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='202' y='48' font-size='12' fill='#1A2332' text-anchor='middle'>A'</text>\n<text x='182' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>B'</text>\n<text x='278' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>C'</text>\n<text x='160' y='28' font-size='12' fill='#0F766E' text-anchor='middle'>AB=A'B', BC=B'C', AC=A'C'</text>\n<text x='160' y='192' font-size='12' fill='#0F766E' text-anchor='middle'>△ABC≌△A'B'C'（SSS）</text>\n<line x1='43.4' y1='108.2' x2='36.6' y2='106.8' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='203.4' y1='108.2' x2='196.6' y2='106.8' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='68.4' y1='156.5' x2='68.4' y2='163.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='71.6' y1='156.5' x2='71.6' y2='163.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='228.4' y1='156.5' x2='228.4' y2='163.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='231.6' y1='156.5' x2='231.6' y2='163.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='81.5' y1='103' x2='75.4' y2='106.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='83' y1='105.8' x2='77' y2='109.2' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='84.6' y1='108.5' x2='78.5' y2='112' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='241.5' y1='103' x2='235.4' y2='106.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='243' y1='105.8' x2='237' y2='109.2' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='244.6' y1='108.5' x2='238.5' y2='112' stroke='#1A2332' stroke-width='1.5' fill='none'/>"
   },
   {
-    id: 'kp-m8-10',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '全等三角形',
-    name: '角边角与角角边判定（ASA 与 AAS）',
-    definition:
-      '两角和它们的夹边分别相等的两个三角形全等（角边角，ASA）；两角和其中一个角的对边分别相等的两个三角形全等（角角边，AAS）。',
-    intuition:
-      '两个角定了，第三个角也就定了（内角和 180°），所以三角形的形状已经确定。再加上一条对应边，大小也确定了——全等。ASA 和 AAS 本质一样，只是给的边位置不同。',
+    id: "kp-m8-9",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "全等三角形",
+    name: "边角边判定（SAS）",
+    definition: "两边和它们的夹角分别相等的两个三角形全等，简写成\"边角边\"或\"SAS\"。注意必须是两边的\"夹角\"，不能是任意一角。",
+    intuition: "两根木条的长度定了，它们之间的夹角也定了，那么第三条边就被\"锁死\"了——三角形形状唯一确定。关键是角必须夹在两边中间。",
     formulas: [
-      '\\angle A = \\angle A\', \\ AB = A\'B\', \\ \\angle B = \\angle B\' \\Rightarrow \\triangle ABC \\cong \\triangle A\'B\'C\' \\ (ASA)',
-      '\\angle A = \\angle A\', \\ \\angle B = \\angle B\', \\ BC = B\'C\' \\Rightarrow \\triangle ABC \\cong \\triangle A\'B\'C\' \\ (AAS)',
+      "AB = A'B', \\ \\angle B = \\angle B', \\ BC = B'C' \\Rightarrow \\triangle ABC \\cong \\triangle A'B'C'"
     ],
     examples: [
       {
-        title: '用 ASA 证明全等',
-        problem: '已知 ∠1 = ∠2，AB = AC，∠B = ∠C。求证 △ABD ≌ △ACE。',
+        title: "用 SAS 证明全等",
+        problem: "已知 AB = AD，∠BAC = ∠DAC，AC 是公共边。求证 △ABC ≌ △ADC。",
         steps: [
-          '在 △ABD 和 △ACE 中列出条件',
-          '∠B = ∠C（已知），AB = AC（已知），∠BAD = ∠CAE（已知，即 ∠1 = ∠2）',
-          '两角及其夹边对应相等，由 ASA 得 △ABD ≌ △ACE',
+          "在 △ABC 和 △ADC 中，列出三组条件",
+          "AB = AD（已知），∠BAC = ∠DAC（已知），AC = AC（公共边）",
+          "两边及其夹角对应相等，由 SAS 得 △ABC ≌ △ADC"
         ],
-        answer: '△ABD ≌ △ACE（ASA）。',
-      },
+        answer: "△ABC ≌ △ADC（SAS）。",
+        figure: "<line x1='160' y1='50' x2='70' y2='155' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='50' x2='250' y2='155' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='50' x2='160' y2='185' stroke='#1A2332' stroke-width='1.5'/><line x1='70' y1='155' x2='160' y2='185' stroke='#1A2332' stroke-width='1.5'/><line x1='250' y1='155' x2='160' y2='185' stroke='#1A2332' stroke-width='1.5'/><line x1='118.4' y1='105.4' x2='111.6' y2='99.6' stroke='#1A2332' stroke-width='1.5'/><line x1='208.4' y1='99.6' x2='201.6' y2='105.4' stroke='#1A2332' stroke-width='1.5'/><path d='M148.3,63.7 A18,18 0 0 0 160,68' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M160,68 A18,18 0 0 0 171.7,63.7' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='56' y='162' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='264' y='162' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='160' y='202' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>"
+      }
     ],
     mistakes: [
-      '用 ASA 时边不是两角的夹边，却当成 ASA 使用（此时应使用 AAS）',
-      '以为 AAA（三角分别相等）能判定全等——AAA 只能判定相似，不能判定全等',
+      "把\"边边角\"（SSA）误当成 SAS——两边和其中一边的对角相等不能判定全等",
+      "找夹角时认错角，比如用 ∠A 而不是 AB 与 BC 的夹角 ∠B"
     ],
-    prerequisites: ['kp-m8-9'],
-    nexts: ['kp-m8-11'],
+    prerequisites: [
+      "kp-m8-8"
+    ],
+    nexts: [
+      "kp-m8-10"
+    ],
+    figure: "<path d='M55,55 L35,160 L115,160 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M215,55 L195,160 L275,160 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='47' y='48' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='27' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='123' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='207' y='48' font-size='12' fill='#1A2332' text-anchor='middle'>A'</text>\n<text x='187' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>B'</text>\n<text x='283' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>C'</text>\n<text x='160' y='28' font-size='12' fill='#0F766E' text-anchor='middle'>AB=A'B', ∠B=∠B', BC=B'C'</text>\n<text x='160' y='192' font-size='12' fill='#0F766E' text-anchor='middle'>△ABC≌△A'B'C'（SAS）</text>\n<line x1='48.4' y1='108.2' x2='41.6' y2='106.8' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='208.4' y1='108.2' x2='201.6' y2='106.8' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='73.4' y1='156.5' x2='73.4' y2='163.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='76.6' y1='156.5' x2='76.6' y2='163.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='233.4' y1='156.5' x2='233.4' y2='163.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='236.6' y1='156.5' x2='236.6' y2='163.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M38,144.3 A16,16 0 0,1 51,160' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='45' y1='151.7' x2='49.6' y2='147.9' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M198,144.3 A16,16 0 0,1 211,160' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='205' y1='151.7' x2='209.6' y2='147.9' stroke='#1A2332' stroke-width='1.2' fill='none'/>"
   },
   {
-    id: 'kp-m8-11',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '全等三角形',
-    name: '斜边直角边判定（HL）',
-    definition:
-      '斜边和一条直角边分别相等的两个直角三角形全等，简写成"斜边、直角边"或"HL"。这是直角三角形特有的判定方法。',
-    intuition:
-      '直角三角形中，斜边和一条直角边定了，由勾股定理第三条边也就定了——三边全定，自然全等。HL 其实是 SSS 在直角三角形中的"快捷方式"。',
+    id: "kp-m8-10",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "全等三角形",
+    name: "角边角与角角边判定（ASA 与 AAS）",
+    definition: "两角和它们的夹边分别相等的两个三角形全等（角边角，ASA）；两角和其中一个角的对边分别相等的两个三角形全等（角角边，AAS）。",
+    intuition: "两个角定了，第三个角也就定了（内角和 180°），所以三角形的形状已经确定。再加上一条对应边，大小也确定了——全等。ASA 和 AAS 本质一样，只是给的边位置不同。",
     formulas: [
-      '\\text{Rt}\\triangle ABC \\cong \\text{Rt}\\triangle A\'B\'C\' \\ (HL): \\ AB = A\'B\', \\ BC = B\'C\'',
+      "\\angle A = \\angle A', \\ AB = A'B', \\ \\angle B = \\angle B' \\Rightarrow \\triangle ABC \\cong \\triangle A'B'C' \\ (ASA)",
+      "\\angle A = \\angle A', \\ \\angle B = \\angle B', \\ BC = B'C' \\Rightarrow \\triangle ABC \\cong \\triangle A'B'C' \\ (AAS)"
     ],
     examples: [
       {
-        title: '用 HL 证明直角三角形全等',
-        problem: '在 Rt△ABC 和 Rt△DEF 中，∠C = ∠F = 90°，AB = DE，AC = DF。求证 △ABC ≌ △DEF。',
+        title: "用 ASA 证明全等",
+        problem: "已知 ∠1 = ∠2，AB = AC，∠B = ∠C。求证 △ABD ≌ △ACE。",
         steps: [
-          '两个三角形都是直角三角形（∠C = ∠F = 90°）',
-          '斜边 AB = DE，直角边 AC = DF',
-          '由 HL 得 Rt△ABC ≌ Rt△DEF',
+          "在 △ABD 和 △ACE 中列出条件",
+          "∠B = ∠C（已知），AB = AC（已知），∠BAD = ∠CAE（已知，即 ∠1 = ∠2）",
+          "两角及其夹边对应相等，由 ASA 得 △ABD ≌ △ACE"
         ],
-        answer: 'Rt△ABC ≌ Rt△DEF（HL）。',
-      },
+        answer: "△ABD ≌ △ACE（ASA）。",
+        figure: "<line x1='160' y1='50' x2='70' y2='175' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='50' x2='250' y2='175' stroke='#1A2332' stroke-width='1.5'/><line x1='70' y1='175' x2='250' y2='175' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='50' x2='110' y2='175' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='50' x2='210' y2='175' stroke='#1A2332' stroke-width='1.5'/><line x1='118.7' y1='115.1' x2='111.3' y2='109.9' stroke='#1A2332' stroke-width='1.5'/><line x1='208.7' y1='109.9' x2='201.3' y2='115.1' stroke='#1A2332' stroke-width='1.5'/><path d='M149.5,64.6 A18,18 0 0 0 153.3,66.7' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M166.7,66.7 A18,18 0 0 0 170.5,64.6' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M86,175 A16,16 0 0 0 79.3,162' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M240.7,162 A16,16 0 0 0 234,175' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='58' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='262' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='106' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>E</text><text x='214' y='192' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='132' y='86' font-size='12' fill='#0F766E' text-anchor='middle'>1</text><text x='188' y='86' font-size='12' fill='#0F766E' text-anchor='middle'>2</text>"
+      }
     ],
     mistakes: [
-      '对非直角三角形使用 HL——HL 只适用于直角三角形',
-      '把直角边与斜边弄混，比如用两条直角边当成"斜边和直角边"（那其实是 SAS）',
+      "用 ASA 时边不是两角的夹边，却当成 ASA 使用（此时应使用 AAS）",
+      "以为 AAA（三角分别相等）能判定全等——AAA 只能判定相似，不能判定全等"
     ],
-    prerequisites: ['kp-m8-10'],
-    nexts: ['kp-m8-12'],
+    prerequisites: [
+      "kp-m8-9"
+    ],
+    nexts: [
+      "kp-m8-11"
+    ]
   },
   {
-    id: 'kp-m8-12',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '全等三角形',
-    name: '角平分线的性质',
-    definition:
-      '角平分线上的点到角两边的距离相等；反过来，到角两边距离相等的点在角的平分线上。这两句话合起来是角平分线的性质定理和判定定理。',
-    intuition:
-      '角平分线是角的"对称轴"。站在平分线上任一点，到两条边的"垂直距离"必然一样——就像站在两条路的正中间，离每条路一样远。',
+    id: "kp-m8-11",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "全等三角形",
+    name: "斜边直角边判定（HL）",
+    definition: "斜边和一条直角边分别相等的两个直角三角形全等，简写成\"斜边、直角边\"或\"HL\"。这是直角三角形特有的判定方法。",
+    intuition: "直角三角形中，斜边和一条直角边定了，由勾股定理第三条边也就定了——三边全定，自然全等。HL 其实是 SSS 在直角三角形中的\"快捷方式\"。",
     formulas: [
-      'P \\in \\text{角平分线} \\Leftrightarrow d(P, \\text{边}_1) = d(P, \\text{边}_2)',
+      "\\text{Rt}\\triangle ABC \\cong \\text{Rt}\\triangle A'B'C' \\ (HL): \\ AB = A'B', \\ BC = B'C'"
     ],
     examples: [
       {
-        title: '利用角平分线性质求距离',
-        problem: 'OC 是 ∠AOB 的平分线，点 P 在 OC 上，PD ⊥ OA 于 D，PE ⊥ OB 于 E，PD = 3 cm。求 PE。',
+        title: "用 HL 证明直角三角形全等",
+        problem: "在 Rt△ABC 和 Rt△DEF 中，∠C = ∠F = 90°，AB = DE，AC = DF。求证 △ABC ≌ △DEF。",
         steps: [
-          'P 在 ∠AOB 的平分线 OC 上',
-          'PD ⊥ OA，PE ⊥ OB，即 PD、PE 是 P 到两边的距离',
-          '由角平分线性质，PE = PD = 3 cm',
+          "两个三角形都是直角三角形（∠C = ∠F = 90°）",
+          "斜边 AB = DE，直角边 AC = DF",
+          "由 HL 得 Rt△ABC ≌ Rt△DEF"
         ],
-        answer: 'PE = 3 cm。',
-      },
+        answer: "Rt△ABC ≌ Rt△DEF（HL）。",
+        figure: "<line x1='70' y1='70' x2='70' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='70' y1='180' x2='155' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='70' y1='70' x2='155' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='205' y1='70' x2='205' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='205' y1='180' x2='290' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='205' y1='70' x2='290' y2='180' stroke='#1A2332' stroke-width='1.5'/><path d='M70,170 L80,170 L80,180' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M205,170 L215,170 L215,180' stroke='#1A2332' stroke-width='1.2' fill='none'/><line x1='116.1' y1='122.2' x2='108.9' y2='127.8' stroke='#1A2332' stroke-width='1.5'/><line x1='251.1' y1='122.2' x2='243.9' y2='127.8' stroke='#1A2332' stroke-width='1.5'/><line x1='74.5' y1='121.8' x2='65.5' y2='121.8' stroke='#1A2332' stroke-width='1.5'/><line x1='74.5' y1='128.2' x2='65.5' y2='128.2' stroke='#1A2332' stroke-width='1.5'/><line x1='209.5' y1='121.8' x2='200.5' y2='121.8' stroke='#1A2332' stroke-width='1.5'/><line x1='209.5' y1='128.2' x2='200.5' y2='128.2' stroke='#1A2332' stroke-width='1.5'/><text x='58' y='62' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='168' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='56' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='193' y='62' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='302' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>E</text><text x='191' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>F</text>"
+      }
     ],
     mistakes: [
-      '把"到角两边的距离"理解成到角的顶点或到角平分线的距离——必须是到两边的垂直距离',
-      '混淆性质定理和判定定理的方向：性质是"点在线上→距离相等"，判定是"距离相等→点在线上"',
+      "对非直角三角形使用 HL——HL 只适用于直角三角形",
+      "把直角边与斜边弄混，比如用两条直角边当成\"斜边和直角边\"（那其实是 SAS）"
     ],
-    prerequisites: ['kp-m8-11'],
-    nexts: ['kp-m8-13'],
+    prerequisites: [
+      "kp-m8-10"
+    ],
+    nexts: [
+      "kp-m8-12"
+    ],
+    figure: "<path d='M50,60 L50,160 L130,160 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M210,60 L210,160 L290,160 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M50,150 L60,150 L60,160' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M210,150 L220,150 L220,160' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='42' y='52' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='38' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='138' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='202' y='52' font-size='12' fill='#1A2332' text-anchor='middle'>A'</text>\n<text x='198' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>B'</text>\n<text x='298' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>C'</text>\n<text x='160' y='28' font-size='12' fill='#0F766E' text-anchor='middle'>Rt△: AC=A'C', BC=B'C'</text>\n<text x='160' y='192' font-size='12' fill='#0F766E' text-anchor='middle'>△ABC≌△A'B'C'（HL）</text>\n<line x1='92.7' y1='107.8' x2='87.3' y2='112.2' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='252.7' y1='107.8' x2='247.3' y2='112.2' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='88.4' y1='156.5' x2='88.4' y2='163.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='91.6' y1='156.5' x2='91.6' y2='163.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='248.4' y1='156.5' x2='248.4' y2='163.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='251.6' y1='156.5' x2='251.6' y2='163.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>"
   },
   {
-    id: 'kp-m8-13',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '轴对称',
-    name: '轴对称及其性质',
-    definition:
-      '把一个图形沿某条直线折叠，如果它能够与另一个图形完全重合，那么就说这两个图形关于这条直线对称（成轴对称），这条直线叫做对称轴。成轴对称的两个图形全等；对应点的连线被对称轴垂直平分。',
-    intuition:
-      '轴对称就是"照镜子"：沿对称轴对折，左右完全重合。关键性质是对应点的连线被对称轴垂直且平分——镜子里的你和你到镜子的距离一样。',
+    id: "kp-m8-12",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "全等三角形",
+    name: "角平分线的性质",
+    definition: "角平分线上的点到角两边的距离相等；反过来，到角两边距离相等的点在角的平分线上。这两句话合起来是角平分线的性质定理和判定定理。",
+    intuition: "角平分线是角的\"对称轴\"。站在平分线上任一点，到两条边的\"垂直距离\"必然一样——就像站在两条路的正中间，离每条路一样远。",
     formulas: [
-      '\\text{对应点连线} \\perp \\text{对称轴}，\\text{且被对称轴平分}',
+      "P \\in \\text{角平分线} \\Leftrightarrow d(P, \\text{边}_1) = d(P, \\text{边}_2)"
     ],
     examples: [
       {
-        title: '找对应点与对称轴',
-        problem: '点 A 与点 A\' 关于直线 l 对称，AA\' 与 l 交于点 O，AA\' = 8 cm。求 AO 的长。',
+        title: "利用角平分线性质求距离",
+        problem: "OC 是 ∠AOB 的平分线，点 P 在 OC 上，PD ⊥ OA 于 D，PE ⊥ OB 于 E，PD = 3 cm。求 PE。",
         steps: [
-          '由轴对称性质，对称轴 l 垂直平分 AA\'',
-          'O 是 AA\' 与 l 的交点，所以 O 是 AA\' 的中点',
-          'AO = AA\' ÷ 2 = 8 ÷ 2 = 4 cm',
+          "P 在 ∠AOB 的平分线 OC 上",
+          "PD ⊥ OA，PE ⊥ OB，即 PD、PE 是 P 到两边的距离",
+          "由角平分线性质，PE = PD = 3 cm"
         ],
-        answer: 'AO = 4 cm。',
-      },
+        answer: "PE = 3 cm。",
+        figure: "<line x1='160' y1='192' x2='60.3' y2='145.5' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='192' x2='259.7' y2='145.5' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='192' x2='160' y2='72' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='120' x2='132.4' y2='179.1' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='120' x2='187.6' y2='179.1' stroke='#1A2332' stroke-width='1.5'/><path d='M141.5,183.4 L145.7,174.3 L136.6,170.1' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M178.5,183.4 L174.3,174.3 L183.4,170.1' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M143.7,184.4 A18,18 0 0 1 160,174' stroke='#1A2332' stroke-width='1.2' fill='none'/><path d='M160,174 A18,18 0 0 1 176.3,184.4' stroke='#1A2332' stroke-width='1.2' fill='none'/><circle cx='160' cy='192' r='2.5' fill='#1A2332'/><circle cx='160' cy='120' r='2.5' fill='#1A2332'/><text x='148' y='208' font-size='12' fill='#1A2332' text-anchor='middle'>O</text><text x='48.3' y='145.5' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='271.7' y='145.5' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='170' y='64' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='172' y='124' font-size='12' fill='#1A2332' text-anchor='middle'>P</text><text x='118.4' y='191.1' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='199.6' y='191.1' font-size='12' fill='#1A2332' text-anchor='middle'>E</text><text x='130.2' y='149.6' font-size='12' fill='#0F766E' text-anchor='middle'>3</text>"
+      }
     ],
     mistakes: [
-      '以为成轴对称的两个图形只是"形状相同"——它们不仅全等，还必须沿某条直线折叠后重合',
-      '忽略"对应点连线被对称轴垂直平分"中的"垂直"，只记住平分',
+      "把\"到角两边的距离\"理解成到角的顶点或到角平分线的距离——必须是到两边的垂直距离",
+      "混淆性质定理和判定定理的方向：性质是\"点在线上→距离相等\"，判定是\"距离相等→点在线上\""
+    ],
+    prerequisites: [
+      "kp-m8-11"
+    ],
+    nexts: [
+      "kp-m8-13"
+    ],
+    figure: "<line x1='60' y1='160' x2='280' y2='160' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='160' x2='190.8' y2='29.2' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='60' y1='160' x2='221.7' y2='93' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='184.7' y1='108.3' x2='184.7' y2='160' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/>\n<line x1='184.7' y1='108.3' x2='148.2' y2='71.8' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/>\n<path d='M184.7,150 L174.7,150 L174.7,160' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M154.6,78.2 L160.9,71.8 L154.6,65.4' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<circle cx='184.7' cy='108.3' r='2.2' fill='#1A2332' stroke='none'/>\n<path d='M82,160 A22,22 0 0,0 80.3,151.6' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<path d='M80.3,151.6 A22,22 0 0,0 75.6,144.4' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='78.6' y1='156.3' x2='84.5' y2='155.1' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='75.8' y1='149.4' x2='80.8' y2='146.1' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='48' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>O</text>\n<text x='288' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='196' y='24' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='232' y='88' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='192' y='102' font-size='12' fill='#1A2332' text-anchor='middle'>P</text>\n<text x='192' y='176' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='136' y='64' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<text x='238' y='148' font-size='12' fill='#0F766E' text-anchor='middle'>PD=PE</text>\n<line x1='188.2' y1='134.2' x2='181.2' y2='134.2' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='164' y1='92.5' x2='168.9' y2='87.6' stroke='#1A2332' stroke-width='1.5' fill='none'/>"
+  },
+  {
+    id: "kp-m8-13",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "轴对称",
+    name: "轴对称及其性质",
+    definition: "把一个图形沿某条直线折叠，如果它能够与另一个图形完全重合，那么就说这两个图形关于这条直线对称（成轴对称），这条直线叫做对称轴。成轴对称的两个图形全等；对应点的连线被对称轴垂直平分。",
+    intuition: "轴对称就是\"照镜子\"：沿对称轴对折，左右完全重合。关键性质是对应点的连线被对称轴垂直且平分——镜子里的你和你到镜子的距离一样。",
+    formulas: [
+      "\\text{对应点连线} \\perp \\text{对称轴}，\\text{且被对称轴平分}"
+    ],
+    examples: [
+      {
+        title: "找对应点与对称轴",
+        problem: "点 A 与点 A' 关于直线 l 对称，AA' 与 l 交于点 O，AA' = 8 cm。求 AO 的长。",
+        steps: [
+          "由轴对称性质，对称轴 l 垂直平分 AA'",
+          "O 是 AA' 与 l 的交点，所以 O 是 AA' 的中点",
+          "AO = AA' ÷ 2 = 8 ÷ 2 = 4 cm"
+        ],
+        answer: "AO = 4 cm。"
+      }
+    ],
+    mistakes: [
+      "以为成轴对称的两个图形只是\"形状相同\"——它们不仅全等，还必须沿某条直线折叠后重合",
+      "忽略\"对应点连线被对称轴垂直平分\"中的\"垂直\"，只记住平分"
     ],
     prerequisites: [],
-    nexts: ['kp-m8-14'],
+    nexts: [
+      "kp-m8-14"
+    ],
+    figure: "<line x1='170' y1='35' x2='170' y2='185' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/>\n<path d='M80,60 L55,150 L115,150 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M260,60 L285,150 L225,150 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='80' y1='60' x2='260' y2='60' stroke='#1A2332' stroke-width='1.5' fill='none' stroke-dasharray='4 3'/>\n<path d='M170,51 L179,51 L179,60' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='72' y='52' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='47' y='162' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='118' y='162' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='268' y='52' font-size='12' fill='#1A2332' text-anchor='middle'>A'</text>\n<text x='292' y='162' font-size='12' fill='#1A2332' text-anchor='middle'>B'</text>\n<text x='228' y='162' font-size='12' fill='#1A2332' text-anchor='middle'>C'</text>\n<text x='180' y='32' font-size='12' fill='#1A2332' text-anchor='middle'>l</text>\n<text x='160' y='78' font-size='12' fill='#1A2332' text-anchor='middle'>O</text>\n<text x='170' y='200' font-size='12' fill='#0F766E' text-anchor='middle'>AO=OA'，AA'⊥l</text>\n<line x1='125' y1='56.5' x2='125' y2='63.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='215' y1='56.5' x2='215' y2='63.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>"
   },
   {
-    id: 'kp-m8-14',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '轴对称',
-    name: '用坐标表示轴对称',
-    definition:
-      '点 (x, y) 关于 x 轴的对称点是 (x, −y)；关于 y 轴的对称点是 (−x, y)。简记为：关于谁对称，谁的坐标不变，另一个坐标变号。',
-    intuition:
-      '关于 x 轴对称就像在 x 轴"照镜子"——左右位置不变（x 不变），上下翻转（y 变号）。关于 y 轴对称则相反：上下不变，左右翻转。',
+    id: "kp-m8-14",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "轴对称",
+    name: "用坐标表示轴对称",
+    definition: "点 (x, y) 关于 x 轴的对称点是 (x, −y)；关于 y 轴的对称点是 (−x, y)。简记为：关于谁对称，谁的坐标不变，另一个坐标变号。",
+    intuition: "关于 x 轴对称就像在 x 轴\"照镜子\"——左右位置不变（x 不变），上下翻转（y 变号）。关于 y 轴对称则相反：上下不变，左右翻转。",
     formulas: [
-      '(x, y) \\xrightarrow{\\text{关于 } x \\text{ 轴}} (x, -y)',
-      '(x, y) \\xrightarrow{\\text{关于 } y \\text{ 轴}} (-x, y)',
+      "(x, y) \\xrightarrow{\\text{关于 } x \\text{ 轴}} (x, -y)",
+      "(x, y) \\xrightarrow{\\text{关于 } y \\text{ 轴}} (-x, y)"
     ],
     examples: [
       {
-        title: '求对称点坐标',
-        problem: '求点 P(3, −2) 关于 x 轴和 y 轴的对称点坐标。',
+        title: "求对称点坐标",
+        problem: "求点 P(3, −2) 关于 x 轴和 y 轴的对称点坐标。",
         steps: [
-          '关于 x 轴对称：x 不变，y 变号 → (3, 2)',
-          '关于 y 轴对称：y 不变，x 变号 → (−3, −2)',
-          '验证：两点到对称轴的距离确实相等',
+          "关于 x 轴对称：x 不变，y 变号 → (3, 2)",
+          "关于 y 轴对称：y 不变，x 变号 → (−3, −2)",
+          "验证：两点到对称轴的距离确实相等"
         ],
-        answer: '关于 x 轴的对称点是 (3, 2)；关于 y 轴的对称点是 (−3, −2)。',
-      },
+        answer: "关于 x 轴的对称点是 (3, 2)；关于 y 轴的对称点是 (−3, −2)。"
+      }
     ],
     mistakes: [
-      '把"x 轴对称"和"y 轴对称"的变号对象弄反——关于谁对称，谁的坐标不变',
-      '原点对称（两个坐标都变号）与轴对称混淆',
+      "把\"x 轴对称\"和\"y 轴对称\"的变号对象弄反——关于谁对称，谁的坐标不变",
+      "原点对称（两个坐标都变号）与轴对称混淆"
     ],
-    prerequisites: ['kp-m8-13'],
-    nexts: ['kp-m8-15'],
+    prerequisites: [
+      "kp-m8-13"
+    ],
+    nexts: [
+      "kp-m8-15"
+    ]
   },
   {
-    id: 'kp-m8-15',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '轴对称',
-    name: '等腰三角形',
-    definition:
-      '有两条边相等的三角形叫做等腰三角形。等腰三角形的两个底角相等（等边对等角）；反过来，如果一个三角形有两个角相等，那么这两个角所对的边也相等（等角对等边）。',
-    intuition:
-      '等腰三角形是"左右对称"的三角形——沿顶角平分线对折，两腰完全重合。所以两个底角必然相等，就像天平两端一样平衡。',
+    id: "kp-m8-15",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "轴对称",
+    name: "等腰三角形",
+    definition: "有两条边相等的三角形叫做等腰三角形。等腰三角形的两个底角相等（等边对等角）；反过来，如果一个三角形有两个角相等，那么这两个角所对的边也相等（等角对等边）。",
+    intuition: "等腰三角形是\"左右对称\"的三角形——沿顶角平分线对折，两腰完全重合。所以两个底角必然相等，就像天平两端一样平衡。",
     formulas: [
-      'AB = AC \\Rightarrow \\angle B = \\angle C',
-      '\\angle B = \\angle C \\Rightarrow AB = AC',
-      '\\angle A + 2\\angle B = 180^{\\circ}',
+      "AB = AC \\Rightarrow \\angle B = \\angle C",
+      "\\angle B = \\angle C \\Rightarrow AB = AC",
+      "\\angle A + 2\\angle B = 180^{\\circ}"
     ],
     examples: [
       {
-        title: '求等腰三角形的角',
-        problem: '等腰三角形的一个底角是 40°，求顶角的度数。',
+        title: "求等腰三角形的角",
+        problem: "等腰三角形的一个底角是 40°，求顶角的度数。",
         steps: [
-          '等腰三角形两个底角相等，所以另一个底角也是 40°',
-          '由内角和定理：顶角 = 180° − 40° − 40°',
-          '顶角 = 100°',
+          "等腰三角形两个底角相等，所以另一个底角也是 40°",
+          "由内角和定理：顶角 = 180° − 40° − 40°",
+          "顶角 = 100°"
         ],
-        answer: '顶角是 100°。',
-      },
+        answer: "顶角是 100°。",
+        figure: "<line x1='160' y1='122' x2='90' y2='182' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='122' x2='230' y2='182' stroke='#1A2332' stroke-width='1.5'/><line x1='90' y1='182' x2='230' y2='182' stroke='#1A2332' stroke-width='1.5'/><line x1='127.9' y1='155.4' x2='122.1' y2='148.6' stroke='#1A2332' stroke-width='1.5'/><line x1='197.9' y1='148.6' x2='192.1' y2='155.4' stroke='#1A2332' stroke-width='1.5'/><path d='M108,182 A18,18 0 0 0 103.7,170.3' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='160' y='112' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='78' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='242' y='198' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='112' y='172' font-size='12' fill='#0F766E' text-anchor='middle'>40°</text>"
+      }
     ],
     mistakes: [
-      '题目说"一个角是 40°"没说底角还是顶角，只按底角算忘了分类讨论',
-      '误以为等腰三角形的"三线合一"是三条不同的线——高、中线、角平分线在底边上重合为一条',
+      "题目说\"一个角是 40°\"没说底角还是顶角，只按底角算忘了分类讨论",
+      "误以为等腰三角形的\"三线合一\"是三条不同的线——高、中线、角平分线在底边上重合为一条"
     ],
-    prerequisites: ['kp-m8-14'],
-    nexts: ['kp-m8-16'],
+    prerequisites: [
+      "kp-m8-14"
+    ],
+    nexts: [
+      "kp-m8-16"
+    ]
   },
   {
-    id: 'kp-m8-16',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '轴对称',
-    name: '等边三角形',
-    definition:
-      '三边都相等的三角形叫做等边三角形（正三角形）。等边三角形的三个内角都相等，且都等于 60°。三个角都相等的三角形是等边三角形。',
-    intuition:
-      '等边三角形是最"完美对称"的三角形——三条对称轴，三个角一样大。三个 60° 的角加起来正好 180°，不多不少。',
+    id: "kp-m8-16",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "轴对称",
+    name: "等边三角形",
+    definition: "三边都相等的三角形叫做等边三角形（正三角形）。等边三角形的三个内角都相等，且都等于 60°。三个角都相等的三角形是等边三角形。",
+    intuition: "等边三角形是最\"完美对称\"的三角形——三条对称轴，三个角一样大。三个 60° 的角加起来正好 180°，不多不少。",
     formulas: [
-      'AB = BC = CA \\Rightarrow \\angle A = \\angle B = \\angle C = 60^{\\circ}',
-      '\\text{有一个角是 } 60^{\\circ} \\text{ 的等腰三角形是等边三角形}',
+      "AB = BC = CA \\Rightarrow \\angle A = \\angle B = \\angle C = 60^{\\circ}",
+      "\\text{有一个角是 } 60^{\\circ} \\text{ 的等腰三角形是等边三角形}"
     ],
     examples: [
       {
-        title: '判定等边三角形',
-        problem: '在 △ABC 中，AB = AC，∠A = 60°。判断 △ABC 的形状。',
+        title: "判定等边三角形",
+        problem: "在 △ABC 中，AB = AC，∠A = 60°。判断 △ABC 的形状。",
         steps: [
-          'AB = AC，所以 △ABC 是等腰三角形，∠B = ∠C',
-          '内角和：∠A + ∠B + ∠C = 180°，即 60° + 2∠B = 180°',
-          '∠B = ∠C = 60°，三个角都是 60°，所以是等边三角形',
+          "AB = AC，所以 △ABC 是等腰三角形，∠B = ∠C",
+          "内角和：∠A + ∠B + ∠C = 180°，即 60° + 2∠B = 180°",
+          "∠B = ∠C = 60°，三个角都是 60°，所以是等边三角形"
         ],
-        answer: '△ABC 是等边三角形。',
-      },
+        answer: "△ABC 是等边三角形。"
+      }
     ],
     mistakes: [
-      '以为三个角都是 60° 才是等边三角形，忘了"有一个角是 60° 的等腰三角形"这一判定',
-      '求等边三角形的高、中线时忘记"三线合一"和 30°-60°-90° 的特殊比例关系',
+      "以为三个角都是 60° 才是等边三角形，忘了\"有一个角是 60° 的等腰三角形\"这一判定",
+      "求等边三角形的高、中线时忘记\"三线合一\"和 30°-60°-90° 的特殊比例关系"
     ],
-    prerequisites: ['kp-m8-15'],
-    nexts: ['kp-m8-17'],
+    prerequisites: [
+      "kp-m8-15"
+    ],
+    nexts: [
+      "kp-m8-17"
+    ]
   },
   {
-    id: 'kp-m8-17',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '轴对称',
-    name: '最短路径问题',
-    definition:
-      '利用轴对称把折线路径转化为直线路径，再用"两点之间线段最短"求最小值。典型问题是"将军饮马"：在直线 l 上找一点 P，使 PA + PB 最小（A、B 在 l 同侧）。',
-    intuition:
-      '要从 A 到直线 l 再到 B 且路程最短，把 A 关于 l 翻折到 A\'，连接 A\'B 与 l 的交点就是 P——因为 PA = PA\'，所以 PA + PB = PA\' + PB = A\'B（直线最短）。',
+    id: "kp-m8-17",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "轴对称",
+    name: "最短路径问题",
+    definition: "利用轴对称把折线路径转化为直线路径，再用\"两点之间线段最短\"求最小值。典型问题是\"将军饮马\"：在直线 l 上找一点 P，使 PA + PB 最小（A、B 在 l 同侧）。",
+    intuition: "要从 A 到直线 l 再到 B 且路程最短，把 A 关于 l 翻折到 A'，连接 A'B 与 l 的交点就是 P——因为 PA = PA'，所以 PA + PB = PA' + PB = A'B（直线最短）。",
     formulas: [
-      '\\min(PA + PB) = A\'B \\quad (A\' \\text{ 是 } A \\text{ 关于 } l \\text{ 的对称点})',
+      "\\min(PA + PB) = A'B \\quad (A' \\text{ 是 } A \\text{ 关于 } l \\text{ 的对称点})"
     ],
     examples: [
       {
-        title: '将军饮马问题',
-        problem: 'A、B 两个村庄在河（直线 l）的同侧，要在河边建一个抽水站 P，使 PA + PB 最小。P 应建在哪里？',
+        title: "将军饮马问题",
+        problem: "A、B 两个村庄在河（直线 l）的同侧，要在河边建一个抽水站 P，使 PA + PB 最小。P 应建在哪里？",
         steps: [
-          '作 A 关于直线 l 的对称点 A\'',
-          '连接 A\'B，与 l 交于点 P',
-          '此时 PA + PB = PA\' + PB = A\'B，由两点之间线段最短可知最小',
+          "作 A 关于直线 l 的对称点 A'",
+          "连接 A'B，与 l 交于点 P",
+          "此时 PA + PB = PA' + PB = A'B，由两点之间线段最短可知最小"
         ],
-        answer: '作 A 关于 l 的对称点 A\'，连接 A\'B 与 l 的交点即为 P。',
-      },
+        answer: "作 A 关于 l 的对称点 A'，连接 A'B 与 l 的交点即为 P。"
+      }
     ],
     mistakes: [
-      'A、B 在直线异侧时也去作对称——异侧时直接连接 AB 与 l 的交点即可',
-      '对称后没有连接"对称点与另一个点"，而是连接了原两点',
+      "A、B 在直线异侧时也去作对称——异侧时直接连接 AB 与 l 的交点即可",
+      "对称后没有连接\"对称点与另一个点\"，而是连接了原两点"
     ],
-    prerequisites: ['kp-m8-16'],
-    nexts: ['kp-m8-18'],
+    prerequisites: [
+      "kp-m8-16"
+    ],
+    nexts: [
+      "kp-m8-18"
+    ]
   },
   {
-    id: 'kp-m8-18',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '整式的乘法与因式分解',
-    name: '同底数幂的乘法',
-    definition: '同底数幂相乘，底数不变，指数相加。即 aᵐ × aⁿ = aᵐ⁺ⁿ（m、n 为正整数）。',
-    intuition:
-      'aᵐ 表示 m 个 a 相乘，aⁿ 表示 n 个 a 相乘，合起来一共 (m + n) 个 a 相乘——所以指数相加，就像"数个数"。',
-    formulas: ['a^{m} \\times a^{n} = a^{m + n}', 'a^{m} \\times a^{n} \\times a^{p} = a^{m + n + p}'],
+    id: "kp-m8-18",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "整式的乘法与因式分解",
+    name: "同底数幂的乘法",
+    definition: "同底数幂相乘，底数不变，指数相加。即 aᵐ × aⁿ = aᵐ⁺ⁿ（m、n 为正整数）。",
+    intuition: "aᵐ 表示 m 个 a 相乘，aⁿ 表示 n 个 a 相乘，合起来一共 (m + n) 个 a 相乘——所以指数相加，就像\"数个数\"。",
+    formulas: [
+      "a^{m} \\times a^{n} = a^{m + n}",
+      "a^{m} \\times a^{n} \\times a^{p} = a^{m + n + p}"
+    ],
     examples: [
       {
-        title: '同底数幂乘法计算',
-        problem: '计算：x³ × x⁵ × x²。',
+        title: "同底数幂乘法计算",
+        problem: "计算：x³ × x⁵ × x²。",
         steps: [
-          '底数都是 x，符合同底数幂乘法',
-          '指数相加：3 + 5 + 2 = 10',
-          '结果为 x¹⁰',
+          "底数都是 x，符合同底数幂乘法",
+          "指数相加：3 + 5 + 2 = 10",
+          "结果为 x¹⁰"
         ],
-        answer: 'x³ × x⁵ × x² = x¹⁰。',
-      },
+        answer: "x³ × x⁵ × x² = x¹⁰。"
+      }
     ],
     mistakes: [
-      '把同底数幂的乘法误做成指数相乘（那是幂的乘方）',
-      '底数不同时强行合并，如 a² × b³ 不能写成 (ab)⁵',
+      "把同底数幂的乘法误做成指数相乘（那是幂的乘方）",
+      "底数不同时强行合并，如 a² × b³ 不能写成 (ab)⁵"
     ],
     prerequisites: [],
-    nexts: ['kp-m8-19'],
+    nexts: [
+      "kp-m8-19"
+    ]
   },
   {
-    id: 'kp-m8-19',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '整式的乘法与因式分解',
-    name: '幂的乘方与积的乘方',
-    definition:
-      '幂的乘方，底数不变，指数相乘：(aᵐ)ⁿ = aᵐⁿ。积的乘方等于各因式分别乘方的积：(ab)ⁿ = aⁿbⁿ。',
-    intuition:
-      '幂的乘方是"重复的重复"：(a²)³ = a² × a² × a²，一共 6 个 a 相乘，指数 2×3 = 6。积的乘方则是把乘方"分配"给每个因式，像把一箱苹果分成几小箱各乘方。',
+    id: "kp-m8-19",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "整式的乘法与因式分解",
+    name: "幂的乘方与积的乘方",
+    definition: "幂的乘方，底数不变，指数相乘：(aᵐ)ⁿ = aᵐⁿ。积的乘方等于各因式分别乘方的积：(ab)ⁿ = aⁿbⁿ。",
+    intuition: "幂的乘方是\"重复的重复\"：(a²)³ = a² × a² × a²，一共 6 个 a 相乘，指数 2×3 = 6。积的乘方则是把乘方\"分配\"给每个因式，像把一箱苹果分成几小箱各乘方。",
     formulas: [
-      '(a^{m})^{n} = a^{mn}',
-      '(ab)^{n} = a^{n} b^{n}',
+      "(a^{m})^{n} = a^{mn}",
+      "(ab)^{n} = a^{n} b^{n}"
     ],
     examples: [
       {
-        title: '幂的乘方与积的乘方混合运算',
-        problem: '计算：(x²y³)²。',
+        title: "幂的乘方与积的乘方混合运算",
+        problem: "计算：(x²y³)²。",
         steps: [
-          '积的乘方，各因式分别乘方：(x²)² × (y³)²',
-          '幂的乘方，指数相乘：x²ˣ² × y³ˣ² = x⁴y⁶',
-          '合并得 x⁴y⁶',
+          "积的乘方，各因式分别乘方：(x²)² × (y³)²",
+          "幂的乘方，指数相乘：x²ˣ² × y³ˣ² = x⁴y⁶",
+          "合并得 x⁴y⁶"
         ],
-        answer: '(x²y³)² = x⁴y⁶。',
-      },
+        answer: "(x²y³)² = x⁴y⁶。"
+      }
     ],
     mistakes: [
-      '(aᵐ)ⁿ 算成 aᵐ⁺ⁿ（指数应相乘，不是相加）',
-      '积的乘方时漏掉某个因式的乘方，如 (2x)³ 忘了把 2 也立方（应得 8x³）',
+      "(aᵐ)ⁿ 算成 aᵐ⁺ⁿ（指数应相乘，不是相加）",
+      "积的乘方时漏掉某个因式的乘方，如 (2x)³ 忘了把 2 也立方（应得 8x³）"
     ],
-    prerequisites: ['kp-m8-18'],
-    nexts: ['kp-m8-20'],
+    prerequisites: [
+      "kp-m8-18"
+    ],
+    nexts: [
+      "kp-m8-20"
+    ]
   },
   {
-    id: 'kp-m8-20',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '整式的乘法与因式分解',
-    name: '整式的乘法',
-    definition:
-      '单项式乘单项式：系数相乘，同底数幂指数相加。单项式乘多项式：用单项式去乘多项式的每一项，再把所得的积相加。多项式乘多项式：先用一个多项式的每一项去乘另一个多项式的每一项，再把所得的积相加。',
-    intuition:
-      '多项式乘法本质是"分配律展开"——像把 (a + b)(c + d) 想成"每个人都要和对面每个人握手"，一共 4 次握手，一项不漏。',
+    id: "kp-m8-20",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "整式的乘法与因式分解",
+    name: "整式的乘法",
+    definition: "单项式乘单项式：系数相乘，同底数幂指数相加。单项式乘多项式：用单项式去乘多项式的每一项，再把所得的积相加。多项式乘多项式：先用一个多项式的每一项去乘另一个多项式的每一项，再把所得的积相加。",
+    intuition: "多项式乘法本质是\"分配律展开\"——像把 (a + b)(c + d) 想成\"每个人都要和对面每个人握手\"，一共 4 次握手，一项不漏。",
     formulas: [
-      '(a + b)(c + d) = ac + ad + bc + bd',
+      "(a + b)(c + d) = ac + ad + bc + bd"
     ],
     examples: [
       {
-        title: '多项式乘多项式',
-        problem: '计算：(x + 3)(x − 5)。',
+        title: "多项式乘多项式",
+        problem: "计算：(x + 3)(x − 5)。",
         steps: [
-          '用分配律展开：x × x + x × (−5) + 3 × x + 3 × (−5)',
-          '各项化简：x² − 5x + 3x − 15',
-          '合并同类项：x² − 2x − 15',
+          "用分配律展开：x × x + x × (−5) + 3 × x + 3 × (−5)",
+          "各项化简：x² − 5x + 3x − 15",
+          "合并同类项：x² − 2x − 15"
         ],
-        answer: '(x + 3)(x − 5) = x² − 2x − 15。',
-      },
+        answer: "(x + 3)(x − 5) = x² − 2x − 15。"
+      }
     ],
     mistakes: [
-      '展开时漏乘某一项，尤其是多项式项数较多时容易漏掉交叉项',
-      '合并同类项时出错，把 x 项和常数项混在一起合并',
+      "展开时漏乘某一项，尤其是多项式项数较多时容易漏掉交叉项",
+      "合并同类项时出错，把 x 项和常数项混在一起合并"
     ],
-    prerequisites: ['kp-m8-19'],
-    nexts: ['kp-m8-21'],
+    prerequisites: [
+      "kp-m8-19"
+    ],
+    nexts: [
+      "kp-m8-21"
+    ]
   },
   {
-    id: 'kp-m8-21',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '整式的乘法与因式分解',
-    name: '乘法公式',
-    definition:
-      '平方差公式：(a + b)(a − b) = a² − b²。完全平方公式：(a + b)² = a² + 2ab + b²，(a − b)² = a² − 2ab + b²。',
-    intuition:
-      '平方差：两个数的和乘以它们的差，等于"大的平方减小的平方"——想象一个边长为 a 的正方形剪去边长为 b 的小正方形。完全平方：一个正方形的面积 (a+b)² 可以分成 a² + b² + 两个 ab。',
+    id: "kp-m8-21",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "整式的乘法与因式分解",
+    name: "乘法公式",
+    definition: "平方差公式：(a + b)(a − b) = a² − b²。完全平方公式：(a + b)² = a² + 2ab + b²，(a − b)² = a² − 2ab + b²。",
+    intuition: "平方差：两个数的和乘以它们的差，等于\"大的平方减小的平方\"——想象一个边长为 a 的正方形剪去边长为 b 的小正方形。完全平方：一个正方形的面积 (a+b)² 可以分成 a² + b² + 两个 ab。",
     formulas: [
-      '(a + b)(a - b) = a^{2} - b^{2}',
-      '(a + b)^{2} = a^{2} + 2ab + b^{2}',
-      '(a - b)^{2} = a^{2} - 2ab + b^{2}',
+      "(a + b)(a - b) = a^{2} - b^{2}",
+      "(a + b)^{2} = a^{2} + 2ab + b^{2}",
+      "(a - b)^{2} = a^{2} - 2ab + b^{2}"
     ],
     examples: [
       {
-        title: '用乘法公式计算',
-        problem: '计算：102 × 98。',
+        title: "用乘法公式计算",
+        problem: "计算：102 × 98。",
         steps: [
-          '把 102 和 98 写成 (100 + 2)(100 − 2)',
-          '用平方差公式：100² − 2²',
-          '= 10000 − 4 = 9996',
+          "把 102 和 98 写成 (100 + 2)(100 − 2)",
+          "用平方差公式：100² − 2²",
+          "= 10000 − 4 = 9996"
         ],
-        answer: '102 × 98 = 9996。',
-      },
+        answer: "102 × 98 = 9996。"
+      }
     ],
     mistakes: [
-      '(a + b)² 展开成 a² + b²，漏掉中间项 2ab',
-      '平方差公式中 a、b 的位置搞混，(a + b)(b − a) 误写成 a² − b²（应为 b² − a² 或 −(a² − b²)）',
+      "(a + b)² 展开成 a² + b²，漏掉中间项 2ab",
+      "平方差公式中 a、b 的位置搞混，(a + b)(b − a) 误写成 a² − b²（应为 b² − a² 或 −(a² − b²)）"
     ],
-    prerequisites: ['kp-m8-20'],
-    nexts: ['kp-m8-22'],
+    prerequisites: [
+      "kp-m8-20"
+    ],
+    nexts: [
+      "kp-m8-22"
+    ]
   },
   {
-    id: 'kp-m8-22',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '整式的乘法与因式分解',
-    name: '因式分解——提公因式法',
-    definition:
-      '把多项式各项的公因式提出来，写成公因式与另一个多项式的乘积，这种因式分解的方法叫做提公因式法。公因式是各项系数的最大公因数与各项都含有的字母的最低次幂的积。',
-    intuition:
-      '提公因式就像"从每项里抽出共同的因子"——如 ma + mb + mc，每一项都有 m，像从每个袋子里拿出共同的东西，剩下 a + b + c 装在括号里。',
-    formulas: ['ma + mb + mc = m(a + b + c)'],
-    examples: [
-      {
-        title: '提公因式分解因式',
-        problem: '分解因式：6x³y − 9x²y² + 3x²y。',
-        steps: [
-          '找公因式：系数最大公因数 3，字母最低次 x²y',
-          '提出公因式：3x²y(2x − 3y + 1)',
-          '检验：3x²y × 2x = 6x³y ✓，3x²y × (−3y) = −9x²y² ✓，3x²y × 1 = 3x²y ✓',
-        ],
-        answer: '6x³y − 9x²y² + 3x²y = 3x²y(2x − 3y + 1)。',
-      },
-    ],
-    mistakes: [
-      '提公因式后括号内漏掉"1"——如 3x²y(2x − 3y) 忘了最后一项提完剩下 1',
-      '公因式找不全，只提数字系数没提字母，或字母取了高次而非最低次',
-    ],
-    prerequisites: ['kp-m8-21'],
-    nexts: ['kp-m8-23'],
-  },
-  {
-    id: 'kp-m8-23',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '整式的乘法与因式分解',
-    name: '因式分解——公式法',
-    definition:
-      '逆用乘法公式进行因式分解：平方差公式 a² − b² = (a + b)(a − b)；完全平方公式 a² ± 2ab + b² = (a ± b)²。注意因式分解要分解到不能再分解为止。',
-    intuition:
-      '公式法是乘法公式的"倒放"——正着用是展开，反着用是合并。看到"平方减平方"想到平方差，看到"三项式有完全平方的样子"想到完全平方公式。',
+    id: "kp-m8-22",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "整式的乘法与因式分解",
+    name: "因式分解——提公因式法",
+    definition: "把多项式各项的公因式提出来，写成公因式与另一个多项式的乘积，这种因式分解的方法叫做提公因式法。公因式是各项系数的最大公因数与各项都含有的字母的最低次幂的积。",
+    intuition: "提公因式就像\"从每项里抽出共同的因子\"——如 ma + mb + mc，每一项都有 m，像从每个袋子里拿出共同的东西，剩下 a + b + c 装在括号里。",
     formulas: [
-      'a^{2} - b^{2} = (a + b)(a - b)',
-      'a^{2} + 2ab + b^{2} = (a + b)^{2}',
-      'a^{2} - 2ab + b^{2} = (a - b)^{2}',
+      "ma + mb + mc = m(a + b + c)"
     ],
     examples: [
       {
-        title: '用公式法分解因式',
-        problem: '分解因式：x⁴ − 16。',
+        title: "提公因式分解因式",
+        problem: "分解因式：6x³y − 9x²y² + 3x²y。",
         steps: [
-          '写成平方差：(x²)² − 4²',
-          '用平方差公式：(x² + 4)(x² − 4)',
-          'x² − 4 还能继续分解：(x² + 4)(x + 2)(x − 2)',
+          "找公因式：系数最大公因数 3，字母最低次 x²y",
+          "提出公因式：3x²y(2x − 3y + 1)",
+          "检验：3x²y × 2x = 6x³y ✓，3x²y × (−3y) = −9x²y² ✓，3x²y × 1 = 3x²y ✓"
         ],
-        answer: 'x⁴ − 16 = (x² + 4)(x + 2)(x − 2)。',
-      },
+        answer: "6x³y − 9x²y² + 3x²y = 3x²y(2x − 3y + 1)。"
+      }
     ],
     mistakes: [
-      '分解不彻底——如 x⁴ − 16 只写成 (x² + 4)(x² − 4) 就停了，(x² − 4) 还能分解',
-      '把 a² + b² 当成 (a + b)² 来分解——a² + b² 在实数范围内不能分解',
+      "提公因式后括号内漏掉\"1\"——如 3x²y(2x − 3y) 忘了最后一项提完剩下 1",
+      "公因式找不全，只提数字系数没提字母，或字母取了高次而非最低次"
     ],
-    prerequisites: ['kp-m8-22'],
-    nexts: ['kp-m8-24'],
+    prerequisites: [
+      "kp-m8-21"
+    ],
+    nexts: [
+      "kp-m8-23"
+    ]
   },
   {
-    id: 'kp-m8-24',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '分式',
-    name: '分式的概念',
-    definition:
-      '一般地，如果 A、B 表示两个整式，并且 B 中含有字母，那么式子 A/B 叫做分式。分式有意义的条件是分母不等于 0；分式值为 0 的条件是分子等于 0 且分母不等于 0。',
-    intuition:
-      '分式就是"分母含字母的分数"。和分数一样是除法，但分母里的字母不能随便取值——分母为 0 时整个式子就没意义了，就像分数不能除以 0。',
+    id: "kp-m8-23",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "整式的乘法与因式分解",
+    name: "因式分解——公式法",
+    definition: "逆用乘法公式进行因式分解：平方差公式 a² − b² = (a + b)(a − b)；完全平方公式 a² ± 2ab + b² = (a ± b)²。注意因式分解要分解到不能再分解为止。",
+    intuition: "公式法是乘法公式的\"倒放\"——正着用是展开，反着用是合并。看到\"平方减平方\"想到平方差，看到\"三项式有完全平方的样子\"想到完全平方公式。",
     formulas: [
-      '\\frac{A}{B} \\text{ 有意义} \\Leftrightarrow B \\neq 0',
-      '\\frac{A}{B} = 0 \\Leftrightarrow A = 0 \\text{ 且 } B \\neq 0',
+      "a^{2} - b^{2} = (a + b)(a - b)",
+      "a^{2} + 2ab + b^{2} = (a + b)^{2}",
+      "a^{2} - 2ab + b^{2} = (a - b)^{2}"
     ],
     examples: [
       {
-        title: '判断分式有意义的条件',
-        problem: '当 x 取什么值时，分式 (x + 1)/(x − 3) 有意义？',
+        title: "用公式法分解因式",
+        problem: "分解因式：x⁴ − 16。",
         steps: [
-          '分式有意义的条件是分母不为 0',
-          'x − 3 ≠ 0',
-          'x ≠ 3',
+          "写成平方差：(x²)² − 4²",
+          "用平方差公式：(x² + 4)(x² − 4)",
+          "x² − 4 还能继续分解：(x² + 4)(x + 2)(x − 2)"
         ],
-        answer: '当 x ≠ 3 时分式有意义。',
-      },
+        answer: "x⁴ − 16 = (x² + 4)(x + 2)(x − 2)。"
+      }
     ],
     mistakes: [
-      '分式值为 0 时只令分子为 0 就完事，忘记验证分母不为 0',
-      '把 π 当成字母——π 是常数，分母含 π 不影响整式判断',
+      "分解不彻底——如 x⁴ − 16 只写成 (x² + 4)(x² − 4) 就停了，(x² − 4) 还能分解",
+      "把 a² + b² 当成 (a + b)² 来分解——a² + b² 在实数范围内不能分解"
+    ],
+    prerequisites: [
+      "kp-m8-22"
+    ],
+    nexts: [
+      "kp-m8-24"
+    ]
+  },
+  {
+    id: "kp-m8-24",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "分式",
+    name: "分式的概念",
+    definition: "一般地，如果 A、B 表示两个整式，并且 B 中含有字母，那么式子 A/B 叫做分式。分式有意义的条件是分母不等于 0；分式值为 0 的条件是分子等于 0 且分母不等于 0。",
+    intuition: "分式就是\"分母含字母的分数\"。和分数一样是除法，但分母里的字母不能随便取值——分母为 0 时整个式子就没意义了，就像分数不能除以 0。",
+    formulas: [
+      "\\frac{A}{B} \\text{ 有意义} \\Leftrightarrow B \\neq 0",
+      "\\frac{A}{B} = 0 \\Leftrightarrow A = 0 \\text{ 且 } B \\neq 0"
+    ],
+    examples: [
+      {
+        title: "判断分式有意义的条件",
+        problem: "当 x 取什么值时，分式 (x + 1)/(x − 3) 有意义？",
+        steps: [
+          "分式有意义的条件是分母不为 0",
+          "x − 3 ≠ 0",
+          "x ≠ 3"
+        ],
+        answer: "当 x ≠ 3 时分式有意义。"
+      }
+    ],
+    mistakes: [
+      "分式值为 0 时只令分子为 0 就完事，忘记验证分母不为 0",
+      "把 π 当成字母——π 是常数，分母含 π 不影响整式判断"
     ],
     prerequisites: [],
-    nexts: ['kp-m8-25'],
+    nexts: [
+      "kp-m8-25"
+    ]
   },
   {
-    id: 'kp-m8-25',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '分式',
-    name: '分式的基本性质',
-    definition:
-      '分式的分子与分母同乘（或除以）一个不等于 0 的整式，分式的值不变。即 A/B = (A×C)/(B×C) = (A÷C)/(B÷C)，其中 C ≠ 0。',
-    intuition:
-      '和分数的基本性质一样：2/3 = 4/6，只是分子分母"同乘同除"同一个不为 0 的量，值不变。注意"不为 0"这个条件不能丢。',
+    id: "kp-m8-25",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "分式",
+    name: "分式的基本性质",
+    definition: "分式的分子与分母同乘（或除以）一个不等于 0 的整式，分式的值不变。即 A/B = (A×C)/(B×C) = (A÷C)/(B÷C)，其中 C ≠ 0。",
+    intuition: "和分数的基本性质一样：2/3 = 4/6，只是分子分母\"同乘同除\"同一个不为 0 的量，值不变。注意\"不为 0\"这个条件不能丢。",
     formulas: [
-      '\\frac{A}{B} = \\frac{A \\times C}{B \\times C} \\ (C \\neq 0)',
-      '\\frac{A}{B} = \\frac{A \\div C}{B \\div C} \\ (C \\neq 0)',
+      "\\frac{A}{B} = \\frac{A \\times C}{B \\times C} \\ (C \\neq 0)",
+      "\\frac{A}{B} = \\frac{A \\div C}{B \\div C} \\ (C \\neq 0)"
     ],
     examples: [
       {
-        title: '利用基本性质化简分式',
-        problem: '化简分式 (x² − 4)/(x² + 4x + 4)。',
+        title: "利用基本性质化简分式",
+        problem: "化简分式 (x² − 4)/(x² + 4x + 4)。",
         steps: [
-          '分子分解：x² − 4 = (x + 2)(x − 2)',
-          '分母分解：x² + 4x + 4 = (x + 2)²',
-          '约去公因式 (x + 2)：得 (x − 2)/(x + 2)',
+          "分子分解：x² − 4 = (x + 2)(x − 2)",
+          "分母分解：x² + 4x + 4 = (x + 2)²",
+          "约去公因式 (x + 2)：得 (x − 2)/(x + 2)"
         ],
-        answer: '(x² − 4)/(x² + 4x + 4) = (x − 2)/(x + 2)。',
-      },
+        answer: "(x² − 4)/(x² + 4x + 4) = (x − 2)/(x + 2)。"
+      }
     ],
     mistakes: [
-      '约分时把"部分"约掉——如 (x + 2)/(x + 3) 不能约成 2/3，约分必须约公因式',
-      '使用基本性质时忘记 C ≠ 0 的条件，约去了可能为 0 的整式',
+      "约分时把\"部分\"约掉——如 (x + 2)/(x + 3) 不能约成 2/3，约分必须约公因式",
+      "使用基本性质时忘记 C ≠ 0 的条件，约去了可能为 0 的整式"
     ],
-    prerequisites: ['kp-m8-24'],
-    nexts: ['kp-m8-26'],
+    prerequisites: [
+      "kp-m8-24"
+    ],
+    nexts: [
+      "kp-m8-26"
+    ]
   },
   {
-    id: 'kp-m8-26',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '分式',
-    name: '分式的运算',
-    definition:
-      '分式乘法：分子乘分子，分母乘分母。分式除法：除以一个分式等于乘以它的倒数。分式加减：同分母直接加减分子；异分母先通分再加减。运算结果要化成最简分式。',
-    intuition:
-      '分式运算和分数运算完全一样，只是多了字母。加减法关键在"通分"（找最简公分母），乘除法关键在"约分"（先分解再约）。',
+    id: "kp-m8-26",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "分式",
+    name: "分式的运算",
+    definition: "分式乘法：分子乘分子，分母乘分母。分式除法：除以一个分式等于乘以它的倒数。分式加减：同分母直接加减分子；异分母先通分再加减。运算结果要化成最简分式。",
+    intuition: "分式运算和分数运算完全一样，只是多了字母。加减法关键在\"通分\"（找最简公分母），乘除法关键在\"约分\"（先分解再约）。",
     formulas: [
-      '\\frac{a}{b} \\times \\frac{c}{d} = \\frac{ac}{bd}',
-      '\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\times \\frac{d}{c}',
-      '\\frac{a}{b} \\pm \\frac{c}{b} = \\frac{a \\pm c}{b}',
+      "\\frac{a}{b} \\times \\frac{c}{d} = \\frac{ac}{bd}",
+      "\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\times \\frac{d}{c}",
+      "\\frac{a}{b} \\pm \\frac{c}{b} = \\frac{a \\pm c}{b}"
     ],
     examples: [
       {
-        title: '分式的混合运算',
-        problem: '计算：1/(x − 1) − 1/(x + 1)。',
+        title: "分式的混合运算",
+        problem: "计算：1/(x − 1) − 1/(x + 1)。",
         steps: [
-          '通分：最简公分母为 (x − 1)(x + 1)',
-          '(x + 1)/[(x − 1)(x + 1)] − (x − 1)/[(x − 1)(x + 1)]',
-          '合并分子：(x + 1 − x + 1)/[(x − 1)(x + 1)] = 2/(x² − 1)',
+          "通分：最简公分母为 (x − 1)(x + 1)",
+          "(x + 1)/[(x − 1)(x + 1)] − (x − 1)/[(x − 1)(x + 1)]",
+          "合并分子：(x + 1 − x + 1)/[(x − 1)(x + 1)] = 2/(x² − 1)"
         ],
-        answer: '1/(x − 1) − 1/(x + 1) = 2/(x² − 1)。',
-      },
+        answer: "1/(x − 1) − 1/(x + 1) = 2/(x² − 1)。"
+      }
     ],
     mistakes: [
-      '异分母加减时直接把分子和分母分别相加减，忘记先通分',
-      '分式除法时忘了"颠倒相乘"，或颠倒后没有与被除式相乘',
+      "异分母加减时直接把分子和分母分别相加减，忘记先通分",
+      "分式除法时忘了\"颠倒相乘\"，或颠倒后没有与被除式相乘"
     ],
-    prerequisites: ['kp-m8-25'],
-    nexts: ['kp-m8-27'],
+    prerequisites: [
+      "kp-m8-25"
+    ],
+    nexts: [
+      "kp-m8-27"
+    ]
   },
   {
-    id: 'kp-m8-27',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '分式',
-    name: '分式方程',
-    definition:
-      '分母中含有未知数的方程叫做分式方程。解分式方程的步骤：去分母化为整式方程，解整式方程，然后验根（代入最简公分母，使公分母为 0 的根是增根，必须舍去）。',
-    intuition:
-      '解分式方程像"清除分母里的麻烦"——两边同乘最简公分母化成整式方程。但乘的过程可能"引入假解"，所以最后必须验根，像过安检一样把增根拦下来。',
+    id: "kp-m8-27",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "分式",
+    name: "分式方程",
+    definition: "分母中含有未知数的方程叫做分式方程。解分式方程的步骤：去分母化为整式方程，解整式方程，然后验根（代入最简公分母，使公分母为 0 的根是增根，必须舍去）。",
+    intuition: "解分式方程像\"清除分母里的麻烦\"——两边同乘最简公分母化成整式方程。但乘的过程可能\"引入假解\"，所以最后必须验根，像过安检一样把增根拦下来。",
     formulas: [
-      '\\frac{A}{B} = \\frac{C}{D} \\Rightarrow AD = BC \\ (\\text{其中 } BD \\neq 0)',
+      "\\frac{A}{B} = \\frac{C}{D} \\Rightarrow AD = BC \\ (\\text{其中 } BD \\neq 0)"
     ],
     examples: [
       {
-        title: '解分式方程',
-        problem: '解方程：2/(x − 1) = 3/x。',
+        title: "解分式方程",
+        problem: "解方程：2/(x − 1) = 3/x。",
         steps: [
-          '两边同乘 x(x − 1)：2x = 3(x − 1)',
-          '去括号：2x = 3x − 3，解得 x = 3',
-          '验根：x = 3 时 x(x − 1) = 6 ≠ 0，是原方程的根',
+          "两边同乘 x(x − 1)：2x = 3(x − 1)",
+          "去括号：2x = 3x − 3，解得 x = 3",
+          "验根：x = 3 时 x(x − 1) = 6 ≠ 0，是原方程的根"
         ],
-        answer: 'x = 3。',
-      },
+        answer: "x = 3。"
+      }
     ],
     mistakes: [
-      '解出根后忘记验根，把增根（使最简公分母为 0 的值）当成了方程的解',
-      '去分母时漏乘不含分母的项，如等号右边的常数项没有乘以最简公分母',
+      "解出根后忘记验根，把增根（使最简公分母为 0 的值）当成了方程的解",
+      "去分母时漏乘不含分母的项，如等号右边的常数项没有乘以最简公分母"
     ],
-    prerequisites: ['kp-m8-26'],
-    nexts: ['kp-m8-28'],
+    prerequisites: [
+      "kp-m8-26"
+    ],
+    nexts: [
+      "kp-m8-28"
+    ]
   },
   {
-    id: 'kp-m8-28',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '二次根式',
-    name: '二次根式的概念',
-    definition:
-      '一般地，形如 √a（a ≥ 0）的式子叫做二次根式。二次根式的双重非负性：√a ≥ 0（a ≥ 0）。重要性质：(√a)² = a（a ≥ 0），√(a²) = |a|。',
-    intuition:
-      '√a 就是"平方等于 a 的那个非负数"。√ 是"开方"的符号，a 必须 ≥ 0（实数范围内负数开不了平方）。√a 本身也 ≥ 0——算术平方根取非负值。',
+    id: "kp-m8-28",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "二次根式",
+    name: "二次根式的概念",
+    definition: "一般地，形如 √a（a ≥ 0）的式子叫做二次根式。二次根式的双重非负性：√a ≥ 0（a ≥ 0）。重要性质：(√a)² = a（a ≥ 0），√(a²) = |a|。",
+    intuition: "√a 就是\"平方等于 a 的那个非负数\"。√ 是\"开方\"的符号，a 必须 ≥ 0（实数范围内负数开不了平方）。√a 本身也 ≥ 0——算术平方根取非负值。",
     formulas: [
-      '\\sqrt{a} \\geq 0 \\ (a \\geq 0)',
-      '(\\sqrt{a})^{2} = a \\ (a \\geq 0)',
-      '\\sqrt{a^{2}} = |a|',
+      "\\sqrt{a} \\geq 0 \\ (a \\geq 0)",
+      "(\\sqrt{a})^{2} = a \\ (a \\geq 0)",
+      "\\sqrt{a^{2}} = |a|"
     ],
     examples: [
       {
-        title: '化简含二次根式的式子',
-        problem: '当 x < 0 时，化简 √(x²)。',
+        title: "化简含二次根式的式子",
+        problem: "当 x < 0 时，化简 √(x²)。",
         steps: [
-          '由性质：√(x²) = |x|',
-          '因为 x < 0，所以 |x| = −x',
-          '√(x²) = −x',
+          "由性质：√(x²) = |x|",
+          "因为 x < 0，所以 |x| = −x",
+          "√(x²) = −x"
         ],
-        answer: '√(x²) = −x。',
-      },
+        answer: "√(x²) = −x。"
+      }
     ],
     mistakes: [
-      '√(a²) 直接写成 a，忘记加绝对值（当 a < 0 时结果应为 −a）',
-      '忽略二次根式有意义的条件 a ≥ 0，直接对负数开平方',
+      "√(a²) 直接写成 a，忘记加绝对值（当 a < 0 时结果应为 −a）",
+      "忽略二次根式有意义的条件 a ≥ 0，直接对负数开平方"
     ],
     prerequisites: [],
-    nexts: ['kp-m8-29'],
+    nexts: [
+      "kp-m8-29"
+    ]
   },
   {
-    id: 'kp-m8-29',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '二次根式',
-    name: '二次根式的乘除',
-    definition:
-      '二次根式的乘法：√a × √b = √(ab)（a ≥ 0，b ≥ 0）。二次根式的除法：√a ÷ √b = √(a/b)（a ≥ 0，b > 0）。反过来，√(ab) = √a × √b 也可用于化简。',
-    intuition:
-      '根号下的乘除可以"合并"或"拆开"——√6 × √2 = √12，就像把两个平方根"装进同一个根号"。但注意 a、b 的非负条件。',
+    id: "kp-m8-29",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "二次根式",
+    name: "二次根式的乘除",
+    definition: "二次根式的乘法：√a × √b = √(ab)（a ≥ 0，b ≥ 0）。二次根式的除法：√a ÷ √b = √(a/b)（a ≥ 0，b > 0）。反过来，√(ab) = √a × √b 也可用于化简。",
+    intuition: "根号下的乘除可以\"合并\"或\"拆开\"——√6 × √2 = √12，就像把两个平方根\"装进同一个根号\"。但注意 a、b 的非负条件。",
     formulas: [
-      '\\sqrt{a} \\times \\sqrt{b} = \\sqrt{ab} \\ (a \\geq 0, b \\geq 0)',
-      '\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}} \\ (a \\geq 0, b > 0)',
+      "\\sqrt{a} \\times \\sqrt{b} = \\sqrt{ab} \\ (a \\geq 0, b \\geq 0)",
+      "\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}} \\ (a \\geq 0, b > 0)"
     ],
     examples: [
       {
-        title: '二次根式乘法计算',
-        problem: '计算：√8 × √2。',
+        title: "二次根式乘法计算",
+        problem: "计算：√8 × √2。",
         steps: [
-          '合并根号：√8 × √2 = √(8 × 2) = √16',
-          '√16 = 4',
-          '结果为 4',
+          "合并根号：√8 × √2 = √(8 × 2) = √16",
+          "√16 = 4",
+          "结果为 4"
         ],
-        answer: '√8 × √2 = 4。',
-      },
+        answer: "√8 × √2 = 4。"
+      }
     ],
     mistakes: [
-      '√a × √b = √(a + b)，误把根号下的乘法做成了加法',
-      '化简后没有化到最简二次根式，如 √12 留着不化成 2√3',
+      "√a × √b = √(a + b)，误把根号下的乘法做成了加法",
+      "化简后没有化到最简二次根式，如 √12 留着不化成 2√3"
     ],
-    prerequisites: ['kp-m8-28'],
-    nexts: ['kp-m8-30'],
+    prerequisites: [
+      "kp-m8-28"
+    ],
+    nexts: [
+      "kp-m8-30"
+    ]
   },
   {
-    id: 'kp-m8-30',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '二次根式',
-    name: '二次根式的加减',
-    definition:
-      '二次根式加减时，先将每个二次根式化成最简二次根式，再把被开方数相同的二次根式合并（类似合并同类项）。被开方数不同的二次根式不能合并。',
-    intuition:
-      '二次根式加减像"合并同类项"——只有"长得一样"（被开方数相同）的根式才能合并。2√3 + 5√3 = 7√3，但 √2 + √3 不能再化简。',
+    id: "kp-m8-30",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "二次根式",
+    name: "二次根式的加减",
+    definition: "二次根式加减时，先将每个二次根式化成最简二次根式，再把被开方数相同的二次根式合并（类似合并同类项）。被开方数不同的二次根式不能合并。",
+    intuition: "二次根式加减像\"合并同类项\"——只有\"长得一样\"（被开方数相同）的根式才能合并。2√3 + 5√3 = 7√3，但 √2 + √3 不能再化简。",
     formulas: [
-      'm\\sqrt{a} + n\\sqrt{a} = (m + n)\\sqrt{a}',
+      "m\\sqrt{a} + n\\sqrt{a} = (m + n)\\sqrt{a}"
     ],
     examples: [
       {
-        title: '二次根式加减运算',
-        problem: '计算：√12 + √27 − √3。',
+        title: "二次根式加减运算",
+        problem: "计算：√12 + √27 − √3。",
         steps: [
-          '化为最简：√12 = 2√3，√27 = 3√3',
-          '原式 = 2√3 + 3√3 − √3',
-          '合并同类项：(2 + 3 − 1)√3 = 4√3',
+          "化为最简：√12 = 2√3，√27 = 3√3",
+          "原式 = 2√3 + 3√3 − √3",
+          "合并同类项：(2 + 3 − 1)√3 = 4√3"
         ],
-        answer: '√12 + √27 − √3 = 4√3。',
-      },
+        answer: "√12 + √27 − √3 = 4√3。"
+      }
     ],
     mistakes: [
-      '没有化成最简二次根式就直接合并，如 √2 + √8 误以为不能合并（应化简后得 3√2）',
-      '把不同被开方数的根式强行合并，如 √2 + √3 = √5（错误）',
+      "没有化成最简二次根式就直接合并，如 √2 + √8 误以为不能合并（应化简后得 3√2）",
+      "把不同被开方数的根式强行合并，如 √2 + √3 = √5（错误）"
     ],
-    prerequisites: ['kp-m8-29'],
-    nexts: ['kp-m8-31'],
+    prerequisites: [
+      "kp-m8-29"
+    ],
+    nexts: [
+      "kp-m8-31"
+    ]
   },
   {
-    id: 'kp-m8-31',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '勾股定理',
-    name: '勾股定理',
-    definition:
-      '直角三角形两条直角边的平方和等于斜边的平方。如果直角三角形的两直角边长分别为 a、b，斜边长为 c，那么 a² + b² = c²。',
-    intuition:
-      '在直角三角形上以三边为边长各画一个正方形，两个小正方形的面积加起来正好等于大正方形的面积——这就是"平方和"的几何含义。',
-    formulas: ['a^{2} + b^{2} = c^{2}'],
+    id: "kp-m8-31",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "勾股定理",
+    name: "勾股定理",
+    definition: "直角三角形两条直角边的平方和等于斜边的平方。如果直角三角形的两直角边长分别为 a、b，斜边长为 c，那么 a² + b² = c²。",
+    intuition: "在直角三角形上以三边为边长各画一个正方形，两个小正方形的面积加起来正好等于大正方形的面积——这就是\"平方和\"的几何含义。",
+    formulas: [
+      "a^{2} + b^{2} = c^{2}"
+    ],
     examples: [
       {
-        title: '用勾股定理求斜边',
-        problem: '直角三角形两直角边分别为 3 和 4，求斜边长。',
+        title: "用勾股定理求斜边",
+        problem: "直角三角形两直角边分别为 3 和 4，求斜边长。",
         steps: [
-          '设两直角边 a = 3，b = 4，斜边为 c',
-          '由勾股定理：c² = a² + b² = 3² + 4² = 9 + 16 = 25',
-          'c = √25 = 5',
+          "设两直角边 a = 3，b = 4，斜边为 c",
+          "由勾股定理：c² = a² + b² = 3² + 4² = 9 + 16 = 25",
+          "c = √25 = 5"
         ],
-        answer: '斜边长为 5。',
-      },
+        answer: "斜边长为 5。",
+        figure: "<line x1='80' y1='100' x2='80' y2='185' stroke='#1A2332' stroke-width='1.5'/><line x1='80' y1='185' x2='205' y2='185' stroke='#1A2332' stroke-width='1.5'/><line x1='80' y1='100' x2='205' y2='185' stroke='#1A2332' stroke-width='1.5'/><path d='M80,175 L90,175 L90,185' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='62' y='142' font-size='12' fill='#0F766E' text-anchor='middle'>3</text><text x='142' y='202' font-size='12' fill='#0F766E' text-anchor='middle'>4</text>"
+      }
     ],
     mistakes: [
-      '分不清哪条是斜边——斜边是直角所对的边，也是最长的边',
-      '求直角边时写成 a² = b² + c² 而不是 a² = c² − b²，符号弄反',
+      "分不清哪条是斜边——斜边是直角所对的边，也是最长的边",
+      "求直角边时写成 a² = b² + c² 而不是 a² = c² − b²，符号弄反"
     ],
     prerequisites: [],
-    nexts: ['kp-m8-32'],
+    nexts: [
+      "kp-m8-32"
+    ],
+    figure: "<rect x='80' y='86' width='48' height='48' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<rect x='128' y='134' width='64' height='64' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M128,86 L192,134 L240,70 L176,22 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M128,124 L138,124 L138,134' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='116' y='78' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='208' y='150' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='108' y='154' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='142' y='112' font-size='12' fill='#0F766E' text-anchor='middle'>b</text>\n<text x='158' y='124' font-size='12' fill='#0F766E' text-anchor='middle'>a</text>\n<text x='172' y='104' font-size='12' fill='#0F766E' text-anchor='middle'>c</text>\n<text x='248' y='182' font-size='13' fill='#0F766E' text-anchor='middle'>a²+b²=c²</text>"
   },
   {
-    id: 'kp-m8-32',
-    subject: 'math',
-    grade: '八年级上',
-    chapter: '勾股定理',
-    name: '勾股定理的逆定理',
-    definition:
-      '如果三角形的三边长 a、b、c 满足 a² + b² = c²，那么这个三角形是直角三角形，且 c 边所对的角是直角。利用它可以判定一个三角形是否为直角三角形。',
-    intuition:
-      '勾股定理说"直角三角形必然满足 a² + b² = c²"，逆定理反过来"满足 a² + b² = c² 的必然是直角三角形"。像锁和钥匙：正反都成立，就能用三边关系判断直角。',
-    formulas: ['a^{2} + b^{2} = c^{2} \\Rightarrow \\triangle ABC \\text{ 是直角三角形}'],
-    examples: [
-      {
-        title: '判断三角形形状',
-        problem: '三角形三边长为 5、12、13，判断它是否为直角三角形。',
-        steps: [
-          '找最长边：13，验证 5² + 12² 是否等于 13²',
-          '5² + 12² = 25 + 144 = 169，13² = 169',
-          '两者相等，由逆定理可知是直角三角形，13 所对的角是直角',
-        ],
-        answer: '是直角三角形。',
-      },
-    ],
-    mistakes: [
-      '不验证最长边的平方，而是随意拿一条边当 c 来验证',
-      '只知道 3、4、5 这一组勾股数，遇到 5、12、13 或 8、15、17 等不熟悉的数据就不会判断',
-    ],
-    prerequisites: ['kp-m8-31'],
-    nexts: ['kp-m8-33'],
-  },
-  {
-    id: 'kp-m8-33',
-    subject: 'math',
-    grade: '八年级下',
-    chapter: '平行四边形',
-    name: '平行四边形的性质',
-    definition:
-      '平行四边形的对边平行且相等，对角相等，邻角互补，对角线互相平分。平行四边形是中心对称图形，对角线的交点是它的对称中心。',
-    intuition:
-      '平行四边形是"歪着的长方形"——对边像铁轨一样平行且等距，对角像"复制粘贴"一样相等。对角线互相平分就像两个人各抓住对角线的中点。',
+    id: "kp-m8-32",
+    subject: "math",
+    grade: "八年级上",
+    chapter: "勾股定理",
+    name: "勾股定理的逆定理",
+    definition: "如果三角形的三边长 a、b、c 满足 a² + b² = c²，那么这个三角形是直角三角形，且 c 边所对的角是直角。利用它可以判定一个三角形是否为直角三角形。",
+    intuition: "勾股定理说\"直角三角形必然满足 a² + b² = c²\"，逆定理反过来\"满足 a² + b² = c² 的必然是直角三角形\"。像锁和钥匙：正反都成立，就能用三边关系判断直角。",
     formulas: [
-      'AB \\parallel CD, \\ AB = CD; \\ AD \\parallel BC, \\ AD = BC',
-      '\\angle A = \\angle C, \\ \\angle B = \\angle D',
-      'OA = OC, \\ OB = OD \\ (O \\text{ 是对角线交点})',
+      "a^{2} + b^{2} = c^{2} \\Rightarrow \\triangle ABC \\text{ 是直角三角形}"
     ],
     examples: [
       {
-        title: '利用平行四边形性质求边长',
-        problem: '平行四边形 ABCD 的周长是 40 cm，AB = 12 cm，求 BC 的长。',
+        title: "判断三角形形状",
+        problem: "三角形三边长为 5、12、13，判断它是否为直角三角形。",
         steps: [
-          '平行四边形对边相等：AB = CD = 12 cm，AD = BC',
-          '周长 = 2(AB + BC) = 40',
-          'AB + BC = 20，BC = 20 − 12 = 8 cm',
+          "找最长边：13，验证 5² + 12² 是否等于 13²",
+          "5² + 12² = 25 + 144 = 169，13² = 169",
+          "两者相等，由逆定理可知是直角三角形，13 所对的角是直角"
         ],
-        answer: 'BC = 8 cm。',
-      },
+        answer: "是直角三角形。"
+      }
     ],
     mistakes: [
-      '把平行四边形的对角线当成相等——对角线互相平分但不一定相等（矩形才对角线相等）',
-      '求周长时只加了一组对边，忘记乘 2',
+      "不验证最长边的平方，而是随意拿一条边当 c 来验证",
+      "只知道 3、4、5 这一组勾股数，遇到 5、12、13 或 8、15、17 等不熟悉的数据就不会判断"
+    ],
+    prerequisites: [
+      "kp-m8-31"
+    ],
+    nexts: [
+      "kp-m8-33"
+    ],
+    figure: "<path d='M80,80 L230,170 L80,170 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<path d='M80,160 L90,160 L90,170' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='66' y='72' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='242' y='182' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='66' y='160' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='64' y='124' font-size='12' fill='#0F766E' text-anchor='middle'>b</text>\n<text x='152' y='186' font-size='12' fill='#0F766E' text-anchor='middle'>a</text>\n<text x='168' y='112' font-size='12' fill='#0F766E' text-anchor='middle'>c</text>\n<text x='168' y='52' font-size='13' fill='#0F766E' text-anchor='middle'>a²+b²=c² ⇒ ∠C=90°</text>"
+  },
+  {
+    id: "kp-m8-33",
+    subject: "math",
+    grade: "八年级下",
+    chapter: "平行四边形",
+    name: "平行四边形的性质",
+    definition: "平行四边形的对边平行且相等，对角相等，邻角互补，对角线互相平分。平行四边形是中心对称图形，对角线的交点是它的对称中心。",
+    intuition: "平行四边形是\"歪着的长方形\"——对边像铁轨一样平行且等距，对角像\"复制粘贴\"一样相等。对角线互相平分就像两个人各抓住对角线的中点。",
+    formulas: [
+      "AB \\parallel CD, \\ AB = CD; \\ AD \\parallel BC, \\ AD = BC",
+      "\\angle A = \\angle C, \\ \\angle B = \\angle D",
+      "OA = OC, \\ OB = OD \\ (O \\text{ 是对角线交点})"
+    ],
+    examples: [
+      {
+        title: "利用平行四边形性质求边长",
+        problem: "平行四边形 ABCD 的周长是 40 cm，AB = 12 cm，求 BC 的长。",
+        steps: [
+          "平行四边形对边相等：AB = CD = 12 cm，AD = BC",
+          "周长 = 2(AB + BC) = 40",
+          "AB + BC = 20，BC = 20 − 12 = 8 cm"
+        ],
+        answer: "BC = 8 cm。",
+        figure: "<line x1='110' y1='62' x2='70' y2='178' stroke='#1A2332' stroke-width='1.5'/><line x1='70' y1='178' x2='168' y2='178' stroke='#1A2332' stroke-width='1.5'/><line x1='168' y1='178' x2='208' y2='62' stroke='#1A2332' stroke-width='1.5'/><line x1='208' y1='62' x2='110' y2='62' stroke='#1A2332' stroke-width='1.5'/><text x='96' y='50' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='56' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='182' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='222' y='50' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='72' y='118' font-size='12' fill='#0F766E' text-anchor='middle'>12</text><text x='160' y='48' font-size='12' fill='#0F766E' text-anchor='middle'>周长 40 cm</text>"
+      }
+    ],
+    mistakes: [
+      "把平行四边形的对角线当成相等——对角线互相平分但不一定相等（矩形才对角线相等）",
+      "求周长时只加了一组对边，忘记乘 2"
     ],
     prerequisites: [],
-    nexts: ['kp-m8-34'],
+    nexts: [
+      "kp-m8-34"
+    ]
   },
   {
-    id: 'kp-m8-34',
-    subject: 'math',
-    grade: '八年级下',
-    chapter: '平行四边形',
-    name: '平行四边形的判定',
-    definition:
-      '判定一个四边形是平行四边形的方法：（1）两组对边分别平行；（2）两组对边分别相等；（3）一组对边平行且相等；（4）两组对角分别相等；（5）对角线互相平分。',
-    intuition:
-      '判定就是"什么样的四边形算平行四边形"。最常用的是"一组对边平行且相等"——只要有一组对边既平行又相等，四边形就"锁定"成平行四边形了。',
+    id: "kp-m8-34",
+    subject: "math",
+    grade: "八年级下",
+    chapter: "平行四边形",
+    name: "平行四边形的判定",
+    definition: "判定一个四边形是平行四边形的方法：（1）两组对边分别平行；（2）两组对边分别相等；（3）一组对边平行且相等；（4）两组对角分别相等；（5）对角线互相平分。",
+    intuition: "判定就是\"什么样的四边形算平行四边形\"。最常用的是\"一组对边平行且相等\"——只要有一组对边既平行又相等，四边形就\"锁定\"成平行四边形了。",
     formulas: [
-      'AB \\parallel CD \\text{ 且 } AB = CD \\Rightarrow \\text{平行四边形}',
-      'OA = OC, \\ OB = OD \\Rightarrow \\text{平行四边形}',
+      "AB \\parallel CD \\text{ 且 } AB = CD \\Rightarrow \\text{平行四边形}",
+      "OA = OC, \\ OB = OD \\Rightarrow \\text{平行四边形}"
     ],
     examples: [
       {
-        title: '判定平行四边形',
-        problem: '四边形 ABCD 中，AB = CD，AD = BC。求证 ABCD 是平行四边形。',
+        title: "判定平行四边形",
+        problem: "四边形 ABCD 中，AB = CD，AD = BC。求证 ABCD 是平行四边形。",
         steps: [
-          '连接对角线 AC',
-          '在 △ABC 和 △CDA 中：AB = CD，BC = DA，AC = CA（公共边）',
-          '由 SSS 全等得 ∠BAC = ∠DCA，故 AB ∥ CD；同理 AD ∥ BC，所以是平行四边形',
+          "连接对角线 AC",
+          "在 △ABC 和 △CDA 中：AB = CD，BC = DA，AC = CA（公共边）",
+          "由 SSS 全等得 ∠BAC = ∠DCA，故 AB ∥ CD；同理 AD ∥ BC，所以是平行四边形"
         ],
-        answer: 'ABCD 是平行四边形（两组对边分别相等）。',
-      },
+        answer: "ABCD 是平行四边形（两组对边分别相等）。",
+        figure: "<line x1='80' y1='62' x2='118' y2='178' stroke='#1A2332' stroke-width='1.5'/><line x1='118' y1='178' x2='238' y2='178' stroke='#1A2332' stroke-width='1.5'/><line x1='238' y1='178' x2='200' y2='62' stroke='#1A2332' stroke-width='1.5'/><line x1='200' y1='62' x2='80' y2='62' stroke='#1A2332' stroke-width='1.5'/><line x1='103.3' y1='118.6' x2='94.7' y2='121.4' stroke='#1A2332' stroke-width='1.5'/><line x1='214.7' y1='121.4' x2='223.3' y2='118.6' stroke='#1A2332' stroke-width='1.5'/><line x1='174.8' y1='173.5' x2='174.8' y2='182.5' stroke='#1A2332' stroke-width='1.5'/><line x1='181.2' y1='173.5' x2='181.2' y2='182.5' stroke='#1A2332' stroke-width='1.5'/><line x1='136.8' y1='57.5' x2='136.8' y2='66.5' stroke='#1A2332' stroke-width='1.5'/><line x1='143.2' y1='57.5' x2='143.2' y2='66.5' stroke='#1A2332' stroke-width='1.5'/><text x='68' y='52' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='106' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='250' y='194' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='212' y='52' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>"
+      }
     ],
     mistakes: [
-      '把"一组对边平行，另一组对边相等"当成判定条件——这不能判定平行四边形（可能是等腰梯形）',
-      '用"对角线相等"来判定平行四边形——对角线相等是矩形的性质，不是平行四边形的判定',
+      "把\"一组对边平行，另一组对边相等\"当成判定条件——这不能判定平行四边形（可能是等腰梯形）",
+      "用\"对角线相等\"来判定平行四边形——对角线相等是矩形的性质，不是平行四边形的判定"
     ],
-    prerequisites: ['kp-m8-33'],
-    nexts: ['kp-m8-35'],
+    prerequisites: [
+      "kp-m8-33"
+    ],
+    nexts: [
+      "kp-m8-35"
+    ]
   },
   {
-    id: 'kp-m8-35',
-    subject: 'math',
-    grade: '八年级下',
-    chapter: '平行四边形',
-    name: '矩形',
-    definition:
-      '有一个角是直角的平行四边形叫做矩形（长方形）。矩形的四个角都是直角，对角线相等且互相平分。有三个角是直角的四边形是矩形。',
-    intuition:
-      '矩形是"被掰正的平行四边形"——把一个角变成直角，其他三个角也自动成直角（因为邻角互补）。对角线相等是矩形独有的性质，像量两条对角线一样长。',
+    id: "kp-m8-35",
+    subject: "math",
+    grade: "八年级下",
+    chapter: "平行四边形",
+    name: "矩形",
+    definition: "有一个角是直角的平行四边形叫做矩形（长方形）。矩形的四个角都是直角，对角线相等且互相平分。有三个角是直角的四边形是矩形。",
+    intuition: "矩形是\"被掰正的平行四边形\"——把一个角变成直角，其他三个角也自动成直角（因为邻角互补）。对角线相等是矩形独有的性质，像量两条对角线一样长。",
     formulas: [
-      '\\angle A = \\angle B = \\angle C = \\angle D = 90^{\\circ}',
-      'AC = BD, \\ OA = OB = OC = OD',
+      "\\angle A = \\angle B = \\angle C = \\angle D = 90^{\\circ}",
+      "AC = BD, \\ OA = OB = OC = OD"
     ],
     examples: [
       {
-        title: '利用矩形性质求对角线',
-        problem: '矩形 ABCD 中，AB = 6，BC = 8，求对角线 AC 的长。',
+        title: "利用矩形性质求对角线",
+        problem: "矩形 ABCD 中，AB = 6，BC = 8，求对角线 AC 的长。",
         steps: [
-          '矩形的四个角都是直角，所以 △ABC 是直角三角形',
-          '由勾股定理：AC² = AB² + BC² = 36 + 64 = 100',
-          'AC = 10',
+          "矩形的四个角都是直角，所以 △ABC 是直角三角形",
+          "由勾股定理：AC² = AB² + BC² = 36 + 64 = 100",
+          "AC = 10"
         ],
-        answer: 'AC = 10。',
-      },
+        answer: "AC = 10。",
+        figure: "<line x1='96' y1='46' x2='204' y2='46' stroke='#1A2332' stroke-width='1.5'/><line x1='204' y1='46' x2='204' y2='182' stroke='#1A2332' stroke-width='1.5'/><line x1='204' y1='182' x2='96' y2='182' stroke='#1A2332' stroke-width='1.5'/><line x1='96' y1='182' x2='96' y2='46' stroke='#1A2332' stroke-width='1.5'/><line x1='96' y1='46' x2='204' y2='182' stroke='#1A2332' stroke-width='1.5'/><path d='M194,46 L194,56 L204,56' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='84' y='38' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='216' y='38' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='216' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='84' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='150' y='36' font-size='12' fill='#0F766E' text-anchor='middle'>6</text><text x='222' y='116' font-size='12' fill='#0F766E' text-anchor='middle'>8</text>"
+      }
     ],
     mistakes: [
-      '以为矩形的对角线互相垂直——那是菱形的性质，矩形对角线只是相等且互相平分',
-      '判定矩形时用"对角线相等的四边形是矩形"——这不对，必须是"对角线相等的平行四边形才是矩形"',
+      "以为矩形的对角线互相垂直——那是菱形的性质，矩形对角线只是相等且互相平分",
+      "判定矩形时用\"对角线相等的四边形是矩形\"——这不对，必须是\"对角线相等的平行四边形才是矩形\""
     ],
-    prerequisites: ['kp-m8-34'],
-    nexts: ['kp-m8-36'],
+    prerequisites: [
+      "kp-m8-34"
+    ],
+    nexts: [
+      "kp-m8-36"
+    ]
   },
   {
-    id: 'kp-m8-36',
-    subject: 'math',
-    grade: '八年级下',
-    chapter: '平行四边形',
-    name: '菱形',
-    definition:
-      '有一组邻边相等的平行四边形叫做菱形。菱形的四条边都相等，对角线互相垂直平分，并且每条对角线平分一组对角。',
-    intuition:
-      '菱形是"压扁的正方形"——四条边一样长，像一个"钻石"形状。对角线互相垂直是它最醒目的特征，像两条丝带十字交叉。',
+    id: "kp-m8-36",
+    subject: "math",
+    grade: "八年级下",
+    chapter: "平行四边形",
+    name: "菱形",
+    definition: "有一组邻边相等的平行四边形叫做菱形。菱形的四条边都相等，对角线互相垂直平分，并且每条对角线平分一组对角。",
+    intuition: "菱形是\"压扁的正方形\"——四条边一样长，像一个\"钻石\"形状。对角线互相垂直是它最醒目的特征，像两条丝带十字交叉。",
     formulas: [
-      'AB = BC = CD = DA',
-      'AC \\perp BD, \\ OA = OC, \\ OB = OD',
-      'S_{菱形} = \\frac{1}{2} \\times AC \\times BD',
+      "AB = BC = CD = DA",
+      "AC \\perp BD, \\ OA = OC, \\ OB = OD",
+      "S_{菱形} = \\frac{1}{2} \\times AC \\times BD"
     ],
     examples: [
       {
-        title: '利用菱形性质求面积',
-        problem: '菱形 ABCD 的对角线 AC = 8，BD = 6，求菱形的面积。',
+        title: "利用菱形性质求面积",
+        problem: "菱形 ABCD 的对角线 AC = 8，BD = 6，求菱形的面积。",
         steps: [
-          '菱形对角线互相垂直，把菱形分成四个全等的直角三角形',
-          '面积 = 两条对角线乘积的一半：S = (1/2) × AC × BD',
-          'S = (1/2) × 8 × 6 = 24',
+          "菱形对角线互相垂直，把菱形分成四个全等的直角三角形",
+          "面积 = 两条对角线乘积的一半：S = (1/2) × AC × BD",
+          "S = (1/2) × 8 × 6 = 24"
         ],
-        answer: '菱形面积为 24。',
-      },
+        answer: "菱形面积为 24。",
+        figure: "<line x1='100' y1='110' x2='160' y2='66' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='66' x2='220' y2='110' stroke='#1A2332' stroke-width='1.5'/><line x1='220' y1='110' x2='160' y2='154' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='154' x2='100' y2='110' stroke='#1A2332' stroke-width='1.5'/><line x1='100' y1='110' x2='220' y2='110' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='66' x2='160' y2='154' stroke='#1A2332' stroke-width='1.5'/><path d='M152,110 L152,102 L160,102' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='86' y='104' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='160' y='54' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='234' y='104' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='160' y='172' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='188' y='102' font-size='12' fill='#0F766E' text-anchor='middle'>8</text><text x='174' y='92' font-size='12' fill='#0F766E' text-anchor='middle'>6</text>"
+      }
     ],
     mistakes: [
-      '菱形面积用"底×高"算没问题，但忘记还有更方便的公式：对角线乘积的一半',
-      '以为菱形的对角线相等——菱形对角线互相垂直但不一定相等（正方形才相等）',
+      "菱形面积用\"底×高\"算没问题，但忘记还有更方便的公式：对角线乘积的一半",
+      "以为菱形的对角线相等——菱形对角线互相垂直但不一定相等（正方形才相等）"
     ],
-    prerequisites: ['kp-m8-35'],
-    nexts: ['kp-m8-37'],
+    prerequisites: [
+      "kp-m8-35"
+    ],
+    nexts: [
+      "kp-m8-37"
+    ]
   },
   {
-    id: 'kp-m8-37',
-    subject: 'math',
-    grade: '八年级下',
-    chapter: '平行四边形',
-    name: '正方形',
-    definition:
-      '有一组邻边相等并且有一个角是直角的平行四边形叫做正方形。正方形既是矩形又是菱形，具有矩形和菱形的所有性质：四边相等、四角都是直角、对角线相等且互相垂直平分。',
-    intuition:
-      '正方形是"最完美"的四边形——既是矩形（角都是直角）又是菱形（边都相等）。它的对称轴有 4 条，是所有四边形中对称性最强的。',
+    id: "kp-m8-37",
+    subject: "math",
+    grade: "八年级下",
+    chapter: "平行四边形",
+    name: "正方形",
+    definition: "有一组邻边相等并且有一个角是直角的平行四边形叫做正方形。正方形既是矩形又是菱形，具有矩形和菱形的所有性质：四边相等、四角都是直角、对角线相等且互相垂直平分。",
+    intuition: "正方形是\"最完美\"的四边形——既是矩形（角都是直角）又是菱形（边都相等）。它的对称轴有 4 条，是所有四边形中对称性最强的。",
     formulas: [
-      'AB = BC = CD = DA, \\ \\angle A = \\angle B = \\angle C = \\angle D = 90^{\\circ}',
-      'AC = BD, \\ AC \\perp BD',
-      'S = a^{2} = \\frac{1}{2}d^{2} \\ (d \\text{ 为对角线长})',
+      "AB = BC = CD = DA, \\ \\angle A = \\angle B = \\angle C = \\angle D = 90^{\\circ}",
+      "AC = BD, \\ AC \\perp BD",
+      "S = a^{2} = \\frac{1}{2}d^{2} \\ (d \\text{ 为对角线长})"
     ],
     examples: [
       {
-        title: '正方形的综合计算',
-        problem: '正方形 ABCD 的对角线 AC = 10，求正方形的面积。',
+        title: "正方形的综合计算",
+        problem: "正方形 ABCD 的对角线 AC = 10，求正方形的面积。",
         steps: [
-          '正方形面积与对角线的关系：S = (1/2)d²',
-          'd = AC = 10',
-          'S = (1/2) × 10² = 50',
+          "正方形面积与对角线的关系：S = (1/2)d²",
+          "d = AC = 10",
+          "S = (1/2) × 10² = 50"
         ],
-        answer: '正方形面积为 50。',
-      },
+        answer: "正方形面积为 50。",
+        figure: "<line x1='100' y1='50' x2='220' y2='50' stroke='#1A2332' stroke-width='1.5'/><line x1='220' y1='50' x2='220' y2='170' stroke='#1A2332' stroke-width='1.5'/><line x1='220' y1='170' x2='100' y2='170' stroke='#1A2332' stroke-width='1.5'/><line x1='100' y1='170' x2='100' y2='50' stroke='#1A2332' stroke-width='1.5'/><line x1='100' y1='50' x2='220' y2='170' stroke='#1A2332' stroke-width='1.5'/><path d='M210,50 L210,60 L220,60' stroke='#1A2332' stroke-width='1.2' fill='none'/><text x='88' y='42' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='232' y='42' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='232' y='184' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='88' y='184' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='148' y='96' font-size='12' fill='#0F766E' text-anchor='middle'>10</text>"
+      }
     ],
     mistakes: [
-      '判定正方形时条件不够——"对角线相等的菱形"或"对角线垂直的矩形"才是正方形',
-      '用对角线求面积时忘记乘 1/2，直接算 d²',
+      "判定正方形时条件不够——\"对角线相等的菱形\"或\"对角线垂直的矩形\"才是正方形",
+      "用对角线求面积时忘记乘 1/2，直接算 d²"
     ],
-    prerequisites: ['kp-m8-36'],
-    nexts: ['kp-m8-38'],
+    prerequisites: [
+      "kp-m8-36"
+    ],
+    nexts: [
+      "kp-m8-38"
+    ]
   },
   {
-    id: 'kp-m8-38',
-    subject: 'math',
-    grade: '八年级下',
-    chapter: '平行四边形',
-    name: '三角形的中位线',
-    definition:
-      '连接三角形两边中点的线段叫做三角形的中位线。三角形的中位线平行于第三边，并且等于第三边的一半。',
-    intuition:
-      '中位线是三角形"中间的横杠"——它像缩小版的底边，长度恰好是底边的一半，方向完全平行。想象把三角形从两边中点剪开，上面的小三角形刚好是原三角形的"一半缩放"。',
+    id: "kp-m8-38",
+    subject: "math",
+    grade: "八年级下",
+    chapter: "平行四边形",
+    name: "三角形的中位线",
+    definition: "连接三角形两边中点的线段叫做三角形的中位线。三角形的中位线平行于第三边，并且等于第三边的一半。",
+    intuition: "中位线是三角形\"中间的横杠\"——它像缩小版的底边，长度恰好是底边的一半，方向完全平行。想象把三角形从两边中点剪开，上面的小三角形刚好是原三角形的\"一半缩放\"。",
     formulas: [
-      'DE \\parallel BC, \\ DE = \\frac{1}{2}BC \\ (D, E \\text{ 是两边中点})',
+      "DE \\parallel BC, \\ DE = \\frac{1}{2}BC \\ (D, E \\text{ 是两边中点})"
     ],
     examples: [
       {
-        title: '利用中位线求线段长',
-        problem: '在 △ABC 中，D、E 分别是 AB、AC 的中点，BC = 14，求 DE。',
+        title: "利用中位线求线段长",
+        problem: "在 △ABC 中，D、E 分别是 AB、AC 的中点，BC = 14，求 DE。",
         steps: [
-          'D、E 是两边中点，所以 DE 是 △ABC 的中位线',
-          '中位线平行于第三边且等于第三边的一半',
-          'DE = BC ÷ 2 = 14 ÷ 2 = 7',
+          "D、E 是两边中点，所以 DE 是 △ABC 的中位线",
+          "中位线平行于第三边且等于第三边的一半",
+          "DE = BC ÷ 2 = 14 ÷ 2 = 7"
         ],
-        answer: 'DE = 7。',
-      },
+        answer: "DE = 7。",
+        figure: "<line x1='160' y1='50' x2='70' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='160' y1='50' x2='250' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='70' y1='180' x2='250' y2='180' stroke='#1A2332' stroke-width='1.5'/><line x1='115' y1='115' x2='205' y2='115' stroke='#1A2332' stroke-width='1.5'/><line x1='141.2' y1='85.1' x2='133.8' y2='79.9' stroke='#1A2332' stroke-width='1.5'/><line x1='96.2' y1='150.1' x2='88.8' y2='144.9' stroke='#1A2332' stroke-width='1.5'/><line x1='184.4' y1='77.3' x2='177' y2='82.4' stroke='#1A2332' stroke-width='1.5'/><line x1='188' y1='82.6' x2='180.6' y2='87.7' stroke='#1A2332' stroke-width='1.5'/><line x1='229.4' y1='142.3' x2='222' y2='147.4' stroke='#1A2332' stroke-width='1.5'/><line x1='233' y1='147.6' x2='225.6' y2='152.7' stroke='#1A2332' stroke-width='1.5'/><text x='160' y='40' font-size='12' fill='#1A2332' text-anchor='middle'>A</text><text x='58' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>B</text><text x='262' y='196' font-size='12' fill='#1A2332' text-anchor='middle'>C</text><text x='112' y='112' font-size='12' fill='#1A2332' text-anchor='middle'>D</text><text x='210' y='112' font-size='12' fill='#1A2332' text-anchor='middle'>E</text><text x='160' y='198' font-size='12' fill='#0F766E' text-anchor='middle'>14</text>"
+      }
     ],
     mistakes: [
-      '把中位线和中线搞混——中线是顶点到对边中点，中位线是两边中点的连线',
-      '以为中位线等于第三边而不是第三边的一半',
+      "把中位线和中线搞混——中线是顶点到对边中点，中位线是两边中点的连线",
+      "以为中位线等于第三边而不是第三边的一半"
     ],
-    prerequisites: ['kp-m8-37'],
-    nexts: ['kp-m8-39'],
+    prerequisites: [
+      "kp-m8-37"
+    ],
+    nexts: [
+      "kp-m8-39"
+    ],
+    figure: "<path d='M160,50 L60,170 L260,170 Z' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='110' y1='110' x2='210' y2='110' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<text x='160' y='42' font-size='12' fill='#1A2332' text-anchor='middle'>A</text>\n<text x='50' y='182' font-size='12' fill='#1A2332' text-anchor='middle'>B</text>\n<text x='270' y='182' font-size='12' fill='#1A2332' text-anchor='middle'>C</text>\n<text x='100' y='102' font-size='12' fill='#1A2332' text-anchor='middle'>D</text>\n<text x='220' y='102' font-size='12' fill='#1A2332' text-anchor='middle'>E</text>\n<line x1='135.2' y1='85.2' x2='129.8' y2='80.8' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='90.2' y1='139.2' x2='84.8' y2='134.8' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='189.2' y1='79.5' x2='183.8' y2='84' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='191.2' y1='82' x2='185.8' y2='86.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='234.2' y1='133.5' x2='228.8' y2='138' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='236.2' y1='136' x2='230.8' y2='140.5' stroke='#1A2332' stroke-width='1.5' fill='none'/>\n<line x1='152' y1='104' x2='156' y2='116' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='152' y1='164' x2='156' y2='176' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='158' y1='104' x2='162' y2='116' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<line x1='158' y1='164' x2='162' y2='176' stroke='#1A2332' stroke-width='1.2' fill='none'/>\n<text x='160' y='200' font-size='12' fill='#0F766E' text-anchor='middle'>DE∥BC，DE=½BC</text>"
   },
   {
-    id: 'kp-m8-39',
-    subject: 'math',
-    grade: '八年级下',
-    chapter: '数据的分析',
-    name: '平均数',
-    definition:
-      '一组数据的平均数（算术平均数）等于所有数据的总和除以数据的个数。加权平均数是各数据乘以相应的权重后求和，再除以权重之和。平均数容易受极端值影响。',
-    intuition:
-      '平均数是"把所有数据摊平"的水平——像把一堆沙子均匀铺开，高度就是平均数。如果有一个特别大的数（极端值），会把平均数"拉高"。',
+    id: "kp-m8-39",
+    subject: "math",
+    grade: "八年级下",
+    chapter: "数据的分析",
+    name: "平均数",
+    definition: "一组数据的平均数（算术平均数）等于所有数据的总和除以数据的个数。加权平均数是各数据乘以相应的权重后求和，再除以权重之和。平均数容易受极端值影响。",
+    intuition: "平均数是\"把所有数据摊平\"的水平——像把一堆沙子均匀铺开，高度就是平均数。如果有一个特别大的数（极端值），会把平均数\"拉高\"。",
     formulas: [
-      '\\bar{x} = \\frac{x_1 + x_2 + \\cdots + x_n}{n}',
-      '\\bar{x}_{加权} = \\frac{x_1 f_1 + x_2 f_2 + \\cdots + x_k f_k}{f_1 + f_2 + \\cdots + f_k}',
+      "\\bar{x} = \\frac{x_1 + x_2 + \\cdots + x_n}{n}",
+      "\\bar{x}_{加权} = \\frac{x_1 f_1 + x_2 f_2 + \\cdots + x_k f_k}{f_1 + f_2 + \\cdots + f_k}"
     ],
     examples: [
       {
-        title: '求加权平均数',
-        problem: '某学生平时成绩 80 分（占 30%），期中 90 分（占 30%），期末 85 分（占 40%），求总评成绩。',
+        title: "求加权平均数",
+        problem: "某学生平时成绩 80 分（占 30%），期中 90 分（占 30%），期末 85 分（占 40%），求总评成绩。",
         steps: [
-          '加权平均：80 × 0.3 + 90 × 0.3 + 85 × 0.4',
-          '= 24 + 27 + 34',
-          '= 85 分',
+          "加权平均：80 × 0.3 + 90 × 0.3 + 85 × 0.4",
+          "= 24 + 27 + 34",
+          "= 85 分"
         ],
-        answer: '总评成绩为 85 分。',
-      },
+        answer: "总评成绩为 85 分。"
+      }
     ],
     mistakes: [
-      '把加权平均当成简单平均，直接把几个分数加起来除以个数',
-      '算平均数时数据个数数错，特别是分组数据中忘记乘以频数',
+      "把加权平均当成简单平均，直接把几个分数加起来除以个数",
+      "算平均数时数据个数数错，特别是分组数据中忘记乘以频数"
     ],
     prerequisites: [],
-    nexts: ['kp-m8-40'],
+    nexts: [
+      "kp-m8-40"
+    ]
   },
   {
-    id: 'kp-m8-40',
-    subject: 'math',
-    grade: '八年级下',
-    chapter: '数据的分析',
-    name: '中位数和众数',
-    definition:
-      '中位数：将一组数据按从小到大（或从大到小）排列，位于中间位置的数（数据个数为偶数时取中间两个数的平均数）。众数：一组数据中出现次数最多的数据。众数可能不止一个，也可能没有。',
-    intuition:
-      '中位数是"排队站在正中间的人"——一半比他小，一半比他大，不受极端值影响。众数是"最受欢迎的数"——出现次数最多，代表最常见的水平。',
+    id: "kp-m8-40",
+    subject: "math",
+    grade: "八年级下",
+    chapter: "数据的分析",
+    name: "中位数和众数",
+    definition: "中位数：将一组数据按从小到大（或从大到小）排列，位于中间位置的数（数据个数为偶数时取中间两个数的平均数）。众数：一组数据中出现次数最多的数据。众数可能不止一个，也可能没有。",
+    intuition: "中位数是\"排队站在正中间的人\"——一半比他小，一半比他大，不受极端值影响。众数是\"最受欢迎的数\"——出现次数最多，代表最常见的水平。",
     formulas: [
-      '\\text{中位数：} n \\text{ 为奇数时取第 } \\frac{n + 1}{2} \\text{ 个；} n \\text{ 为偶数时取中间两个的平均}',
+      "\\text{中位数：} n \\text{ 为奇数时取第 } \\frac{n + 1}{2} \\text{ 个；} n \\text{ 为偶数时取中间两个的平均}"
     ],
     examples: [
       {
-        title: '求中位数和众数',
-        problem: '求数据 3、5、5、7、9 的中位数和众数。',
+        title: "求中位数和众数",
+        problem: "求数据 3、5、5、7、9 的中位数和众数。",
         steps: [
-          '数据已排序：3、5、5、7、9，共 5 个数据',
-          '中位数取第 (5 + 1) ÷ 2 = 3 个，即 5',
-          '5 出现 2 次（最多），所以众数是 5',
+          "数据已排序：3、5、5、7、9，共 5 个数据",
+          "中位数取第 (5 + 1) ÷ 2 = 3 个，即 5",
+          "5 出现 2 次（最多），所以众数是 5"
         ],
-        answer: '中位数是 5，众数是 5。',
-      },
+        answer: "中位数是 5，众数是 5。"
+      }
     ],
     mistakes: [
-      '求中位数前忘记先把数据排序——不排序直接取"中间"的数是错的',
-      '数据个数为偶数时取中间两个数中的一个，忘记要求它们的平均数',
+      "求中位数前忘记先把数据排序——不排序直接取\"中间\"的数是错的",
+      "数据个数为偶数时取中间两个数中的一个，忘记要求它们的平均数"
     ],
-    prerequisites: ['kp-m8-39'],
-    nexts: ['kp-m8-41'],
+    prerequisites: [
+      "kp-m8-39"
+    ],
+    nexts: [
+      "kp-m8-41"
+    ]
   },
   {
-    id: 'kp-m8-41',
-    subject: 'math',
-    grade: '八年级下',
-    chapter: '数据的分析',
-    name: '方差',
-    definition:
-      '方差是各个数据与平均数之差的平方的平均数。方差越小，数据越稳定、波动越小；方差越大，数据越分散、波动越大。标准差是方差的算术平方根。',
-    intuition:
-      '方差衡量"数据离平均数有多远"。如果所有数据都紧挨着平均数，方差就小（很稳定）；如果数据东一个西一个离得很远，方差就大（很不稳定）。',
+    id: "kp-m8-41",
+    subject: "math",
+    grade: "八年级下",
+    chapter: "数据的分析",
+    name: "方差",
+    definition: "方差是各个数据与平均数之差的平方的平均数。方差越小，数据越稳定、波动越小；方差越大，数据越分散、波动越大。标准差是方差的算术平方根。",
+    intuition: "方差衡量\"数据离平均数有多远\"。如果所有数据都紧挨着平均数，方差就小（很稳定）；如果数据东一个西一个离得很远，方差就大（很不稳定）。",
     formulas: [
-      'S^{2} = \\frac{1}{n}[(x_1 - \\bar{x})^{2} + (x_2 - \\bar{x})^{2} + \\cdots + (x_n - \\bar{x})^{2}]',
+      "S^{2} = \\frac{1}{n}[(x_1 - \\bar{x})^{2} + (x_2 - \\bar{x})^{2} + \\cdots + (x_n - \\bar{x})^{2}]"
     ],
     examples: [
       {
-        title: '计算方差',
-        problem: '求数据 2、4、4、6、8 的方差。',
+        title: "计算方差",
+        problem: "求数据 2、4、4、6、8 的方差。",
         steps: [
-          '先求平均数：x̄ = (2 + 4 + 4 + 6 + 8) ÷ 5 = 24 ÷ 5 = 4.8',
-          'S² = [(2−4.8)² + (4−4.8)² + (4−4.8)² + (6−4.8)² + (8−4.8)²] ÷ 5',
-          '= [7.84 + 0.64 + 0.64 + 1.44 + 10.24] ÷ 5 = 20.8 ÷ 5 = 4.16',
+          "先求平均数：x̄ = (2 + 4 + 4 + 6 + 8) ÷ 5 = 24 ÷ 5 = 4.8",
+          "S² = [(2−4.8)² + (4−4.8)² + (4−4.8)² + (6−4.8)² + (8−4.8)²] ÷ 5",
+          "= [7.84 + 0.64 + 0.64 + 1.44 + 10.24] ÷ 5 = 20.8 ÷ 5 = 4.16"
         ],
-        answer: '方差为 4.16。',
-      },
+        answer: "方差为 4.16。"
+      }
     ],
     mistakes: [
-      '计算方差时忘记先算平均数，或求"差的平方"时漏掉了平方',
-      '把方差和标准差混为一谈——标准差是方差的算术平方根，单位与原数据一致',
+      "计算方差时忘记先算平均数，或求\"差的平方\"时漏掉了平方",
+      "把方差和标准差混为一谈——标准差是方差的算术平方根，单位与原数据一致"
     ],
-    prerequisites: ['kp-m8-40'],
-    nexts: [],
-  },
+    prerequisites: [
+      "kp-m8-40"
+    ],
+    nexts: []
+  }
 ]
 
 export const questions: Question[] = [
